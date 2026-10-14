@@ -5,7 +5,7 @@
 <footer>
   <a href="https://github.com/Zumurrud/riva" target="_blank"><GithubIcon /></a>
   <span>Site version 0.99</span>
-  <span>Data last updated: 2026-09-16 (People, a People on global)</span>
+  <span>Data last updated: 2026-10-14 (Critical Phase Transition on global)</span>
 </footer>
 
 <style>

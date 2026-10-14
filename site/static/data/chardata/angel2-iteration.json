@@ -1,0 +1,644 @@
+{
+  "charid": "char_1041_angel2_iteration#6",
+  "nameid": "angel2-iteration",
+  "names": {
+    "en": "Exusiai the New Covenant ITERATION",
+    "jp": "新約エクシア ITERATION",
+    "kr": "엑시아 더 뉴 커버넌트 ITERATION",
+    "cn": "新约能天使 ITERATION"
+  },
+  "voices": [
+    {
+      "id": "char_1041_angel2_iteration#6_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Cyan, wanna come with? The road ahead's filled with bad apples and worse people, but since you're such a fan of my lyre… just stick close to me.",
+        "jp": "シアンも一緒に来るの？この先は腐ったリンゴと悪党がうじゃうじゃいるんだけどね。でも、あたしのリュートの音色を気に入ってくれたなら、はぐれないようにピッタリついてきて。",
+        "kr": "시안도 같이 갈 거야? 이 앞에는 썩은 사과랑 악당들이 우글거리는데 말이지. 그래도 내 류트 음색이 마음에 들었다면, 떨어지지 않게 바짝 따라와.",
+        "cn": "小蓝，你也想跟来吗？前面的路可是充满了烂苹果和坏蛋哦。不过既然你喜欢听我的琴声，那就跟紧点吧。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_001"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "I made a bet with that crafty merchant, the one with the shield, that neither my lyre nor my voice would hold up until I sang the angels' tale to six hundred and sixty-six people. If she wins, the lyre's hers to keep, but if I win, she'll have to travel with me—Hah, whatcha think, Cyan? How are demons so silly?",
+        "jp": "あの盾を持った悪徳商人と賭けをしたんだ。あたしが天使の物語を六百六十六人に歌い伝えるまでの間に、弦が切れてメロディーが途絶えるかどうかでね。負けたらあたしのリュートをあいつにあげて、勝ったらあいつに一緒に旅をしてもらうってことで――あははっ、あの悪魔、どうしてあんなにおバカさんなんだろうね？",
+        "kr": "그 방패 든 악덕 상인이랑 내기했거든. 내가 천사의 이야기를 666명에게 노래로 전하기 전에, 현이 끊어져 멜로디가 끊길지 아닐지를 두고 말이야. 내가 지면 내 류트를 그 녀석한테 주고, 내가 이기면 그 녀석이 나랑 같이 여행하는 걸로…… 아하핫, 그 악마 어쩜 그렇게 멍청하지?",
+        "cn": "我和那个拿盾的奸商打了个赌，赌我在把天使的故事传唱给六百六十六个人之前，琴弦就会断裂，声音就会消散。输了我的琴归她，赢了她就跟我一起旅行——哈，小蓝，你说这恶魔怎么这么笨？"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_002"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "In a swampy tavern, the flightless 'Emperor' stood atop broken bottle shards and declared: 'Paradise lost? Simply mold one from the mud!' Sheesh, that moved me more than any poem I'd ever heard.",
+        "jp": "沼地の酒場で、あの飛べない「エンペラー」が割れた酒瓶を踏みつけながら言ってたんだ。「楽園が見つかんねぇなら、泥ん中で捏ね上げりゃいい！」ってね。いやぁ、あの言葉はこれまで聞いたどんな詩よりも心に響いたよ。",
+        "kr": "늪지대의 술집에서 그 날지 못하는 '엠퍼러'가 깨진 술병을 짓밟으며 말했지. “낙원을 못 찾는다면, 진흙탕에서 빚어내면 돼!”라고 말이야. 이야, 그 말은 지금까지 들었던 어떤 시보다도 가슴에 와닿았어.",
+        "cn": "在沼泽地的酒馆里，那个不会飞的“大帝”踩着碎酒瓶说：“找不到乐园，就在烂泥里捏一个！”哎呀，这话比我听过的所有诗歌都动听。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_003"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "The singer opened her mouth and all the clamoring dust turned to dew, like magic! I think a farewell ode to the statue is all I could've managed with my lyre. Well, should I drag her with us on our journey?",
+        "jp": "あの子が歌い出したら、騒がしく舞い上がってる塵ですら、キラキラした雫に変わるんだ。すごすぎだよね！あたしのリュートだけじゃ、石像にお別れの曲を弾いてあげるくらいしかできないもん。そうだ、あの子を攫って旅の道連れになってもらうってのはどうかな？",
+        "kr": "그 아이가 노래하기 시작하면, 요란하게 흩날리던 먼지조차도 반짝이는 이슬로 변해버려. 진짜 대단하지! 내 류트만으로는 석상에게 작별의 노래를 연주해 주는 정도밖에 못 하는걸. 그래, 그 아이를 확 납치해서 여행 동료로 만들어 버리는 건 어때?",
+        "cn": "那位歌手一开口，喧嚣的尘埃都落成了露水，太神了！单靠我的琴，大概只能给石像演奏一首送别曲。哎，你说，我拐她一起去旅行怎么样？"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_004"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Cyan, remember that quiet dragonslayer? I doodled a little flower on her sword when we left the tavern yesterday, so now she'll hear the lyre whenever she swings her blade. Nothing wrong with cutting a little loose, no matter what sort of quest you're on! What'cha looking at? She's headed our way? Let's skedaddle!",
+        "jp": "ねえシアン、あの竜殺しのこと、覚えてる？昨日酒場を出る時、あいつの剣にこっそりお花を描いてやったんだ。これであいつが剣を振るたび、あたしの演奏が聞こえるはずだよ。どんな使命があるかは知らないけど、あいつっていつもブスッとしてるし、もっとリラックスしたほうがいいでしょ！って、何見てるの？え、あいつがこっちに来てる！？さっさと逃げるよ！",
+        "kr": "저기 시안, 그 드래곤 사냥꾼 기억나? 어제 술집에서 나올 때, 걔 검에 몰래 꽃을 그려놨거든. 이제 걔가 검을 휘두를 때마다 내 연주 소리가 들릴 거야. 무슨 사명이 있는지는 모르겠지만, 걔는 맨날 뚱하게 있으니까 좀 릴랙스 하는 게 좋잖아! 그런데, 뭘 보는 거야? 어, 걔가 이쪽으로 온다고?! 빨리 도망가자!",
+        "cn": "小蓝，你还记得那个屠龙者吗？我昨天离开酒馆时在她剑身上偷偷画了一朵花，只要她挥剑，就会听到琴声。毕竟她太沉默了，无论有什么使命，轻松点总没坏处！你在看什么？她在往这边走？快跑！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_005"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "The dragon's snore, the elf's laughter… even the wind is no more, wonders of the land all gone from collective memory—Cyan! I was being all serious, and you're trying to sneak off with my apple collection?! Not that one, it's my precious!",
+        "jp": "ドラゴンの寝息は今や遠く、精霊の談笑も静まり返り、風さえもが口を閉ざす。そうした美しきものは、人々の記憶から零れ落ち――ちょっとシアン、人がせっかく真面目にやってるのに、何をこっそりつまみ食いしてるの！そのリンゴはあたしのとっておきだから、食べちゃダメ！",
+        "kr": "잠든 드래곤의 숨소리는 이제 멀어지고, 정령들의 담소도 잦아들며, 바람마저 입을 다문다. 그런 아름다운 것들은 사람들의 기억 속에서 흩어져 나가…… 잠깐 시안, 내가 모처럼 진지하게 하고 있는데, 몰래 뭘 집어먹고 있어! 그 사과는 내가 아껴둔 거니까 먹으면 안 돼!",
+        "cn": "巨龙的鼾声远了，精灵的嬉笑也没了，连风都变得沉默寡言，那些美好的东西正在从大家的记忆中流失——喂，小蓝，我难得说些正经话，你居然偷偷吃苹果！那个是我珍藏的，不许吃！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_006"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "I probably would've melted into the dark that night, if you hadn't licked me awake. That's when I got this halo and wings too… huh? Wait, did I actually lose myself in the abyss, and you're a god who saved me? Hey, don't gnaw on my lyre! I was wrong, you're the cutest, fluffiest Cyan I know!",
+        "jp": "あの晩、キミが起こしてくれなかったら、あたしは闇夜に飲まれちゃってたんだろうね。光輪と翼が出てきたのもあの時だし……あれ？もしかしてあの時、あたしはもう飲まれかけてたのかな？キミは実は、あたしを救ってくれた神様だとか？うわ、弦をかじらないでよ！悪かったって、キミはただの可愛いシアンだもんね！",
+        "kr": "그날 밤, 네가 안 깨워줬으면 난 아마 어두운 밤에 삼켜져 버렸겠지. 광륜이랑 날개가 튀어나온 것도 그때였고…… 어라? 설마 그때, 나 이미 삼켜진 거였나? 너 사실은, 나를 구해준 신님이라든가? 우왓, 현 깨물지 마! 잘못했다니까, 넌 그냥 귀여운 시안인 거지!",
+        "cn": "那晚要不是被你舔醒，我已经融化在黑夜里了吧。光环和翅膀也是那时候冒出来的……欸？难道其实我已经迷失过了？而你是救了我的神？哎，别啃我琴弦！我错了，你是最可爱的小蓝！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_007"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "The ashen mist's on its way here. It's scary, seeing every shade of color pale along with the land turning desolate. But that's where I'm headed anyways, because the angels of legend can light up every inch of this land—you wanna come with? Alright, hold on tight, and don't fall off my scarf this time!",
+        "jp": "灰色の霧が近づいてる。このままだと、色彩は剥がれ落ちて、土地は荒れ果てていくだろうね……本当に恐ろしいけど、それでもあたしは見に行きたいんだ。だって、伝説によると、天使はすべての土地を照らすものらしいから――キミもついてきたいの？しょうがないなぁ。じゃあ、しっかりあたしのストールに掴まっててよ。今度は絶対落ちちゃダメだからね！",
+        "kr": "잿빛 안개가 다가오고 있어. 이대로라면 색채는 바래지고 땅은 황폐해지겠지…… 진짜 무섭지만, 그래도 난 보러 가고 싶어. 그 왜 전설에 따르면, 천사는 모든 땅을 비추는 존재라는 것 같으니까…… 너도 따라오고 싶어? 어쩔 수 없네. 그럼 내 숄 꽉 잡아. 이번에는 절대 떨어지면 안 돼!",
+        "cn": "灰色的迷雾要飘过来了。色彩会剥落，土地会变得荒芜，真可怕。但我要去看看，因为传说中天使能照耀每一片土地——你要跟来？好吧，抓紧我的围巾，这回可别掉下去了！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_008"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "That King of Eternity said only stasis can resist oblivion. Heh, I don't think that's true. Let's go, Cyan, we'll tell Him—Apples, melodies, light, and flowers—are all way better than His lifeless soldiers for making everyone feel alive!",
+        "jp": "あの「永遠の王」が言うには、静止こそが忘却に対抗しうる唯一の方法らしいけど。ふんっ、あたしは違うと思うな。行こう、シアン。あいつに教えてやらなくちゃね――あいつの生気のない兵士たちよりも、リンゴとメロディー、天の光とお花のほうが、みんなに元気を届けられるんだってことを！",
+        "kr": "그 '영원의 왕'이 말하길, 정지야말로 망각에 맞설 수 있는 유일한 방법이라나 봐. 흥, 난 그렇게 생각 안 하거든. 가자, 시안. 그 녀석한테 알려 줘야지…… 그 녀석의 생기 없는 병사들보다는, 사과랑 멜로디, 하늘의 빛과 꽃이 모두에게 활기를 전해 줄 수 있다는 걸 말이야!",
+        "cn": "那位“永恒之王”说，只有静止能对抗遗忘。哈，我觉得不对。小蓝，走，咱们去告诉祂——苹果与旋律，天光与花朵，可比祂那些死气沉沉的士兵更能给人们带去活力！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_009"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "It's not seeing that's believing… it's because you believe… that you can see…",
+        "jp": "見えてるから信じるんじゃなくて……信じてるから……見えるんだ……",
+        "kr": "보이니까 믿는 게 아니라…… 믿으니까…… 보이는 거야……",
+        "cn": "不是因为看见才相信……是因为相信……才能看见……"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_010"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Yo, li'l cyan. This entire city calls me a fool on a quest for the angels, and you seem to be the only soul who doesn't hate me. Guess you could call this destiny? Alright, I'm calling you Cyan from now on. Want an apple?",
+        "jp": "やあやあ、青いおちびちゃん。この街の人はみんな、あたしのことを「天使を探してる間抜け」って呼んでのけ者にしてくるけど、キミだけはあたしを嫌わないでくれるみたいだね。これも何かの縁ってことで、そのきれいな青色にちなんで、キミのことはシアンって呼ぶよ。ほら、リンゴ食べる？",
+        "kr": "안녕~ 파란 꼬마 친구. 이 도시 사람들은 다들 나보고 '천사를 찾는 얼간이'라면서 따돌리는데, 너만큼은 나를 싫어하지 않는 모양이네. 이것도 다 인연이니까, 그 예쁜 파란색을 따서 시안이라고 부를게. 자, 사과 먹을래?",
+        "cn": "哟，蓝色的小家伙。这座城市里的人都叫我寻找天使的傻子，只有你好像不讨厌我。这也算是一种缘分，以后我就叫你小蓝好了。要吃苹果吗？"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_011"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "So you mean, I should use my abdominal muscles to swing my lyre…",
+        "jp": "つまりは、腰を入れてリュートをブン回せってことだよね……",
+        "kr": "요컨대, 허리에 힘주고 류트를 붕 휘두르라는 말이네……",
+        "cn": "也就是说，要用上腰力来抡琴……"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_012"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "Wow! What's this? A mysterious amulet that can double your luck? Or a map that'll bring us to the angels? Thanks, Cyan!",
+        "jp": "わお！なにこれ？運気倍増の不思議なお守り？それとも、天使の故郷に通じる地図だとか？とにかくありがとね、シアン！",
+        "kr": "와우! 이거 뭐야? 운이 확 좋아지는 신비한 부적? 아니면 천사의 고향으로 이어지는 지도라든가? 아무튼 고마워, 시안!",
+        "cn": "哇哦！这是什么？一种能让好运翻倍的神秘护符？还是通往天使故乡的地图？总之，谢啦，小蓝！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_013"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "I always feel like there's some special power in my lyre playing. What if… singing the angels' songs will turn me into one of them?! What's with the look, Cyan? A girl can dream.",
+        "jp": "なんかさ、今のあたしの音には特別な力があるような気がするんだ。もしかして、天使の物語をずーっと歌い伝えていけば、あたしも天使になれちゃったりして！？ちょっとシアン、何その目。夢を見るのは自由でしょ。",
+        "kr": "왠지 말이야, 지금 내 연주에는 특별한 힘이 있는 것 같은 느낌이 들어. 혹시 천사의 이야기를 계속 노래하다 보면, 나도 천사가 될 수 있다거나?! 잠깐 시안, 뭐야 그 눈빛. 꿈꾸는 건 자유잖아.",
+        "cn": "总觉得我现在的琴声里有种特别的力量。难道只要一直坚持传唱天使的故事，我也能变成天使？！干嘛，小蓝，你的那个眼神，想也不行啊。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_014"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "Friends, let us add a new chapter to our story!",
+        "jp": "楽団のみんな、新たな一章のページをめくろうじゃないか！",
+        "kr": "악단의 벗들이여, 새로운 악장의 페이지를 넘겨 보자꾸나!",
+        "cn": "旅伴们，让我们翻开新篇章吧！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_017"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Follow my lyre if you get lost, for I am the heraldic spearhead!",
+        "jp": "迷える時は我が音を聴くが良い。私が先頭を歩こう！",
+        "kr": "길을 잃거든 내 소리에 귀를 기울여라. 내가 앞장서겠다!",
+        "cn": "迷路的话就听我的琴声，我会走在最前面！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_018"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "For the stories yet untold—we move!",
+        "jp": "いまだ歌われざる物語のために――いざ往かん！",
+        "kr": "아직 노래가 되지 않은 이야기들을 위하여…… 자, 가자!",
+        "cn": "为了那些还没被唱进歌谣的故事——出发！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_019"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Ssh—The breeze's brought bards a new epic. Listen carefully.",
+        "jp": "シーッ――風が届けてくれた新しい詩に、耳を澄ませてみて。",
+        "kr": "쉿…… 바람이 실어 온 새 노래에 귀를 기울여 봐.",
+        "cn": "嘘——风带来了新的诗篇，诸位，请仔细听。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_020"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Let's send a little melody over to our friends!",
+        "jp": "我が友たちにメロディーを届けよう！",
+        "kr": "내 벗들에게 멜로디를 전하리라!",
+        "cn": "给朋友们带去一点旋律吧！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_021"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "And what bardic tale are you in the mood for today?",
+        "jp": "みんな、どの叙事詩がご希望かな？",
+        "kr": "다들, 어떤 서사시를 바라시나?",
+        "cn": "各位，想听哪一段史诗？"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_022"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "Now this is my stage!",
+        "jp": "これぞ我がステージ！",
+        "kr": "이곳이 바로 내 스테이지!",
+        "cn": "这里就是我的舞台！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_023"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "Let's recreate the legends, right here and now!",
+        "jp": "今ここに、伝説を蘇らせよう！",
+        "kr": "지금 이곳에, 전설을 다시 깨우리라!",
+        "cn": "就在这里，让传说重现吧！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_024"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Holy Oracle!",
+        "jp": "オラクル！",
+        "kr": "오라클!",
+        "cn": "神谕！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_025"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Evangelium!",
+        "jp": "ゴスペル！",
+        "kr": "가스펠!",
+        "cn": "福音！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_026"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Music notes!",
+        "jp": "ミュージカル・ノーツ！",
+        "kr": "뮤지컬 노트!",
+        "cn": "音符！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_027"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "Honey apple pie!",
+        "jp": "ハニー・アップルパイ！",
+        "kr": "허니 애플파이!",
+        "cn": "蜂蜜苹果派！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_028"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "I was glowing? Dunno, I was just strumming my lyre and saving lives!",
+        "jp": "さっき光ってた？あたしが？全然気付かなかったよ、演奏と救援で必死だったから！",
+        "kr": "방금 빛났다고? 내가? 전혀 몰랐어. 연주하고 구조하느라 필사적이었으니까!",
+        "cn": "刚才我发光了？不知道啊，我光顾着弹琴和救人了！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_029"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "A perfect curtain drop! Cyan, got that ad-libbed victory hymn written down yet?",
+        "jp": "完璧な幕引きだね！シアン、さっき即興で作った勝利の賛歌はちゃんと覚えといてくれた？",
+        "kr": "완벽한 마무리네! 시안, 아까 즉석에서 만든 승리의 찬가는 제대로 기억해 뒀어?",
+        "cn": "完美的落幕！小蓝，刚才那首即兴创作的胜利赞歌记下来没？"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_030"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "Our client's still plenty happy, heheh. Cyan, let's go wrap things up and grab some grub!",
+        "jp": "依頼人もそれなりに満足してくれたみたい。へへっ、それじゃ何か食べて打ち上げしよう、シアン！",
+        "kr": "의뢰인도 나름대로 만족한 모양이야. 헤헷, 그럼 뭐라도 먹으면서 뒤풀이하자, 시안!",
+        "cn": "雇主还算满意，嘿嘿，小蓝，走，收工吃饭！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_031"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Run, Cyan! Oh, take my lyre with you! It's worth more than my life!",
+        "jp": "シアン、早く逃げて！あっ、あたしのリュートも背負っていってね！命より大事なものだから！",
+        "kr": "시안, 빨리 도망가! 아, 내 류트도 메고 가! 목숨보다 소중한 거니까!",
+        "cn": "快跑，小蓝！啊，背上我的琴！这可比我的命还重要！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_032"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Not a bad spot to practice my lyre.",
+        "jp": "なかなか良い場所だね。リュートの練習にもってこいだ。",
+        "kr": "꽤 괜찮은 장소네. 류트 연습하기에 딱 좋겠어.",
+        "cn": "这地方环境不错，适合练琴。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_033"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Woah! I just styled my hair, you know! Don't chew it off!",
+        "jp": "うわっ！……髪をかじるのやめてよ、さっきセットしたばっかなのに！",
+        "kr": "우왓! ……머리카락 깨물지 마. 방금 막 세팅했다고!",
+        "cn": "哇！……别咬我的头发，这可是刚打理好的！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_034"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "Yo! Yet another perfect day for an adventure!",
+        "jp": "やっほー、今日も冒険日和だね！",
+        "kr": "야호~ 오늘도 모험하기 좋은 날이네!",
+        "cn": "哟，今天也是个适合冒险的好日子！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_036"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_037"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "Wow, so lively. You can watch the magic show if you want, Cyan. I'll join you in a bit. It's a sacred day for me, so my lyre's music has to linger on the wind a little. Leaves, lakes, and light! Oh—save me a glass of cider though!",
+        "jp": "大盛り上がりだねえ。マジックショーが見たいなら、先に行ってていいよ、シアン。あたしは後で行くからさ。何しろ今日は神聖な日だし、あたしの演奏を風や木の葉、湖や天の光にしばらく聴かせてあげないと！あっ、シードルを一杯取っといてね！",
+        "kr": "엄청 시끌벅적하네. 마술 쇼가 보고 싶으면 먼저 가 있어도 돼, 시안. 난 나중에 갈 테니까. 어쨌든 오늘은 신성한 날이고, 내 연주를 바람이랑 나뭇잎, 호수와 하늘의 빛에게 잠시 들려줘야 하거든! 아, 사과주 한 잔 챙겨놔!",
+        "cn": "真热闹啊。小蓝，想看魔法秀就去吧，我等会儿就来。因为这是个神圣的日子，我的琴声要为风，为树叶，为湖泊与天光停留片刻！啊——记得帮我留一杯苹果酒！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_038"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Cyan, here's an apple, catch!",
+        "jp": "シアン、リンゴだよ、キャッチして！",
+        "kr": "시안, 사과야. 받아!",
+        "cn": "小蓝，接住这个苹果！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_042"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Cyan, it's actually your birthday today! Look, I got the apple pies and cider here all ready! Don't give me those eyes, hey—what's wrong with taking the chance to indulge a little? Happy birthday!",
+        "jp": "シアン、実はね、今日はキミの誕生日なんだよ！ほら見て、アップルパイもアップルミードも買ってきたんだから！――そんな顔しないでよ、たまには口実をつけてぱーっと羽目を外してもいいでしょ？ハッピーバースデー！",
+        "kr": "시안, 사실 말이지, 오늘은 네 생일이야! 자 봐봐, 애플파이랑 사과벌꿀주도 사 왔다니까! ……그런 표정 짓지 마. 가끔은 핑계 대고 마음껏 신나게 놀아도 되잖아? 해피 버스데이!",
+        "cn": "小蓝，今天其实是你生日！你看，苹果派和苹果蜜酿都买好了！——别用这种眼神看我嘛，我想找借口放纵一下不行吗？生日快乐！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_043"
+    },
+    {
+      "id": "char_1041_angel2_iteration#6_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "What exactly are angels? And why am I on a quest for them? Why do I play music? People love asking me questions, but they hate complicated answers. So, on this beautiful day, I've decided to give them the same simple answer—it's all for apple pie!",
+        "jp": "天使って結局何なの？何のために天使を探してるの？音楽を奏でてる目的は？って、みんなあれこれ聞いてくるくせに、小難しい答えは聞きたがらないんだよね。だから、この素晴らしい記念日に、そういう疑問へまとめて一つの答えを返してあげることにしたんだ。その答えっていうのは――アップルパイだよ！",
+        "kr": "천사라는 건 결국 뭐야? 뭐 때문에 천사를 찾고 있어? 음악을 연주하는 목적은? 등등. 다들 이것저것 물어보는 주제에, 정작 복잡한 대답은 듣기 싫어한단 말이지. 그래서 이 멋진 기념일에, 그런 의문들을 모아서 하나의 답을 들려 주기로 했어. 그 답이 뭐냐면…… 애플파이야!",
+        "cn": "天使究竟是什么？寻找天使是为了什么？演奏音乐又是为了什么？人们总是问来问去，却不想听复杂的答案，所以，在这个美好的日子里，我决定给这些问题一个统一的回复——是苹果派！"
+      },
+      "asset": "char_1041_angel2_iteration#6/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Shannon Tarbet",
+      "global": "Shannon Tarbet"
+    },
+    "cn": {
+      "native": "蔡书瑾",
+      "global": "Shujin Cai"
+    },
+    "jp": {
+      "native": "石見舞菜香",
+      "global": "Manaka Iwami"
+    },
+    "kr": {
+      "native": "이지현",
+      "global": "Lee Ji-hyun"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

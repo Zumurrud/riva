@@ -1,0 +1,644 @@
+{
+  "charid": "char_4225_tanya",
+  "nameid": "tanya",
+  "names": {
+    "en": "Crackborne",
+    "jp": "クラックボーン",
+    "kr": "크랙본",
+    "cn": "裂响"
+  },
+  "voices": [
+    {
+      "id": "char_4225_tanya_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "'Assistant'? Just tell me what to do. Doesn't matter if I know how. I can learn, as long as you can teach me.",
+        "jp": "「助手」？あたしにしてほしいことがあるなら、直接言って。大丈夫、わからないことは覚えるから。あなたが教えてくれる気があるならだけど。",
+        "kr": "'조수'? 나한테 시키고 싶은 게 있으면 직접 말해. 괜찮아, 모르는 건 배우면 되니까. 네가 가르쳐 줄 생각이 있다면 말이지만.",
+        "cn": "“助理”？需要我做些什么，你直接告诉我好了。没关系，不会的部分我可以学，只要你愿意教我。"
+      },
+      "asset": "char_4225_tanya/CN_001"
+    },
+    {
+      "id": "char_4225_tanya_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "My birthplace and background? Didn't I have those on my resumé? I don't mind you asking, there's just nothing worth mentioning. Sorry, I'm no good at small talk. Mm, maybe you're right. Maybe I'll get better at it one day, but right now, I just work harder when I get time to chat.",
+        "jp": "出身地と今までの経歴？全部履歴書に書いてあるはずだけど？訊かれるのが嫌ってわけじゃなくて、本当に話せることがないんだ。ごめん、雑談には慣れてなくて。そうだね、ドクターの言う通り、そのうち慣れていくかもしれないけど、今はおしゃべりより、ちょっとでも多く仕事がしたい。",
+        "kr": "출신지와 지금까지의 경력? 전부 이력서에 적혀 있을 텐데? 물어보는 게 싫은 건 아니고, 진짜로 말할 게 없어. 미안, 잡담은 익숙하지 않아서. 그래, 박사 말대로 언젠가 익숙해질지도 모르지만, 지금은 얘기하는 것보단 조금이라도 더 일하고 싶어.",
+        "cn": "出身地和成长经历？这些不是都写在简历上了吗？我不介意你问，只是真的没什么好讲的。抱歉，我不擅长闲聊。嗯，就像你说的，也许将来我会习惯吧，但现在，有闲谈的工夫，不如多干点活。"
+      },
+      "asset": "char_4225_tanya/CN_002"
+    },
+    {
+      "id": "char_4225_tanya_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Something off about this piece of paper? You're right. Someone stuck this odd scrap sheet to my door, and I don't want it going to waste, so I'm practicing my writing on it—Oh, it's an invitation to a party? *sigh* I couldn't read it back then. Besides, the date here was last week.",
+        "jp": "あたしのメモ用紙が変だって？そうだね。誰かが部屋のドアに変な紙を貼っていったんだけど、捨てるのがもったいないし、字の練習に使っていたんだ――えっ、舞踏会の招待状？しょうがない。見た時はなんて書いてるか読めなかったんだ。それに、日付だって先週のものだし。",
+        "kr": "내 메모지가 이상하다고? 그러게. 누가 방문에 이상한 종이를 붙여놓고 갔는데, 버리는 게 아까워서 글씨 연습에 쓰고 있었어…… 어, 무도회 초대장이라고? 어쩔 수 없지. 봤을 때는 뭐라고 쓰여 있는지 읽을 수가 없었어. 게다가, 날짜도 지난주 거고.",
+        "cn": "我的草稿纸看着有些奇怪？的确。有人在我门上贴了奇怪的纸条，扔了浪费，干脆用来练字——哦，原来是联谊舞会的邀请函？没办法，我当时没认出上面写的字。再说，这个日期也已经是上周了。"
+      },
+      "asset": "char_4225_tanya/CN_003"
+    },
+    {
+      "id": "char_4225_tanya_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "Zelgrad… I was born on its foundations. After I grew up, I took up Mama and Papa's gear, and kept building the city. We built the dormitory ten stories high, but it still couldn't compare to that stone wall. Lies, cover-ups, I don't give a crap, but why'd they have to destroy our home?",
+        "jp": "あたしはゼルグラードのインフラの上で生まれた。大きくなってからは、両親の仕事を受け継いで、この都市の建設を続けてきたんだ。あたしたちは共同宿舎を十階まで作ったけど、それでもあの石塀のてっぺんを超すことはできなかった。あいつらに騙されるのも隠し事されるのも別にいいよ。けど、どうしてあたしたちの家は壊されなきゃならなかったの？",
+        "kr": "나는 젤그라드의 기반 시설 위에서 태어났어. 크고 나서는 부모님 일을 물려받아 이 도시의 건설을 계속했고. 우리는 공동 숙소를 10층까지 만들었지만, 그래도 저 돌담 꼭대기를 넘을 수는 없었어. 그놈들이 우릴 속이는 것도, 뭔가를 숨기는 것도 딱히 상관없어. 그런데, 왜 우리 집까지 부숴야 했던 거야?",
+        "cn": "泽尔格勒，我出生在它的地基上。长大后，我就接了父母的班，继续修建这座城市。我们把集体宿舍修到了十层高，还是高不过那堵石墙。我不介意他们隐瞒欺骗，但为什么非得毁掉我们的家？"
+      },
+      "asset": "char_4225_tanya/CN_004"
+    },
+    {
+      "id": "char_4225_tanya_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "The thing I picked up off the ground? Nothing, just an empty pill bottle. What do you mean, 'it's dirty'? Medicine kills disease. Once I wash it, Grisha and Masha will have the building blocks they always wanted. I collected a lot of bottles like this one…",
+        "jp": "何を拾ったかって？大したものじゃない、ただの空の薬瓶。汚いわけないでしょ。薬は病気を殺してくれるものなんだから。きれいに洗ったやつを、グリシャとマーシャが積み木にして遊ぶんだ。こういう薬瓶、結構いっぱい集めたな……",
+        "kr": "뭘 주웠냐고? 대단한 건 아니고, 그냥 빈 약병. 더러울 리 없잖아. 약은 질병을 죽여주는 거니까. 깨끗하게 씻어둔 걸 그리샤랑 마샤가 나무 블록처럼 쌓으면서 놀아. 이런 약병, 꽤 많이 모았지……",
+        "cn": "刚在地上捡的东西？没什么，只是一个空药瓶。怎么会脏呢，药可是能杀死疾病的东西。洗干净之后，格里沙和玛莎会拿它们当积木玩。像这样的药瓶，我已经攒了许多……"
+      },
+      "asset": "char_4225_tanya/CN_005"
+    },
+    {
+      "id": "char_4225_tanya_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "Lyudmila and I? No, you got it wrong. Calling ourselves 'Reunion' wasn't her idea. Back then, most people in the city didn't really know what Reunion stood for or what they did, but a name that brings change is enough to make it happen when you're talking life or death.",
+        "jp": "あたしとリュドミラが？いや、誤解。あたしがゼルグラードで「レユニオン」を名乗ったのは、あの子の考えじゃない。当時、都市の大半の人たちはレユニオンの主張とか、やったこととか知りもしなかった。だけど、生きるか死ぬかって状況の時に、革命とセットで聞く名前って、十分事態を動かすきっかけになりうるんだ。",
+        "kr": "나랑 류드밀라가? 아니, 오해야. 내가 젤그라드에서 '리유니온' 이름을 쓴 건 걔 생각이 아냐. 그때 도시 사람들 대부분은 리유니온이 하는 주장이나 일 같은 건 아예 몰랐어. 그래도 죽느냐 사느냐 하는 상황에서, 항상 혁명과 세트로 들리던 그 이름은 충분히 상황을 움직일 계기가 될 수 있거든.",
+        "cn": "我和柳德米拉？不，你误会了，在泽尔格勒自称“整合运动”不是她的主意。当时城里大部分人并不清楚他们的主张和事迹，但在生死的困境里，一个常与改变挂钩的名字，足以成为改变的开端。"
+      },
+      "asset": "char_4225_tanya/CN_006"
+    },
+    {
+      "id": "char_4225_tanya_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "I got something to report. I've been helping out at Engineering lately, and uh… got paid today. I don't know if Rhodes Island's rules allow that—Really? I'll eat it without worry then. Hmm? No, of course it's not money. It's some vegetable stew that Alanna lady gave me.",
+        "jp": "ちょっといい？この前エンジニア部の雑用を手伝って、今日その報酬を受け取ったんだ。ロドスの決まりではこういうのが問題ないかわかんなくて――そう、なら安心して持って帰って食べるよ。ん？もちろんお金じゃない。アランナって人がくれたシチューだよ。",
+        "kr": "잠깐 괜찮아? 얼마 전에 엔지니어링부의 잡일을 도와줬는데, 오늘 그 보수를 받았거든. 로도스 아일랜드 규정상으론 이런 게 문제없는지 잘 몰라서…… 그래. 그러면 안심하고 가져가서 먹을게. 응? 물론 돈은 아냐. 알라나라는 사람이 준 스튜야.",
+        "cn": "有件事。前段时间我帮工程部的人做了点杂活，今天收到了报酬。我不知道这种事合不合罗德岛的规矩——这样吗，那我就放心带回去吃了。嗯？当然不是钱，是那个叫阿兰娜的送来的炖菜。"
+      },
+      "asset": "char_4225_tanya/CN_007"
+    },
+    {
+      "id": "char_4225_tanya_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Sorry to bother you, but how do you say these words? 'Agony', 'oath', 'adore', and 'remorse'. Oh, I see. Thanks. What book am I reading? I just grabbed a random one from the library. I heard it's a popular new romance novel, but I don't get the people in the story, so I can't really say if I like it.",
+        "jp": "ちょっといいかな？この言葉の読み方を教えてほしい。「九腸寸断」、「誓い」、「愛慕」、それと「悔恨」……なるほど、ありがとう。何を読んでるのかって？図書室から適当に持ってきた本。最近流行ってるロマンス小説らしいけど、出てくる人らの考えがさっぱりだから、本当にこの本で合ってるかもわかんない。",
+        "kr": "잠깐 괜찮을까? 이 단어들 읽는 방법 좀 알려줬으면 해서. '단장지애', '맹세', '애모', 그리고 '회한'…… 그렇구나. 고마워. 뭘 읽고 있냐고? 도서실에서 적당히 가져온 책이야. 요즘 유행하는 로맨스 소설이라던데, 나오는 사람들의 생각을 도통 모르겠어서, 진짜 이 책이 맞는지도 모르겠어.",
+        "cn": "打扰一下，请问这几个词怎么读？“撕心裂肺”“誓言”“爱慕”和“悔恨”，哦。谢谢。在看什么书？从图书室随便拿的。听说是最近流行的浪漫小说，不过我读不懂里面的人，所以也没办法确定。"
+      },
+      "asset": "char_4225_tanya/CN_008"
+    },
+    {
+      "id": "char_4225_tanya_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "As I walked in, I suddenly realized I've been talking a lot more since I came here. Words are like water pouring from a kettle. The more you say, the lighter your heart gets. This feeling of lightness makes me anxious, so I'll be going as soon as my shift is over. But I'm coming on time tomorrow, Doctor.",
+        "jp": "さっき部屋に入ってきた時、ふと気づいたんだ。ロドスではずいぶん口数が増えたなって。まるで水筒から水を注ぐみたいに、話せば話すほど心が軽くなって、あたしは、そのふわふわした軽い感覚が怖い。だから今日は定時になったらすぐに帰らせてもらうけど……明日もまた時間通りに来るよ、ドクター。",
+        "kr": "아까 방에 들어왔을 때, 문득 깨달았어. 로도스 아일랜드에서는 꽤 말수가 늘었구나 하고. 마치 물통에서 물을 따르는 것처럼, 말하면 할수록 마음이 가벼워져서, 나는 그 둥둥 뜬 것 같은 가벼운 감각이 무서워. 그러니까 오늘은 정시가 되면 바로 돌아갈게. 그래도 내일 또 시간 맞춰서 올 거야, 박사.",
+        "cn": "刚刚走进来的时候我突然意识到，我在这里说的话越来越多了。说话像从水壶里倒水，说得越多心里就越轻。我害怕轻飘飘的感觉，所以今天一到下班时间我立刻就走。但明天我还是会准时来，博士。"
+      },
+      "asset": "char_4225_tanya/CN_009"
+    },
+    {
+      "id": "char_4225_tanya_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Napping during work hours, not scared of what the boss might say… Wait, I think that <i>is</i> the boss.",
+        "jp": "勤務時間中に居眠りなんて、上司に怒られるんじゃないの……違うな、こいつがその上司だった。",
+        "kr": "근무 시간에 졸다니, 상사한테 혼나는 거 아닌가…… 아니다. 이 녀석이 그 상사였지.",
+        "cn": "上班时间偷懒打盹，也不怕被上司批评……不对，这家伙好像就是上司。"
+      },
+      "asset": "char_4225_tanya/CN_010"
+    },
+    {
+      "id": "char_4225_tanya_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Hello, I'm Tonya. Lyudmila said I could find work here, and get the kids treated at the same time—Yes, they're my little brother and sister. Come, say hello to the Doctor.",
+        "jp": "どうも、あたしはトーニャ。リュドミラから、ここなら仕事が見つかるし、ついでにうちのチビたちの治療もできると聞いて来た――うん、そこにいるのがあたしの弟と妹だよ。ほら、おいで、ドクターに挨拶しなさい。",
+        "kr": "안녕, 나는 토냐야. 류드밀라한테 여기서는 일도 찾을 수 있고, 겸사겸사 우리 애들 치료도 할 수 있다고 들어서 왔어…… 응. 저기 있는 게 내 동생들이야. 자, 이리 와. 박사한테 인사해.",
+        "cn": "你好，我是瑭雅，柳德米拉说我能在这里找到工作，顺便给孩子们治病——对，那几个就是我的弟弟妹妹。都过来，和博士打个招呼吧。"
+      },
+      "asset": "char_4225_tanya/CN_011"
+    },
+    {
+      "id": "char_4225_tanya_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Do I have to do things this way? Just checking. I can do them, don't matter if they're good or bad.",
+        "jp": "本当にこうしなきゃいけないの？いや、ただの確認。やれと言われたらやる。それが善いことか残酷なことかなんて関係ない。",
+        "kr": "진짜 이렇게 해야 돼? 아니, 그냥 확인. 하라면 해. 그게 좋은 일이든 잔혹한 일이든 상관없어.",
+        "cn": "一定要这样做吗？只是确认一下。我可以做这些事，跟它们是善良或残忍无关。"
+      },
+      "asset": "char_4225_tanya/CN_012"
+    },
+    {
+      "id": "char_4225_tanya_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "Let go, Grisha, it's not a toy. Masha, please, give me that ribbon. Okay, you can wear the medal to bed, as long as the Doctor says it's okay—Sorry, Doctor. They really wanted to see the promotion ceremony.",
+        "jp": "放しなさい、グリシャ。これはおもちゃじゃないんだぞ。マーシャ、頼むからそのリボンを返して。わかった、ドクターの許可がもらえれば、今夜はメダルをつけて寝てもいいよ――ごめん、ドクター。こいつらがどうしても昇進式来たいと騒ぐから。",
+        "kr": "좀 놔 봐, 그리샤. 이건 장난감이 아니라고. 마샤, 부탁이니까 그 리본 좀 돌려줘. 알았어. 박사가 허락하면, 오늘 밤은 훈장을 달고 자도 돼…… 미안, 박사. 이 녀석들이 승진식에 오고 싶다고 떼를 써서 말이야.",
+        "cn": "快松开，格里沙，这不是玩具。玛莎，拜托，把那根丝带给我。行，你们晚上可以戴着勋章睡觉，只要博士允许——抱歉，博士，他们吵着要来参加晋升仪式。"
+      },
+      "asset": "char_4225_tanya/CN_013"
+    },
+    {
+      "id": "char_4225_tanya_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "What good does this medal do? No, I'm not talking about my salary or my prescription. I mean, once I accept it, will I be able to do more, save more people?",
+        "jp": "このメダルがあると、どれくらい良くなるの？いや、給料とか薬の支給の話じゃない。あたしが訊きたいのは、このメダルを受け取ったら、あたしはもっとたくさんのことができるようになって、もっと多くの人を救えるようになるのかってことだよ。",
+        "kr": "이 훈장이 있으면 얼마나 나아지는 거야? 아니, 월급이나 약 배급 얘기가 아냐. 내가 묻고 싶은 건, 이 훈장을 받으면 내가 더 많은 걸 할 수 있게 되고, 더 많은 사람을 구할 수 있게 되는 거냐는 거지.",
+        "cn": "这枚勋章，能带来多大改善？不，我说的不是我的薪资或是药物配给。我是想问，接过这枚勋章后，我是不是就可以做更多事，救更多人？"
+      },
+      "asset": "char_4225_tanya/CN_014"
+    },
+    {
+      "id": "char_4225_tanya_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "As you say.",
+        "jp": "言うとおりにするよ。",
+        "kr": "말하는 대로 할게.",
+        "cn": "听你的。"
+      },
+      "asset": "char_4225_tanya/CN_017"
+    },
+    {
+      "id": "char_4225_tanya_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "I'll do my best.",
+        "jp": "やれるだけやる。",
+        "kr": "할 수 있는 만큼 해 볼게.",
+        "cn": "尽我所能。"
+      },
+      "asset": "char_4225_tanya/CN_018"
+    },
+    {
+      "id": "char_4225_tanya_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Steady hands, quick feet, clear head.",
+        "jp": "手は正確に、足は速く、頭は冷静に。",
+        "kr": "손은 정확하게, 발은 빠르게, 머리는 냉정하게.",
+        "cn": "手要稳，腿要快，头脑要清醒。"
+      },
+      "asset": "char_4225_tanya/CN_019"
+    },
+    {
+      "id": "char_4225_tanya_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Deep breaths. Hands, no shaking. Double-check before hitting.",
+        "jp": "深呼吸。手元が狂わないように、よく狙ってから打つ。",
+        "kr": "심호흡. 손 떨리지 않게, 잘 조준하고 치자.",
+        "cn": "深呼吸，手不要抖，看准了再打。"
+      },
+      "asset": "char_4225_tanya/CN_020"
+    },
+    {
+      "id": "char_4225_tanya_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Me?",
+        "jp": "あたし？",
+        "kr": "나?",
+        "cn": "我吗？"
+      },
+      "asset": "char_4225_tanya/CN_021"
+    },
+    {
+      "id": "char_4225_tanya_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "Mm. I'm ready.",
+        "jp": "うん、準備はできてる。",
+        "kr": "응, 준비됐어.",
+        "cn": "嗯，准备好了。"
+      },
+      "asset": "char_4225_tanya/CN_022"
+    },
+    {
+      "id": "char_4225_tanya_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "I go anywhere.",
+        "jp": "なんでもいい。",
+        "kr": "뭐든 상관없어.",
+        "cn": "都可以。"
+      },
+      "asset": "char_4225_tanya/CN_023"
+    },
+    {
+      "id": "char_4225_tanya_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "You're the boss.",
+        "jp": "あんたが決めて。",
+        "kr": "네가 정해.",
+        "cn": "你来决定。"
+      },
+      "asset": "char_4225_tanya/CN_024"
+    },
+    {
+      "id": "char_4225_tanya_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Little kids hit harder than this.",
+        "jp": "この程度の力じゃ、子供にも負ける。",
+        "kr": "이 정도 힘이면 애들한테도 져.",
+        "cn": "就这点力气，连小孩子都不如。"
+      },
+      "asset": "char_4225_tanya/CN_025"
+    },
+    {
+      "id": "char_4225_tanya_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "A scratch like this is nothing.",
+        "jp": "この程度の怪我、気にするほどじゃない。",
+        "kr": "이 정도 상처는 신경 쓸 정도도 아냐.",
+        "cn": "就这点伤，我都没当回事。"
+      },
+      "asset": "char_4225_tanya/CN_026"
+    },
+    {
+      "id": "char_4225_tanya_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "'Stop resisting'? Do you think we're idiots?",
+        "jp": "「抵抗をやめろ」って？自分以外は全員間抜けだとでも思ってるの？",
+        "kr": "“저항을 멈춰라”라고? 자기 빼곤 다 멍청이인 줄 아나?",
+        "cn": "“放弃抵抗”？你当所有人都是蠢货吗？"
+      },
+      "asset": "char_4225_tanya/CN_027"
+    },
+    {
+      "id": "char_4225_tanya_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "'Drop your weapons'? Why not just kill ourselves?",
+        "jp": "「武器を捨てろ」？それ死ねって言うのと何が違うの？",
+        "kr": "“무기를 버려라”? 그게 죽으라는 말이랑 뭐가 달라?",
+        "cn": "“放下武器”？那和送命有什么区别？"
+      },
+      "asset": "char_4225_tanya/CN_028"
+    },
+    {
+      "id": "char_4225_tanya_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Still stressed about what happened, or glad it's over? Haha… I don't know why I'm laughing either.",
+        "jp": "どうした、今更怖くなった？それとも安心した？はは……あたしも自分が何を笑っているのかわからないな。",
+        "kr": "왜, 이제 와서 무서워졌어? 아니면 안심했어? 하하…… 나도 내가 왜 웃는지 모르겠네.",
+        "cn": "怎么了，你在后怕吗，还是在庆幸？哈哈……我也不知道自己在笑什么。"
+      },
+      "asset": "char_4225_tanya/CN_029"
+    },
+    {
+      "id": "char_4225_tanya_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "No matter how glorious sacrifice is, I hope we need less of it in the future. You protected us. You did very good.",
+        "jp": "犠牲は、どんなに素晴らしい目的があっても、なるべく少ない方がいい。ドクターはあたしたちを守った、よくやったよ。",
+        "kr": "희생은, 아무리 훌륭한 목적이 있어도, 될수록 적은 게 좋아. 박사는 우리를 지켰어. 잘했어.",
+        "cn": "牺牲，哪怕再崇高，我也希望越少越好。你保护了我们，你做得很好。"
+      },
+      "asset": "char_4225_tanya/CN_030"
+    },
+    {
+      "id": "char_4225_tanya_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "I want to save just one more soul. If we get another shot or not, this is your call. And I'm waiting on it.",
+        "jp": "あたしはただ、一人でも多くの人を助けたいだけ。もう一回チャレンジする機会を掴みに行くかは、あんた次第だ。ドクターの決断に従うよ。",
+        "kr": "나는 그냥 한 사람이라도 더 많은 사람을 구하고 싶을 뿐이야. 한 번 더 시도할 기회를 잡으러 갈지는 너한테 달렸고. 박사 판단에 따를게.",
+        "cn": "我只是想多救下一个。我们还有没有再拼一次的机会，你说了算。我等着你的决定。"
+      },
+      "asset": "char_4225_tanya/CN_031"
+    },
+    {
+      "id": "char_4225_tanya_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Can I live with that…? Of course not.",
+        "jp": "悔しいか？……悔しくないわけない。",
+        "kr": "분하냐고? ……안 분할 리가 없지.",
+        "cn": "甘心吗？……当然不。"
+      },
+      "asset": "char_4225_tanya/CN_032"
+    },
+    {
+      "id": "char_4225_tanya_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Big bed, but I have to stay in the ward with the kids every night, so I can't sleep in it. Shame.",
+        "jp": "広いベッドだね。だけど、毎晩病室に付き添いに行くから使わないかもな。残念。",
+        "kr": "넓은 침대네. 하지만 매일 병실에 간병하러 가니까 못 쓸지도. 아깝네.",
+        "cn": "很宽敞的床铺。但是我每晚都要去病房陪护，倒是用不上，可惜了。"
+      },
+      "asset": "char_4225_tanya/CN_033"
+    },
+    {
+      "id": "char_4225_tanya_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "You scared me. Incredible.",
+        "jp": "驚いたよ。さすがだね。",
+        "kr": "놀랐어. 역시 대단하네.",
+        "cn": "被你吓到了。真厉害。"
+      },
+      "asset": "char_4225_tanya/CN_034"
+    },
+    {
+      "id": "char_4225_tanya_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "You like watching people work? I don't mind, it will not bother me. Be even better if you want to help out.",
+        "jp": "人が働いているのを見るのが好きなの？いいよ、邪魔とは思わないし。たまに手を貸してくれるなら、なおいいんだけど。",
+        "kr": "남이 일하는 걸 보는 게 좋아? 괜찮아. 방해라고 생각하지는 않으니까. 가끔 손도 빌려주면 더 좋겠지만.",
+        "cn": "你很喜欢看着别人工作吗？我没意见，你不会影响到我的。如果你愿意偶尔搭把手就更好了。"
+      },
+      "asset": "char_4225_tanya/CN_036"
+    },
+    {
+      "id": "char_4225_tanya_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4225_tanya/CN_037"
+    },
+    {
+      "id": "char_4225_tanya_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "Strung lights and parties are all new to me. Thanks for bringing me up here so I can see. In a few hours, I have to go make dinner, get the children from class, change my bandages, and clean up the dormitory. I really want to watch this with you a bit longer, Doctor, but…",
+        "jp": "イルミネーションも舞踏会も、あたしにとっては新鮮だ。景色が見える高い所まで連れて来てくれてありがとう。あと数時間したら、夕飯の準備をして、グリシャたちを迎えに行って、自分の薬を換えて、それから宿舎の掃除もしなきゃ。ドクター、本当はもっとここで一緒に景色を見てたいんだけど、でも……",
+        "kr": "일루미네이션도 무도회도, 나한테는 신선해. 경치가 잘 보이는 높은 곳까지 데려와 줘서 고마워. 이제 몇 시간 뒤면 저녁 준비하고, 애들 데리러 가고, 내 약도 갈고, 그다음엔 숙소 청소도 해야 돼. 박사, 사실은 좀 더 여기서 같이 풍경을 보고 싶지만, 그래도……",
+        "cn": "彩灯和舞会对我来说都很新奇，谢谢你带我来高处欣赏。再过几个小时，我得去准备晚饭，接孩子们下课，给自己换药然后打扫宿舍。博士，我很愿意陪你多看一会儿这里的风景，但……"
+      },
+      "asset": "char_4225_tanya/CN_038"
+    },
+    {
+      "id": "char_4225_tanya_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "The more you rush, the more you have to take it slow. As long as you don't stop, you'll always get the job done.",
+        "jp": "焦る時ほど、仕事はゆっくりやるべき。手を止めなければ、いつかは終わる。",
+        "kr": "조급할수록 일은 천천히 해야 해. 손을 멈추지만 않으면 언젠가는 끝나.",
+        "cn": "越着急，活越是要慢慢做，只要不停，总能做完的。"
+      },
+      "asset": "char_4225_tanya/CN_042"
+    },
+    {
+      "id": "char_4225_tanya_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "I used the cafeteria oven to bake you a cake—Wait. Before you dig in, try a bite first. I'm not very good at baking. I used to sprinkle a little sugar on some sliced bread for my brother and sister's birthdays, but now I don't have to worry about rationing, I'm worried I might have gotten greedy with the sweetness.",
+        "jp": "食堂のオーブンを使ってケーキを焼いてみたん――いきなりかぶりつかないで、まずは味見をしてみて。焼き菓子はそこまで得意じゃないんだ。昔は、グリシャたちの誕生日に、砂糖をまぶした食パンの耳さえあれば大喜びだったから。今は砂糖には困らないけど、欲張って甘くしすぎてないか心配。",
+        "kr": "식당 오븐을 써서 케이크를 구워 봤…… 다짜고짜 베어 물지 말고, 먼저 맛을 좀 봐. 구운 과자는 그렇게 잘하는 편이 아니거든. 예전에, 애들 생일에는 설탕 묻힌 식빵 꼬다리만 있어도 엄청 좋아했으니까. 지금은 설탕이 모자라진 않지만, 욕심부리다 너무 달게 만든 건 아닐까 걱정이야.",
+        "cn": "我用餐厅的烤箱做了个蛋糕——别急着大口吃，先尝一下味道再说。我不是很擅长烘焙，以前给妹妹弟弟们过生日，能有点白糖撒在切边吐司上就不错了。现在倒是不缺糖了，就怕贪心做得太甜。"
+      },
+      "asset": "char_4225_tanya/CN_043"
+    },
+    {
+      "id": "char_4225_tanya_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "Grisha and Masha been doing good in their reading classes, the little one got out of Intensive Care, and Logistics helped me find some simple part-time work—Why am I telling you this? Err… When I first came to Rhodes Island, I thought it was just a temporary job, but now, I want to stay here.",
+        "jp": "グリシャとマーシャは読み書きのクラスで頑張ってるし、一番下の子も集中治療室を出られた。後方支援部が楽なアルバイトも紹介してくれたし――どうしてこんな話をするかって？えっと、ロドスに来る前はただの短期バイトだと思っていたけど、今は、ずっとここにいたいと思っているんだ。",
+        "kr": "그리샤랑 마샤는 읽기 쓰기 교실에서 열심히 하고 있고, 막내 녀석도 집중 치료실에서 나왔어. 후방지원부에서 가벼운 알바도 소개해 줬고…… 왜 이런 얘기를 하냐고? 그, 로도스 아일랜드에 오기 전에는 그냥 단기 알바라고 생각했었는데, 지금은 계속 여기 있고 싶어졌거든.",
+        "cn": "格里沙和玛莎在识字班上表现得不错，最小的家伙也走出了重症病房，后勤部帮我找了些轻松的兼职——为什么和你说这些？嗯，来罗德岛前我只当这是一份临时工作，但现在我却想一直留在这里了。"
+      },
+      "asset": "char_4225_tanya/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Anna Moleva",
+      "global": "Anna Moleva"
+    },
+    "cn": {
+      "native": "张晔",
+      "global": "Ye Zhang"
+    },
+    "jp": {
+      "native": "木間萌",
+      "global": "Moe Konoma"
+    },
+    "kr": {
+      "native": "이자영",
+      "global": "Lee Ja-young"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

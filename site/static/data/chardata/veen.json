@@ -1,0 +1,644 @@
+{
+  "charid": "char_4226_veen",
+  "nameid": "veen",
+  "names": {
+    "en": "Viy",
+    "jp": "ヴィイ",
+    "kr": "비이",
+    "cn": "维伊"
+  },
+  "voices": [
+    {
+      "id": "char_4226_veen_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Sentry duty, yeah, I get it, that's what the F.N.G. always gets, no matter where… it's not that? Well, you say that, but I find it hard to believe that you won't need protection.",
+        "jp": "見張りね、心得てる。軍のひよっこ共が決まって通る道だが、所変われど品変わらずってわけだ……へえ？違うって？そんなこと言っても、お前がお守りの要らない強者だなんて流石にねぇ。",
+        "kr": "보초인가, 잘 알지. 군대 햇병아리들이라면 반드시 거치는 과정인데, 장소가 바뀌어도 하는 건 똑같다는 거군…… 헤에? 아니라고? 그렇게 말해도, 네가 호위가 필요 없는 강자라고 하기엔 아무래도 좀 그렇지.",
+        "cn": "站岗嘛，我懂。军队里的新兵蛋子都得从这个位置上做起，换个地方也不例外……嗯？不是？就算你这样说，我也很难相信你有不需要他人保护的实力啊。"
+      },
+      "asset": "char_4226_veen/CN_001"
+    },
+    {
+      "id": "char_4226_veen_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Come, open your palm face-up. That's right, here you go. Yup, I made it myself. Making filled candy is quite a bother, and this is all that I made. Maybe it's not that rare on the outside, but you should understand its worth—are you done? Good. I have something to ask you. I won't take silence for an answer.",
+        "jp": "ほら、ちょっと来い。手ぇ出してみろ……受け取れ、俺の手製だ。砂糖詰めが面倒でこれっぽっちしか作れてないがな。外じゃありふれたもんだが、お前になら価値が分かるはずだ――食ったな？なら少し話を聞かせてもらうが、黙秘権はないと思えよ。",
+        "kr": "이봐, 잠깐 여기로. 손 내밀어 봐…… 받아, 내가 직접 만든 거다. 설탕 채워 넣기가 귀찮아서 이만큼밖에 못 만들었지만. 밖에서는 흔해 빠진 거라도, 너라면 가치를 알겠지…… 먹었군? 그러면 얘기를 좀 들려주실까. 묵비권은 없다고 생각해.",
+        "cn": "来，过来。手朝上摊开，对。给，都是我自己做的。灌糖太麻烦了，我也就做了这么一点。虽然在外面算不上稀罕，但你应该明白它的价值——吃完了？那我向你打听点事，不准说无可奉告。"
+      },
+      "asset": "char_4226_veen/CN_002"
+    },
+    {
+      "id": "char_4226_veen_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "That Sarkaz was really something. I didn't have to hold anything back, and my blade's still warm, even now… no, it's not so dangerous. It's a bad day if you rip your clothes in the training room. Yeah, ranged caster duel. What were you thinking it was?",
+        "jp": "あのサルカズは大したタマだ、俺が手加減なしでやり合える奴なんて珍しい。おかげでサーベルがまだ火照ってやがる……そこまで危険なもんじゃない。訓練場での手合わせなんて、服が破れただけでツイてないってレベルのお遊びだろ。ああ、術師同士、距離を取って撃ち合っただけだ。お前は一体何を想像してたんだ？",
+        "kr": "그 살카즈는 대단한 놈이야. 내가 안 봐주고 상대할 수 있는 녀석은 드물거든. 덕분에 세이버가 아직도 달아올라 있어…… 그렇게까지 위험한 수준은 아냐. 훈련장에서 하는 대련 같은 건 뭐, 옷만 찢어져도 운이 없다고 할 수준의 놀이잖아. 그래, 캐스터끼리 거리 두고 쏜 정도야. 넌 대체 뭘 상상한 건데?",
+        "cn": "那个萨卡兹真是厉害，能让我毫无顾忌地跟他过招，以至于刀身到现在都还微微发烫……没那么危险，训练场里的对决能把衣服擦破都算倒霉了。对啊，术师对决，远处过招，你想的是什么？"
+      },
+      "asset": "char_4226_veen/CN_003"
+    },
+    {
+      "id": "char_4226_veen_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "'I'm here, Doctor.' Voice imitation Arts, a staple for any war caster. Not close enough? Check this out then, at the tip of my blade—no playing with fire in the office? It's just an Arts illusion, there's no real fire. You draw a strange line for what spooks you.",
+        "jp": "「ドクター、私はここにいる。」なんだよ、声紋を模倣するアーツなんて、戦争術師なら誰だってできる芸当だ。似てなかったか？ならこいつはどうだ。サーベルの先から――え、執務室は火気厳禁？炎をアーツで疑似再現しただけだ。書類に火を点けるとでも思ったか？お前ってビビるポイントがズレてるよな。",
+        "kr": "“박사, 나는 여기 있어.” 뭐야, 음성 모방 아츠 같은 건 전쟁 캐스터라면 누구나 부릴 수 있는 재주라고. 안 닮았어? 그럼 이건 어때. 세이버 끝에서…… 엉? 집무실은 화기 엄금이라고? 아츠로 불꽃을 흉내 낸 것뿐이야. 서류에 불이라도 붙일 줄 알았어? 너는 놀라는 포인트가 좀 어긋나 있구만.",
+        "cn": "“博士，我在。”怎么，声纹模仿咒法，是个战争术师都会。我学得不像？那看看这个，刀尖上——办公室里不许玩火？这是术法模拟，又不是真把文件烧了。你这人被吓到的点真是奇怪。"
+      },
+      "asset": "char_4226_veen/CN_004"
+    },
+    {
+      "id": "char_4226_veen_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "The Armies have a clear delineation. If you're not with the Second Army, you're with the Fourth. No one asks what the shashka thinks. My <i>Sechin</i> was one such weapon. No, what's between Evgeny and I isn't personal. It's not that complicated.",
+        "jp": "軍じゃ兵士の立場は常に明確に線引きされてる。第二軍を選ばなかった奴は、自動的に第四軍の手駒と見なされるって具合にな。だれも駒に意見なんて求めないし、うちの「セーチン」も昔はそんな駒だったんだ。言っただろ、俺とエフゲニーは私怨で反目しあってるわけじゃないってな。そんなややこしい話じゃないんだよ。",
+        "kr": "군단에서 병사의 입장은 항상 명확하게 선이 그어져 있어. 제2군단을 선택하지 않은 녀석은 자동으로 제4군단의 장기말로 여겨지는 식으로 말이지. 누구도 장기말 따위에 의견을 물어보지 않아. 우리 '세친'도 예전에는 그런 말이었지. 말했잖아, 나랑 예브게니는 사적인 원한으로 반목하고 있는 게 아니라고. 그렇게 복잡한 얘기가 아냐.",
+        "cn": "对集团军来说，站队永远是分明的，不选第二集团军，你就成了第四集团军的爪牙。没人会问武器的想法，我的“谢钦”曾经就是那个武器。我说了，我和叶甫根尼之间不是私人恩怨，没有那么复杂。"
+      },
+      "asset": "char_4226_veen/CN_005"
+    },
+    {
+      "id": "char_4226_veen_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "My comrades believe I'm favored by fate, toying with my prey before dragging it into hell, just the monster with long-drooped eyelids that my code name represents. But the true monster is war itself, toying with and destroying everyone, making no distinction between noble and commoner, hero and villain.",
+        "jp": "俺の戦友たちは、俺が何か特別な祝福を受けてると思い込んでるらしい。コードネームの由来――あのまぶたの垂れ下がった怪物みたいに、獲物を好き勝手いたぶって、地獄に引きずり込む力を持ってるって信じてるんだ。だが戦争って真の怪物を前にすれば、いたぶられて潰されるのは人間の方さ。どれだけ高潔だろうと、下劣であろうと、一人残らずな。",
+        "kr": "내 전우들은 내가 무슨 특별한 축복이라도 받은 줄 아는 모양이던데. 내 코드네임의 유래인 그 눈꺼풀 축 늘어진 괴물처럼, 먹잇감을 제멋대로 유린하고 지옥으로 끌어내리는 힘을 가졌다고 믿고 있어. 하지만 전쟁이라는 진짜 괴물을 앞에 두면, 유린당하고 짓눌리는 건 인간 쪽이야. 얼마나 고결하든, 저열하든, 한 명도 빠짐없이 말이지.",
+        "cn": "我的战友都认定我受到了某种眷顾，能像代号里那个耷拉着眼皮的怪物，肆意玩弄猎物，再将其拖进地狱。可在战争这真正的怪物面前，被玩弄和摧毁的其实是所有人。无论高尚，无论卑劣。"
+      },
+      "asset": "char_4226_veen/CN_006"
+    },
+    {
+      "id": "char_4226_veen_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Yes, I know that ignoring orders is a major dereliction of duty, I just didn't think you, of all people, would be criticizing the mistake I made in the Far North… you want to thank me? It's not like I meant to spare those people. There's nothing to thank me for.",
+        "jp": "はいはい、命令の軽視が重大な職務放棄に当たることくらい百も承知だ。だがまさか、お前にまでクライニ・セーヴェルでの「大ポカ」の説教をされるなんて……助けに感謝してる？俺のか？わざとあの連中を見逃したわけじゃないし、礼を言われる覚えはないな。",
+        "kr": "예이 예이. 명령을 경시하는 게 중대한 직무 유기에 해당한다는 것쯤은 잘 알고 있어. 그래도 설마 너한테까지 크라이니 세베르에서의 '대실수'로 설교를 들을 줄은…… 도와줘서 고맙다고? 나한테? 일부러 그 녀석들을 놔준 것도 아니고, 감사 인사를 받을 이유는 없는데.",
+        "cn": "行了，我当然知道怠慢指令属于严重失职，只是没想到连你也要来指点我在远北犯的“大错”……谢谢我的帮助？我吗？又不是我有意要放过那些人，我不觉得这有什么好感谢的。"
+      },
+      "asset": "char_4226_veen/CN_007"
+    },
+    {
+      "id": "char_4226_veen_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "What does this mean? And this? And this? How do you manage to read these scribblings? They're like worms crawling on the page. I used to have someone to read stuff like this to me. Sirka could read anything like singing a song. Maybe you can too. Audiobooks? Not interested.",
+        "jp": "こことここ、それからここにはなんて書いてあるんだ？こんなミミズが這ったような字、よく解読できるな。昔はこういうのを読み上げてくれる奴もいたんだ。どんな内容だって、あいつ――シルカはまるで歌ってるみたいにスラスラ読み聞かせてくれたよ。お前にもできるかもな。オーディオブック？興味ないな。",
+        "kr": "여기랑 여기, 그리고 여기는 뭐라고 적혀 있는 거지? 이런 지렁이 기어가는 것 같은 글자를 잘도 해독하는군. 예전엔 이런 걸 읽어주는 녀석도 있었지. 어떤 내용이든 그 녀석…… 시르카는 거의 노래 부르듯이 술술 읽어줬어. 너도 할 수 있을지도 모르겠네. 오디오북? 관심 없어.",
+        "cn": "这、这，还有这，都是什么意思？上面的字明明像虫子一样在爬，你怎么看懂的？以前这些东西都有人念给我听，不管什么内容西尔卡都能像唱歌一样讲出来，你说不定也行。有声书？不感兴趣。"
+      },
+      "asset": "char_4226_veen/CN_008"
+    },
+    {
+      "id": "char_4226_veen_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "Brewing, sugarmaking, woodworking and smithing. We began to learn these things as soon as we learned to walk. That's all we're allowed to do to pass the time off the battlefield. Here, give it a try. Homebrews don't pass security checks; I had to smuggle this kvass in.",
+        "jp": "醸造、製糖、大工に鍛冶仕事……俺たちは歩き方を覚えた直後から、そういう技術を叩き込まれてきた。戦場外での空き時間は、覚えた仕事をこなして自分を養うことしか許されなかったんだ。自家製の酒は荷物検査で弾かれるから、このクワスも隠して持ち込んだもんだ。少ないが我慢して飲めよ。",
+        "kr": "양조, 제당, 목공에 대장간 일까지…… 우린 걷는 방법을 익히자마자 그런 기술을 주입받으며 자랐어. 전장 밖에서의 빈 시간에는 배운 일을 하면서 제 몸 하나 먹여 살리는 것밖에 허용되지 않았지. 집에서 담근 술은 짐 검사에 걸리니까, 이 크바스도 숨겨서 가지고 온 거다. 양이 적어도 참고 마셔.",
+        "cn": "酿酒、制糖、木工和铁匠活，在学会走路之后，我们逐渐学会这些。离开战场，我们也只被允许做这些事来打发时间，养活自己。自酿的酒过不了安检，这点克瓦斯还是我偷偷带进来的，将就喝吧。"
+      },
+      "asset": "char_4226_veen/CN_009"
+    },
+    {
+      "id": "char_4226_veen_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "You managed to fall asleep while standing and reading? Kind of a shame that someone with such a gift for recuperation is not a warrior.",
+        "jp": "立って書類を読みながらでも寝られるのか。そうやって状況を問わず体力を回復する才能があるのに、戦士をやらないのはもったいないな。",
+        "kr": "서서 서류를 읽으면서도 잘 수 있는 건가. 그렇게 상황을 가리지 않고 체력을 회복하는 재능이 있으면서, 전사가 안 된 건 아까운걸.",
+        "cn": "站着看文件也能睡着啊，有这样快速补充精力的天分却并非战士，还真是有点可惜。"
+      },
+      "asset": "char_4226_veen/CN_010"
+    },
+    {
+      "id": "char_4226_veen_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "A hood and clothing that covers your entire body. You have a past you want to hide too? It's all right, I understand. Scioppa Razin, here to establish a partnership. You can call me 'Viy', that's what the boys call me.",
+        "jp": "へぇ、フードとコートで全身を覆ってるんだな。お前にも隠したい過去があるのか？まあいいさ、理解はできる。俺はスチョーパ・ラージン、お前たちと協力関係を結ぶために来た。うちの部隊の連中と同じように、「ヴィイ」って呼んでくれ。",
+        "kr": "헤에, 후드랑 코트로 전신을 덮어놨네. 너도 숨기고 싶은 과거가 있는 건가? 뭐 됐어. 이해는 돼. 나는 스치오파 라진. 너희와 협력 관계를 맺기 위해 왔다. 우리 부대 놈들하고 똑같이 비이라고 불러.",
+        "cn": "哦，兜帽，遮住全身的衣袍。你也有想隐藏的过去？没关系，我理解。斯乔帕·拉辛，为与你们建立合作关系而来，和队里那些家伙一样，叫我“维伊”就行。"
+      },
+      "asset": "char_4226_veen/CN_011"
+    },
+    {
+      "id": "char_4226_veen_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Zzz… oh! Ahem. No, I wasn't sleeping. This Phidia lady can cause the enemy to drop their weapons and surrender in total silence? She's a caster too, isn't she? Very interesting. Yeah, I only saw the ending.",
+        "jp": "すぅ……ハッ――！コホン、寝てないぞ。このフィディアの女性だが、一言も発さずに敵を武装解除させて、投降にまで追い込んだのか。確か彼女も術師だったな？これは参考になる……ああ、最後しか見てない。",
+        "kr": "쿨…… 헛! 크흠, 안 잤다. 이 피디아 여성 말이다만, 한 마디도 안 하고 적을 무장 해제시켜서 항복까지 받아낸 건가. 이 여자도 분명 캐스터였지? 이건 꽤 참고할 만하군…… 그래, 마지막밖에 못 봤어.",
+        "cn": "呼……呃——！咳咳，我没睡着。这位斐迪亚女士能在静默环境下让敌方自动缴械投降，我记得她也是术师吧，很有参考价值。嗯，我只看了结尾。"
+      },
+      "asset": "char_4226_veen/CN_012"
+    },
+    {
+      "id": "char_4226_veen_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "Seems a lot more formal than the First Army's external promotions. No need for bargaining or bribery to make sure the order doesn't get held up somewhere. Didn't think so, did you? We even worked under those pure-blood Ursines.",
+        "jp": "第一軍の叩き上げ昇進よりよっぽどちゃんとしてる。コネや賄賂は要らないし、辞令が途中で握り潰される心配も要らないんだな。ああ、意外だろ。俺たちもあの純血のウルサスどもの下でメシを食ってたことがあるんだよ。",
+        "kr": "제1군단의 진급 체계보다 훨씬 제대로 돼 있군. 인맥이나 뇌물도 필요 없고, 승진 발령이 중간에 묵살될 걱정도 안 해도 된단 말이지. 그래, 의외지? 우리도 그 순혈 우르수스 놈들 밑에서 밥 벌어먹던 시절이 있었거든.",
+        "cn": "感觉比第一集团军的外部晋升要正式得多啊，还不用走关系送这送那，生怕调令被卡在哪个环节。对，想不到吧，我们还在那些纯血乌萨斯手下混过饭吃。"
+      },
+      "asset": "char_4226_veen/CN_013"
+    },
+    {
+      "id": "char_4226_veen_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "I thought a symbolic medal marking our cooperation was all there was to it, but now… this is awkward. I'm gonna have to repay you before this trust runs out.",
+        "jp": "お前たちにできるのはせいぜい勲章を寄越して協力関係を維持する程度かと思ってたが、ここまでされちゃ……厄介なことになったな。この調子だと、お前からの信頼が尽きる前に、きっちり恩返しをしなきゃならなくなるだろ。",
+        "kr": "너희가 할 수 있는 건 기껏 훈장 하나 쥐여 주고 협력 관계를 유지하는 정도일 거라고 생각했는데, 이렇게까지 해버리면…… 곤란하게 됐군. 이래서야, 네 신뢰가 바닥나기 전에 제대로 은혜를 갚지 않으면 안 되겠어.",
+        "cn": "还以为给个勋章维系一下合作关系就是极限了，结果现在……变得有点难办啊。再这样下去，我就必须想办法在这份信任耗尽之前好好回报你了。"
+      },
+      "asset": "char_4226_veen/CN_014"
+    },
+    {
+      "id": "char_4226_veen_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "Who's in charge?",
+        "jp": "隊長はどいつだ？",
+        "kr": "대장은 누구지?",
+        "cn": "队长是谁？"
+      },
+      "asset": "char_4226_veen/CN_017"
+    },
+    {
+      "id": "char_4226_veen_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Can I bring a few of my guys?",
+        "jp": "俺の部下も何人か連れてっていいか？",
+        "kr": "내 부하도 몇 명 데려가도 되나?",
+        "cn": "我能再带点自己人吗？"
+      },
+      "asset": "char_4226_veen/CN_018"
+    },
+    {
+      "id": "char_4226_veen_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Back in battle. It hasn't been that long.",
+        "jp": "戦場か。久々って感じはしないな。",
+        "kr": "전장인가. 오랜만이라는 느낌은 안 드는군.",
+        "cn": "战场，不算久违。"
+      },
+      "asset": "char_4226_veen/CN_019"
+    },
+    {
+      "id": "char_4226_veen_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Focus!",
+        "jp": "集中しろ！",
+        "kr": "집중해라!",
+        "cn": "注意力集中！"
+      },
+      "asset": "char_4226_veen/CN_020"
+    },
+    {
+      "id": "char_4226_veen_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Best put me where I can't make friendly fire.",
+        "jp": "他の連中を巻き添えにしない場所に配置してくれ。",
+        "kr": "다른 놈들이 휘말리지 않을 곳에 배치해 줘.",
+        "cn": "最好把我放在不会误伤其他人的位置。"
+      },
+      "asset": "char_4226_veen/CN_021"
+    },
+    {
+      "id": "char_4226_veen_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "At the ready.",
+        "jp": "命令待機中。",
+        "kr": "명령 대기 중.",
+        "cn": "随时待命。"
+      },
+      "asset": "char_4226_veen/CN_022"
+    },
+    {
+      "id": "char_4226_veen_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "Visibility's good.",
+        "jp": "視界良好。悪くない。",
+        "kr": "시야 양호. 나쁘지 않아.",
+        "cn": "视野开阔，不错。"
+      },
+      "asset": "char_4226_veen/CN_023"
+    },
+    {
+      "id": "char_4226_veen_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "Any orders?",
+        "jp": "他に命令はあるか？",
+        "kr": "다른 명령 있나?",
+        "cn": "还有什么指令？"
+      },
+      "asset": "char_4226_veen/CN_024"
+    },
+    {
+      "id": "char_4226_veen_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "This blade is my mother too.",
+        "jp": "母なるサーベルを振るおう。",
+        "kr": "어머니와 같은 세이버를 휘둘러 보지.",
+        "cn": "这柄刀也是我的母亲。"
+      },
+      "asset": "char_4226_veen/CN_025"
+    },
+    {
+      "id": "char_4226_veen_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "It wipes away pain.",
+        "jp": "こいつが痛みを拭い去る。",
+        "kr": "이 녀석이 아픔을 씻어줄 거다.",
+        "cn": "它抹去疼痛。"
+      },
+      "asset": "char_4226_veen/CN_026"
+    },
+    {
+      "id": "char_4226_veen_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "It extinguishes fear.",
+        "jp": "こいつが恐怖を塗りつぶす。",
+        "kr": "이 녀석이 공포를 덮어줄 거다.",
+        "cn": "它熄灭恐惧。"
+      },
+      "asset": "char_4226_veen/CN_027"
+    },
+    {
+      "id": "char_4226_veen_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "Who else to pray to?",
+        "jp": "さて、誰に祈ろうか？",
+        "kr": "자, 누구에게 기도할래?",
+        "cn": "还需要向谁祈祷？"
+      },
+      "asset": "char_4226_veen/CN_028"
+    },
+    {
+      "id": "char_4226_veen_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Witness my promised victory.",
+        "jp": "見届けろよ。約束通り、お前に捧げたこの勝利を。",
+        "kr": "똑똑히 봐라. 약속한 대로, 너에게 바치는 이 승리를.",
+        "cn": "见证吧，我已如约为你赢得胜利。"
+      },
+      "asset": "char_4226_veen/CN_029"
+    },
+    {
+      "id": "char_4226_veen_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "I'm not used to this. Where are the rowdy boys pushing me to sing?",
+        "jp": "一曲披露しろって煽る連中がいないと、どうも調子が狂うな。",
+        "kr": "한 곡 뽑으라고 부추기는 놈들이 없으면, 아무래도 느낌이 이상하단 말이지.",
+        "cn": "没有那些家伙起哄让我唱歌还真是不习惯啊。"
+      },
+      "asset": "char_4226_veen/CN_030"
+    },
+    {
+      "id": "char_4226_veen_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "I'll stay behind and make sure there are no loose ends.",
+        "jp": "俺は残る。根絶やしにしてやるさ。",
+        "kr": "나는 남겠다. 모조리 뿌리 뽑아 주지.",
+        "cn": "我留下来，斩草除根。"
+      },
+      "asset": "char_4226_veen/CN_031"
+    },
+    {
+      "id": "char_4226_veen_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "So close!",
+        "jp": "あとちょっとのところで俺は――！",
+        "kr": "조금만 더 했으면 내가……!",
+        "cn": "只差一点——！"
+      },
+      "asset": "char_4226_veen/CN_032"
+    },
+    {
+      "id": "char_4226_veen_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Back on a ship again.",
+        "jp": "また艦船に乗ることになるとはな。",
+        "kr": "또 함선에 오르게 될 줄이야.",
+        "cn": "又在一艘舰船上了。"
+      },
+      "asset": "char_4226_veen/CN_033"
+    },
+    {
+      "id": "char_4226_veen_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "You got lucky this time. Don't cry when strange Arts set your fingers on fire next time.",
+        "jp": "今回は運が良かったな。次やった時に妙なアーツで指を燃やされても泣くなよ。",
+        "kr": "이번에는 운이 좋았군. 다음에 또 그랬다간 이상한 아츠로 손가락이 타버려도 울지 말라고.",
+        "cn": "这次算你走运，下次要是被奇怪的咒法点燃了手指头，可别哭啊。"
+      },
+      "asset": "char_4226_veen/CN_034"
+    },
+    {
+      "id": "char_4226_veen_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "I liked that. Do it again.",
+        "jp": "やるな。ほら、もう一回触ってみろよ。",
+        "kr": "제법인데. 자, 한 번 더 만져 봐.",
+        "cn": "不赖。再摸一下。"
+      },
+      "asset": "char_4226_veen/CN_036"
+    },
+    {
+      "id": "char_4226_veen_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4226_veen/CN_037"
+    },
+    {
+      "id": "char_4226_veen_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "'Mother sheds tears by the red corner, while father in his silence grows stone-cold. Sister goes barefoot into the river, that keeps children of freedom in its hold.' I used to sing to my comrades the whereabouts of my families, and now I sing for you. Ursine custom is to celebrate the seventh day of a new year, but nevertheless, Happy New Year, Doctor.",
+        "jp": "「母は赤い角に首を垂れて涙し、父の体は冷えゆくばかり。姉は裸足で水に踏み込み、自由な子は川に囚われる」――昔は戦友一人ひとりにこうして家族の末路を歌って聞かせたもんだが、今日はお前にも歌ってやるよ。ウルサス人は普通、新年の七日目を祝うもんだがまあいいだろう。明けましておめでとう、ドクター。",
+        "kr": "“어머니는 붉은 구석에서 머리 숙인 채 눈물짓고, 아버지의 몸은 차디차게 식어만 가네. 누이는 맨발로 물속을 거닐고, 자유로운 아이는 강물에 붙잡혔네.” ……예전에는 전우 한 명 한 명에게 이렇게 가족의 말로를 노래해 주곤 했는데, 오늘은 너에게도 불러주마. 우르수스인은 보통 새해의 일곱 번째 날을 축하하지만, 뭐 상관없겠지. 새해 복 많이 받아라, 박사.",
+        "cn": "“母亲倚着红角哭泣，父亲的身躯渐渐冰凉；姐姐赤脚走进水中，自由的孩子被河挽留。”我曾把家人的去向唱给每个战友，如今也唱给你。虽然乌萨斯人通常庆祝开年的第七天，但新年快乐，博士。"
+      },
+      "asset": "char_4226_veen/CN_038"
+    },
+    {
+      "id": "char_4226_veen_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "I'm bored. Let's play poker.",
+        "jp": "退屈だな。トランプでもやるか、ドクター。",
+        "kr": "지루하군. 카드 게임이라도 할까, 박사.",
+        "cn": "很无聊啊。来玩扑克吧，博士。"
+      },
+      "asset": "char_4226_veen/CN_042"
+    },
+    {
+      "id": "char_4226_veen_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Blood? Oh, don't worry, just missed a spot while cleaning up. I was in a hurry to give this to you. Got the materials from Engineering, and polished the edges myself. Hang it on your belt, just like I do. Say, is it your birthday or your naming day again?",
+        "jp": "血が付いてる？おっと、落ち着けよ。急いで届けに来たもんで、拭き残しがあっただけだ。エンジニア部から材料を調達して作ったんだ。フチも念入りに磨き上げてある。ほら、こいつを腰に下げれば俺とお揃いだな。ところで、今日はお前にとって、名の日と誕生日、どっちなんだ？",
+        "kr": "피가 묻어 있다고? 어이쿠, 진정해. 급하게 전해 주러 오느라 덜 닦인 부분이 있었던 것뿐이다. 엔지니어링부에서 재료를 조달해 만든 거야. 테두리도 공들여서 갈아 놨지. 자, 이걸 허리에 차면 나랑 세트군. 그런데, 오늘은 네 영명 축일과 생일 중 어느 쪽이지?",
+        "cn": "“血迹”？哦，别动，没擦干净而已，急着来把这个给你。去工程部搞了点原材料打的，边缘我专门打磨过。来，把它挂在衣带上，就像我一样。对了，今天到底是你的命名日还是诞生日？"
+      },
+      "asset": "char_4226_veen/CN_043"
+    },
+    {
+      "id": "char_4226_veen_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "Once I thought I had to be an executioner to be free. Meeting you has reminded me that the first who fought to become free Volniki did not do it to distinguish themselves from other Ursines. We looked for another way forward, and took the long way round.",
+        "jp": "俺は昔、「自由な民」になるには処刑人になるしかないと思ってた。だがお前たちに出会って、ようやく思い出したんだ。最初にその地位を追い求めた連中に、自分と他のウルサス人を線引きする意図はなかった、とな。俺たちはみんな、別の生き方を模索してただけだったのに、随分と遠回りしたもんだな。",
+        "kr": "나는 한때 '자유민'이 되려면 처형인이 되는 수밖에 없다고 생각했었지. 하지만 너희를 만나고 나서야 겨우 떠올렸어. 처음 그 신분을 추구했던 놈들에게는, 자신과 다른 우르수스인 사이에 선을 그으려는 의도가 없었다는 걸 말이야. 우리는 모두 그저 다른 삶의 방식을 찾고 있었을 뿐인데, 참 멀리도 돌아왔군.",
+        "cn": "我曾经以为，要成为自由民，就必须成为刽子手。但看到你们，我才想起最先争取自由民身份的人，其实并不为区别自己和其他乌萨斯人。我们只是为了找到另一种前进的方式，却绕了远路啊。"
+      },
+      "asset": "char_4226_veen/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Egor Zhirnov",
+      "global": "Egor Zhirnov"
+    },
+    "cn": {
+      "native": "于松涛",
+      "global": "Songtao Yu"
+    },
+    "jp": {
+      "native": "高橋広樹",
+      "global": "Hiroki Takahashi"
+    },
+    "kr": {
+      "native": "최현식",
+      "global": "Choi Hyun-sik"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

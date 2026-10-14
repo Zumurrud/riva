@@ -633,12 +633,17 @@
     "kr": {
       "native": "한신",
       "global": "Han Shin"
+    },
+    "it": {
+      "native": "Samuele Torrigiani",
+      "global": "Samuele Torrigiani"
     }
   },
   "availability": [
     "en",
     "cn",
     "jp",
-    "kr"
+    "kr",
+    "it"
   ]
 }

@@ -1,0 +1,580 @@
+{
+  "charid": "char_4227_gallus",
+  "nameid": "gallus",
+  "names": {
+    "en": "GALLUS²",
+    "jp": "GALLUS²",
+    "kr": "GALLUS²",
+    "cn": "GALLUS²"
+  },
+  "voices": [
+    {
+      "id": "char_4227_gallus_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "It's not as if I can't do for you what I did for Kal'tsit. Whether it's insects, grains, or apex predators a dozen meters long, I can fetch you specimens of any organism. How would you carry that…? Who taught you to ask such rude questions?",
+        "jp": "大昔にケルシーにしてやったことじゃが、おんしにもしてやれんこともないぞ。生物サンプルなら、虫だろうが草の種だろうが、食物連鎖で上に君臨する十メートル越えの捕食者だろうが、おらさまが持ってきてやってもいい。どうやってとは……おんし、誰にそんな口の利き方を習ったんじゃ？",
+        "kr": "먼 옛날에 켈시에게 해주던 일이다만, 네놈에게도 못 해줄 건 없지. 생물 샘플이라면, 벌레든 풀씨든, 먹이사슬 정점에 군림하는 10미터가 넘는 포식자든, 이 몸이 가져다줄 수도 있어. 어떻게 가져오냐니…… 네놈, 누구한테 그런 말본새를 배운 게야?",
+        "cn": "当年帮凯尔希做过的事，也不是不能帮你做。凡是生物样本，甭管昆虫、草籽还是十几米长的顶级掠食者，我都能给你带来。怎么带……谁教你这么问问题的？"
+      },
+      "asset": "char_4227_gallus/CN_001"
+    },
+    {
+      "id": "char_4227_gallus_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "You can have this 'high-grade feed'. The biologists gave it to me, but I find it revolting. You know, each and every one of them begged me to tell them all about the insects I saw back in the day. So I did. And they fell asleep! They want to write the 'entomological magnum opus', but don't even care about taste or texture? Then stop writing!",
+        "jp": "持ってけ、「高級飼料」じゃ。生物学者どもが寄越したもんだが、見るだけで腹が立つ。どいつもこいつも判を押したように、おらさまが見てきた古代の昆虫の話を聞かせろとせがむくせに、いざ話すと居眠りしおるのじゃぞ。「昆虫学の歴史に残る本」を書くと嘯くくせに、味も食感も気にせんとは、何を書き残そうというのじゃ。",
+        "kr": "가져가라, '고급 사료'다. 생물학자 놈들이 보내온 거다만, 보기만 해도 화가 치미는구나. 이놈이나 저놈이나 판에 박은 것마냥 이 몸이 봤던 고대 곤충 얘기를 들려달라고 조르는 주제에, 막상 얘기하면 졸고 자빠졌느니라. '곤충학 역사에 남을 책'을 쓰겠다고 큰소리치는 주제에 맛도 식감도 신경 쓰지 않는다니, 대체 뭘 쓰겠다는 겐지.",
+        "cn": "给你，“高级饲料”，那些生物学家送的，我看着硌硬。一个两个都求我讲我当年见过的昆虫，我真讲，他们又打瞌睡。说是要写“昆虫学巨著”，连味道和口感都不关心，写什么写？"
+      },
+      "asset": "char_4227_gallus/CN_002"
+    },
+    {
+      "id": "char_4227_gallus_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Kal'tsit was never this gloomy when she was still on four legs. What's wrong with her? It only took me fifteen years to perfectly solve my chicken life, but she's had all this time and only gotten worse… You know, maybe she needs my help to work out the ultimate Felidae diet?",
+        "jp": "四つ足で歩き回ってた頃のケルシーは、今のように鬱屈としておらんかったぞ。なんということじゃ？おらさまなんぞ、ほんの十五年ばかりで完璧な「ニワトリ生」とは何かを体験した。あやつはそれから随分と苦労を重ねたのに、なぜ却って……おい、今からでもあやつのために、ネコ科向けのごちそうレシピでも考えてやった方がいいかの？",
+        "kr": "네발로 걸어 다니던 시절의 켈시는 지금처럼 음울하지 않았노라. 대체 어찌 된 일이냐? 이 몸은 고작 15년 만에 완벽한 '닭생'이 무엇인지 체험했거늘. 그놈은 그 뒤로도 꽤 고생을 거듭했을 터인데, 어찌하여 반대로…… 어이, 지금이라도 그놈을 위해 고양잇과가 좋아할 특식 레시피라도 고안하는 편이 좋겠느냐?",
+        "cn": "凯尔希还四脚着地的时候，可没这么郁闷，怎么回事？我当初才花十五年就领会了完美的鸡生，她又多折腾了这么些年，怎么反而……你说，我是不是该从现在开始帮她研究猫科完美食谱？"
+      },
+      "asset": "char_4227_gallus/CN_003"
+    },
+    {
+      "id": "char_4227_gallus_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "What do you mean, your Originium? Those stones I swallowed are my grit, and they aid in digestion, and they're very important, okay? Wait, wait, wait, what are you doing? Listen! This hut is like a piggy bank—you only get out what's inside by smashing it. You wouldn't do that to me for a few worthless pebbles, yes?",
+        "jp": "何がおんしの源石じゃ？おらさまが食ったんだから、もうおらさまの胃石じゃ。消化を助ける、ひじょ～に大事なもんなんじゃぞ？おいおい、何をする気だ？言っとくがな、この小屋は陶器の貯金箱と同じ作りで、中身を取り出すには叩き割るしかないんじゃぞ。たかが石っころのために、おらさまにそんな無体をするつもりか？",
+        "kr": "뭐가 네놈의 오리지늄이냐? 이 몸이 먹었으니, 이제는 이 몸의 위석이니라. 소화를 돕는 아~주 중요한 물건이란 말이다! 어이어이, 뭘 하려는 게냐? 말해두겠는데, 이 오두막은 도자기 저금통과 같은 구조라서, 내용물을 꺼내려면 때려 부수는 수밖에 없느니라. 고작 돌멩이 때문에 이 몸에게 그런 몹쓸 짓을 할 셈이냐?",
+        "cn": "什么叫你的源石？我吃进去就是我的胃石了，帮助消化的，很重要好吗？哎哎哎干嘛干嘛？告诉你，我这小屋和存钱罐是一回事，取东西只能靠砸的。你难道要为了取几颗破石头，对我做那种事？"
+      },
+      "asset": "char_4227_gallus/CN_004"
+    },
+    {
+      "id": "char_4227_gallus_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Really? Kal'tsit died so she could save you? My Kal'tsit did nothing but say 'scanning, 50% complete' while her specimens chased me, and you're telling me she saves people now? Was it you who turned her this way, or… It was herself? Hmph, alright then.",
+        "jp": "なんと、ケルシーはおんしを救うために死んだのか？可哀そうなおらさまがサンプルに追い回されて逃げ惑ってる時でさえ「スキャン中、進捗50パーセント」としか言わんかったあやつが、人助けなんてするとはの？おんしがあやつを変えたのか、それとも……あやつ自身が？フン、ならいいんじゃ。",
+        "kr": "뭣이, 켈시가 네놈을 구하려고 죽었단 말이냐? 가엾은 이 몸이 샘플에게 쫓기며 이리저리 도망칠 때조차 “스캔 중, 진행도 50퍼센트”라고 밖에 안 하던 그놈이 사람을 구하기까지 했다고? 네놈이 그놈을 바꾼 건가, 아니면…… 그놈 스스로? 흥, 그럼 됐다.",
+        "cn": "是吗，凯尔希是为了救你才死的？那个在我被样本追得满地乱跑的时候也只会说“扫描中，进度50%”的凯尔希，知道救人？是你把她变成这样的吗，还是……是她自己？哼，那就好。"
+      },
+      "asset": "char_4227_gallus/CN_007"
+    },
+    {
+      "id": "char_4227_gallus_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Closure's hiding in here, isn't she? I'm still waiting on at least ten modification requests! I won't let her get—Ah! I don't need your consolation, my stabilizers aren't fully tuned, that's all. I don't even have my beak! I could at least get a hydraulic pincer and a bumper and a flamethrower and a propeller, no?",
+        "jp": "クロージャはここに隠れとるんじゃろ？あやつにはまだ少なくとも十個の改造依頼を処理してもらわにゃならん、逃がしはせ――コケッ、バ、バランス調整が甘かっただけじゃ、おらさまを止めるでないぞ。自慢のクチバシが無くなったんじゃから、油圧カッターにバンパー、火炎放射器にプロペラくらい付けたってバチは当たらんだろうが！",
+        "kr": "클로저는 여기 숨어 있는 게지? 그놈에게는 아직 적어도 열 건은 되는 개조 의뢰를 처리하게 해야 하니, 절대 놓칠 수…… 꼬꼬댁, 규, 균형 조절이 서툴렀을 뿐이다, 이 몸을 막지 말거라. 자랑하던 부리가 없어졌으니, 유압 커터에 범퍼, 화염방사기에 프로펠러 정도 다는 것쯤은 괜찮지 않으냐!",
+        "cn": "可露希尔是藏你这儿了吧？她还有至少十个改装需求没给我处理呢，可不能跑——啧，平衡没调好而已，你不用劝我。我连喙都没了，还不能装液压钳保险杠喷火器和螺旋桨了吗？"
+      },
+      "asset": "char_4227_gallus/CN_008"
+    },
+    {
+      "id": "char_4227_gallus_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "Stop trying to set me up with fowlbeasts, I have <i>no</i> relation to those primitive Terran animals. At most, we're a result of convergent evolution. If you truly care about my well-being in that way, then find me something chicken egg-like to put in my hut. I think THAT hot water kettle of yours would work just fine, yes?",
+        "jp": "二度とおらさまに羽獣との見合い話を持ち込むでない。おらさまとテラの動物どもとは何の関係もないんじゃ、所詮は収斂進化の産物に過ぎん。もしおらさまのそういう方面の心身の健康を気遣うなら、いっそ卵みたいな形のもんでもこの小屋に入れてくれんか。ふむ、おんしのヤカンはどうじゃ？",
+        "kr": "두 번 다시 이 몸에게 파울비스트와의 맞선 이야기를 꺼내지 마라. 이 몸과 테라의 동물 놈들은 아무런 관계도 없어. 어차피 수렴 진화의 산물에 불과하단 말이다. 만약 그런 쪽으로 이 몸의 심신 건강을 걱정한다면, 차라리 알처럼 생긴 물건이라도 이 오두막에 넣어주지 않겠느냐. 흠, 네놈의 주전자는 어떠한고?",
+        "cn": "别再给我介绍羽兽了，我和那些泰拉原生动物没半点关系，我们充其量算是趋同演化的产物。你要是真在乎我那方面的身心健康，还不如找个像鸡蛋的玩意放进我的小屋里。我看你的热水壶就不错啊？"
+      },
+      "asset": "char_4227_gallus/CN_009"
+    },
+    {
+      "id": "char_4227_gallus_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "BAWK-BAWK BAWK-BAWK!",
+        "jp": "コケッ――コッコッ――コケッ――",
+        "kr": "꼬꼬댁~~ 꼬꼬~~ 꼬꼬댁~~",
+        "cn": "咯——咯咯——咯——"
+      },
+      "asset": "char_4227_gallus/CN_010"
+    },
+    {
+      "id": "char_4227_gallus_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Are you the leader of these humans? Then do something about that 'HR operator' outside, who insists on filling in my race as 'Liberi' or whatever. I've said it a thousand times, I'm a chicken! An actual chicken! Is that so hard to understand?",
+        "jp": "おんしがこのヒトどものボスか？なら外にいるあの「人事オペレーター」をどうにかしろ。あやつ、おらさまの種族をどうしても「リーベリ」と書きよる。もう一万回は言ったぞ、おらさまはニワトリさま、正真正銘のガルスじゃ！そんなに理解し難いことか？",
+        "kr": "네놈이 이 인간들의 보스더냐? 그럼 밖에 있는 저 '인사 오퍼레이터'를 어떻게 좀 해보거라. 그놈, 이 몸의 종족을 기어코 '리베리'라고 적더구나. 벌써 만 번은 말했다. 이 몸은 닭님, 진짜배기 갈루스라고! 그게 그렇게 이해하기 어려운 게냐?",
+        "cn": "你就是这群人类的首领？那你管管外面那个“人事干员”，非要把我的种族填成什么“黎博利”，我都说了一万遍了，我是鸡，原鸡，很难理解吗？"
+      },
+      "asset": "char_4227_gallus/CN_011"
+    },
+    {
+      "id": "char_4227_gallus_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "You're telling me they aren't going through all this to catch prey, <i>or</i> to court mates? How Kal'tsit-y of them.",
+        "jp": "あやつらがこれほど騒ぐのは、捕食のためでも求愛のためでもないと言うのか？なんじゃそれは。まるでケルシーではないか。",
+        "kr": "저놈들이 이토록 소란스러운 게, 포식을 위해서도 구애를 위해서도 아니란 말이냐? 뭐냐, 그건. 꼭 켈시 같지 않으냐.",
+        "cn": "你是说，他们这么折腾既不是为了捕食，也不是为了求偶？怎么跟凯尔希似的。"
+      },
+      "asset": "char_4227_gallus/CN_012"
+    },
+    {
+      "id": "char_4227_gallus_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "What are you all so tall for?! Move, move, I can't see where I'm going.",
+        "jp": "どいつもこいつも無駄にデカい！退け退け、前が見えんのじゃ。",
+        "kr": "이놈이고 저놈이고 쓸데없이 크구나! 비켜라 비켜, 앞이 안 보인단 말이다.",
+        "cn": "都长这么高干嘛！让让，让让，我看不见路了。"
+      },
+      "asset": "char_4227_gallus/CN_017"
+    },
+    {
+      "id": "char_4227_gallus_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "You, you, you, and you, charge in, the louder the better. That's the plan.",
+        "jp": "おんし、おんし、おんし、それとおんし。全員突撃じゃ、なるたけ派手に暴れろ。それが作戦じゃ。",
+        "kr": "네놈, 네놈, 네놈, 그리고 네놈. 전원 돌격이다, 최대한 요란하게 날뛰거라. 그게 작전이다.",
+        "cn": "你、你、你，还有你，都冲进去，动静越大越好。这就是计划。"
+      },
+      "asset": "char_4227_gallus/CN_018"
+    },
+    {
+      "id": "char_4227_gallus_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Kal'tsit, we're going!",
+        "jp": "ケルシー、行くぞ！",
+        "kr": "켈시, 가자꾸나!",
+        "cn": "凯尔希，我们走！"
+      },
+      "asset": "char_4227_gallus/CN_019"
+    },
+    {
+      "id": "char_4227_gallus_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Does <i>every</i> human look the same? What a tremendous backslide for evolution.",
+        "jp": "ヒトというのはどいつも同じ姿をしとるんかの？生物進化の重大な後退じゃな。",
+        "kr": "인간이라는 건 죄다 똑같이 생긴 게냐? 생물 진화의 중대한 퇴보로구만.",
+        "cn": "人类都长一个样吗？生物演化的重大退步啊。"
+      },
+      "asset": "char_4227_gallus/CN_020"
+    },
+    {
+      "id": "char_4227_gallus_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Back when I fetched specimens for Kal'tsit, I was free to do things <i>my</i> way.",
+        "jp": "昔ケルシーにサンプルを探してやった時は、全部おらさまの好きにやっておったぞ。",
+        "kr": "예전에 켈시에게 샘플을 찾아주던 때는, 전부 이 몸 마음대로 했느니라.",
+        "cn": "当年给凯尔希找样本，我可都是自由发挥的。"
+      },
+      "asset": "char_4227_gallus/CN_021"
+    },
+    {
+      "id": "char_4227_gallus_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "You have better things to do than command a chicken, no?",
+        "jp": "おんし、ニワトリさまに指図するより、もっと大事な仕事があるじゃろ？",
+        "kr": "네놈, 이 닭님에게 지시하는 것보다 더 중요한 일이 있지 않느냐?",
+        "cn": "你肯定有比指挥一只鸡更重要的事可做吧？"
+      },
+      "asset": "char_4227_gallus/CN_022"
+    },
+    {
+      "id": "char_4227_gallus_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "I'm truly underwhelmed by how you humans pick a nest…",
+        "jp": "おんしらヒトの巣選びのセンスは、お世辞にも褒められたもんじゃないのう……",
+        "kr": "인간 놈들의 둥지 고르는 안목은 빈말로라도 칭찬할 게 못 되는구만……",
+        "cn": "你们人类选窝的眼光，我还真是不敢恭维啊……"
+      },
+      "asset": "char_4227_gallus/CN_023"
+    },
+    {
+      "id": "char_4227_gallus_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "It's not as if I'm incubating. Why do I have to stay in one spot?",
+        "jp": "卵を抱いてるわけでもあるまいに、なんで動いていかんのじゃ？",
+        "kr": "알을 품고 있는 것도 아닌데, 왜 움직이면 안 되는 게냐?",
+        "cn": "又不是孵蛋，为什么要待在这儿不能动？"
+      },
+      "asset": "char_4227_gallus/CN_024"
+    },
+    {
+      "id": "char_4227_gallus_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "(Violent crowing and flapping of the few remaining feathers)",
+        "jp": "（激しく鳴き声を上げながら、残り少ない羽根を揺らす）",
+        "kr": "꼬꼬댁~~!! (격하게 울면서 얼마 남지 않은 깃털을 퍼덕인다)",
+        "cn": "（激烈鸣叫的同时扇动仅剩的羽毛）"
+      },
+      "asset": "char_4227_gallus/CN_025"
+    },
+    {
+      "id": "char_4227_gallus_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Am I really that unappetizing now? Hmph.",
+        "jp": "今のおらさまはそんなに不味そうに見えるのかの？クォ。",
+        "kr": "지금의 이 몸이 그렇게 맛없어 보이는 게냐? 꼭.",
+        "cn": "我现在看起来就这么不好吃吗？唉。"
+      },
+      "asset": "char_4227_gallus/CN_026"
+    },
+    {
+      "id": "char_4227_gallus_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Oh my. You can't even catch a ten-thousand-year-old chicken?",
+        "jp": "おやおや、一万歳超えのニワトリさますら捕まえられんのか？",
+        "kr": "이런 이런, 만 살 넘은 닭님 하나도 못 잡는 게냐?",
+        "cn": "哦哟，连只上万年的老鸡都追不上？"
+      },
+      "asset": "char_4227_gallus/CN_027"
+    },
+    {
+      "id": "char_4227_gallus_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "As I thought, you were scarier back when you had fur.",
+        "jp": "昔のおんしらの方が、まだ毛が生えてた分、おっかなかったぞ。",
+        "kr": "옛날의 네놈들이, 털이라도 나 있던 만큼 더 무서웠느니라.",
+        "cn": "那你们还是当年有毛的时候更吓人。"
+      },
+      "asset": "char_4227_gallus/CN_028"
+    },
+    {
+      "id": "char_4227_gallus_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Did you see that? In the end, chickens are the ultimate rulers of this planet.",
+        "jp": "見たか？結局のところ、この星の覇者はニワトリさまだということじゃ。",
+        "kr": "봤느냐? 결국 이 별의 패자는 닭님이시라는 말이다.",
+        "cn": "看到了吗，鸡到底还是这颗星球的霸主。"
+      },
+      "asset": "char_4227_gallus/CN_029"
+    },
+    {
+      "id": "char_4227_gallus_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "You've done all the research you needed to, yes? I'm eating the specimens… You won't let me? Why should a chicken care about your humanisms?",
+        "jp": "研究すべきことは全部済んだんじゃろ？じゃあサンプルは食っちまうぞ……ダメだと？おらさまに人道主義なんぞ説いてどうするんじゃ。",
+        "kr": "연구는 다 끝난 게지? 그럼 샘플은 먹어 치우마…… 안 된다고? 이 몸에게 인도주의 따위를 설교해서 어쩌자는 게냐.",
+        "cn": "你们该研究的都研究完了吧，样本我吃了啊……不行？我一只鸡管你们什么人道主义？"
+      },
+      "asset": "char_4227_gallus/CN_030"
+    },
+    {
+      "id": "char_4227_gallus_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "They run so slow, it's like they're wriggling. How do you hold yourselves back from chasing them?",
+        "jp": "あやつらの逃げ足、まるでミミズのような動きじゃな。あれを見て追いかけずにいられるのか？",
+        "kr": "저놈들 도망치는 속도가 꿈틀거리는 거나 마찬가지로구나. 저걸 보고도 안 쫓아가고 배기겠느냐?",
+        "cn": "他们这逃跑速度跟蠕动似的，你们能忍住不追？"
+      },
+      "asset": "char_4227_gallus/CN_031"
+    },
+    {
+      "id": "char_4227_gallus_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Kal'tsit, do something, I'll die at this rate!",
+        "jp": "ケルシー、なんとかしてくれ！死んでしまうわ！",
+        "kr": "켈시, 어떻게 좀 해보거라! 나 죽겠다!",
+        "cn": "凯尔希，想想办法，我要死了！"
+      },
+      "asset": "char_4227_gallus/CN_032"
+    },
+    {
+      "id": "char_4227_gallus_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Are houses that can run about some kind of trend nowadays?",
+        "jp": "走れる家というのが今の流行りなのか？",
+        "kr": "달릴 수 있는 집이 요즘 유행인 게냐?",
+        "cn": "能跑的屋子是现在的什么流行趋势吗？"
+      },
+      "asset": "char_4227_gallus/CN_033"
+    },
+    {
+      "id": "char_4227_gallus_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Stop clawing at your hood? Impossible. My feet are itchy.",
+        "jp": "フードを引っ掻くな？嫌じゃ、爪が痒くてたまらんのじゃ。",
+        "kr": "후드를 할퀴지 말라고? 싫다, 발톱이 근질거려서 못 참겠단 말이다.",
+        "cn": "别抓兜帽？不行，我爪子痒了。"
+      },
+      "asset": "char_4227_gallus/CN_034"
+    },
+    {
+      "id": "char_4227_gallus_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "Yes, yes, the weather vane is very fun. Now, what about my tail? Is it that uninteresting to you?",
+        "jp": "おうおう、風向計はさぞ面白かろうて。で、おらさまの尻尾はどうなんじゃ？そんなにつまらんか？",
+        "kr": "그래 그래, 풍향계는 퍽 재밌겠지. 그래서, 이 몸의 꼬리는 어떠냐? 그렇게 시시하더냐?",
+        "cn": "是是，风向标可太好玩了。那我的尾巴呢，就那么不好玩吗？"
+      },
+      "asset": "char_4227_gallus/CN_036"
+    },
+    {
+      "id": "char_4227_gallus_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4227_gallus/CN_037"
+    },
+    {
+      "id": "char_4227_gallus_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "The scones? Um, I just ate the last one. Calm down, give me a second—*glark*, *cough* *cough*, *bleuch*—there, it's yours. Eat it. What are you looking at me like that for? I didn't digest it, I just let it make friends with my interior for a bit. Shut up and eat!",
+        "jp": "スコーンじゃと？ちょうど最後の一個を今しがた食ってしまったわ……まあ大事はない、少し待て――カッ、ケッ、カァッ――ほら、やるから食え。なんじゃその顔は？ちょっとおらさまの内装に触れただけで、消化もしておらんではないか。さっさと食わんか！",
+        "kr": "스콘? 마침 방금 마지막 한 개를 먹어 치웠다만…… 뭐, 큰일은 아니지. 잠시 기다리거라…… 칵, 켁, 카악…… 자, 줄 테니 먹거라. 뭐냐 그 표정은? 살짝 이 몸의 내벽에 닿았을 뿐이고, 소화도 안 되지 않았느냐. 얼른 먹지 못할까!",
+        "cn": "司康？呃，我刚吃掉最后一块。不打紧，你等一下——咯，咳咳，咯——好了，给你，吃吧。你那是什么表情？我只是让它稍稍接触了我的内饰，又没消化。赶紧给我吃！"
+      },
+      "asset": "char_4227_gallus/CN_038"
+    },
+    {
+      "id": "char_4227_gallus_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Preen my pin feathers.",
+        "jp": "ツクツクをほぐしておくれ。",
+        "kr": "가시깃 좀 골라 다오.",
+        "cn": "给我掐羽管。"
+      },
+      "asset": "char_4227_gallus/CN_042"
+    },
+    {
+      "id": "char_4227_gallus_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "My birthday? Is that when my egg was laid, or when I came out of my shell? Hah, don't think too hard about it, I don't know when either day was anyway. For that matter, I don't know if your birthday is when you were born, or when you awoke as the Doctor. It's the day I can give you sandworm legs, and that's all I need.",
+        "jp": "おらさまの誕生日？それは卵が産まれた日？それとも殻を破った日のこと？ハッ、悩む必要はない、どっちの日付も知らんからな。おらさまにとってもおんしの誕生日が産まれた日だろうが、ドクターとして目覚めた日だろうがどうでもいい。砂虫の足をプレゼントできる日であると分かればそれでいい。",
+        "kr": "이 몸의 생일? 그건 알을 낳은 날이냐? 아니면 껍질을 깨고 나온 날이냐? 하! 고민할 필요 없다, 어느 쪽 날짜도 모르니까 말이다. 이 몸에게도 네놈의 생일이 태어난 날이든, 박사로서 눈을 뜬 날이든 아무래도 상관없느니라. 갯지렁이 다리를 선물할 수 있는 날이라는 것만 알면 되느니라.",
+        "cn": "生日？那是蛋被生下来的日子，还是我破壳的日子啊？哈，别纠结了，俩日子我都不知道。我也不用知道你的生日是你出生的日子，还是你作为博士苏醒的日子。它是我能给你送沙虫腿的日子就成。"
+      },
+      "asset": "char_4227_gallus/CN_043"
+    },
+    {
+      "id": "char_4227_gallus_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "The last chicken, and the last human. Hah. It sounds so depressing. Still, those chickens who died or got buried or turned into Liberi forever ago don't matter to me. Caring for Kal'tsit is enough. What about you? Do you <i>have</i> to worry about everyone? Maybe, at least once in a while, find just one person to care for?",
+        "jp": "最後のニワトリに、最後のヒトか。ハッ、改めて言葉にすると重っ苦しい響きじゃな。だが、とっくに死んで土ん中の連中や、リーベリに成り果てたトリなんぞ、おらさまの知ったことじゃない。おらさまが考える必要があるのはケルシーのことだけじゃ。でおんしは？どうしても全員の心配をしてやらなきゃ気が済まんのか？たまには、たった一人のことだけ心配するってのも、悪くないと思うんじゃがな。",
+        "kr": "마지막 닭에, 마지막 인간인가. 하, 새삼 말로 하니 무겁고도 답답한 울림이로구나. 허나, 진작에 죽어서 흙 속에 파묻힌 놈들이나, 리베리로 전락해 버린 닭 따위는 이 몸이 알 바 아니지. 이 몸이 신경 쓸 필요가 있는 건 켈시뿐이다. 그래서 네놈은? 기어이 모두를 걱정하지 않으면 성에 차지 않는 게냐? 가끔은, 단 한 사람만 걱정하는 것도 나쁘지 않다고 생각한다만.",
+        "cn": "最后的鸡，最后的人类，哈，听着还真是沉重。但那些早就死了、埋了、变了黎博利的鸡，我管不着，我只用对凯尔希负责。你呢？就一定要替所有人操心吗？至少偶尔，不能只对一个人负责吗？"
+      },
+      "asset": "char_4227_gallus/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Amber Hood",
+      "global": "Amber Hood"
+    },
+    "cn": {
+      "native": "花玲",
+      "global": "Kalin"
+    },
+    "jp": {
+      "native": "新井里美",
+      "global": "Satomi Arai"
+    },
+    "kr": {
+      "native": "양은한",
+      "global": "Yang Eun-han"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

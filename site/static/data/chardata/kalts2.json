@@ -1,0 +1,644 @@
+{
+  "charid": "char_1052_kalts2",
+  "nameid": "kalts2",
+  "names": {
+    "en": "Kal'tsit Esperanta",
+    "jp": "ケルシー・エスペランタ",
+    "kr": "켈시 에스페란타",
+    "cn": "凯尔希·思衡托"
+  },
+  "voices": [
+    {
+      "id": "char_1052_kalts2_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "There is no need to worry yourself over my condition. I will strive to adapt to all minute physiological changes, and my work will not be impeded. I will continue to serve as your general physician.",
+        "jp": "私の状態を過度に気にする必要はない。生理機能の些細な変化にはすぐに順応するつもりだ。それが仕事の妨げになることもない。今日からはまた、私が君の主治医を務める。",
+        "kr": "내 상태를 지나치게 염려할 필요는 없어. 생리 기능의 사소한 변화에는 금세 적응할 생각이니까. 그게 업무에 지장을 주는 일도 없을 거야. 오늘부터는 다시, 내가 네 주치의를 맡을게.",
+        "cn": "不必过分在意我的状态，我会尽快适应生理机能的些许变化，这不会妨碍我的工作。从现在开始，还是由我来担任你的全科医生。"
+      },
+      "asset": "char_1052_kalts2/CN_001"
+    },
+    {
+      "id": "char_1052_kalts2_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "The Sarcophagus's core device is precisely what keeps me alive, and for the time being I cannot move without it. This is a novel experience, paying close attention to my own condition. There are many matters I must re-familiarize myself with, and perhaps this time I will require your guidance.",
+        "jp": "石棺のコア装置が私の生命活動を維持している。しばらくの間、この装置への依存を解消することはできない。自身の生命活動の状態に対して慎重に向き合うのは、私にとっても初めての体験だ。多くの事柄について、改めて認識を確立せねばならない。あるいは今回も、私は君の導きを必要とするのかもしれないな。",
+        "kr": "석관 코어 장치가 내 생명 활동을 유지하고 있어. 당분간은 이 장치에 대한 의존을 해소할 수는 없겠지. 자신의 생명 활동 상태를 이토록 신중하게 마주하는 것은 나도 처음 체험하는 거야. 많은 사안에 대해 다시 한번 인식을 확립해야겠지. 어쩌면 이번에도, 나는 네 인도를 필요로 하고 있는지도 모르겠군.",
+        "cn": "石棺的核心装置正维系着我的生命，短时间内我还无法脱离它而行动。谨慎对待自己的生命状态，对我来说也算是从未有过的体验。许多事物我都要重新熟悉。也许这一次，我还是会需要你的指引。"
+      },
+      "asset": "char_1052_kalts2/CN_002"
+    },
+    {
+      "id": "char_1052_kalts2_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "With your combined effort to plot a course and lead Rhodes Island out of such dire straits, Amiya has grown into a mature leader, and I have never doubted Closure's talents or your strategic choices. We will not stop moving on account of one individual's departure—our losses, too, have shaped Rhodes Island into what we are today.",
+        "jp": "君たちは何よりも危機的な状況において、ロドスを率いて、進むべき航路を探し出した。アーミヤはすでに、疑いようもなく成熟したリーダーであるし、私がクロージャの才能と君の決断を疑ったことなど一度もない。ロドスは誰か一人が欠けることで歩みを止めることはない。失われた全てのものが、現在のロドスを形作っているのだから。",
+        "kr": "너희들은 무엇보다도 위험한 상황 속에서, 로도스 아일랜드를 이끌고 나아가야 할 항로를 찾아냈지. 아미야는 이미 의심할 여지 없는 성숙한 리더고, 나는 클로저의 재능도 네 결단도, 한 번도 의심한 적 없어. 로도스 아일랜드는 누구 한 사람이 빠지는 정도로는 걸음을 멈추지 않아. 잃어버렸던 모든 것들 또한, 현재의 로도스 아일랜드를 형성하고 있으니까.",
+        "cn": "你们在最危急的时候带领罗德岛找到了航向，阿米娅无疑已经是成熟的领袖，我也从未怀疑过可露希尔的才能与你的决策。罗德岛不会因为离开谁就无法前行，失去的一切同样造就了现在的罗德岛。"
+      },
+      "asset": "char_1052_kalts2/CN_003"
+    },
+    {
+      "id": "char_1052_kalts2_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "I am glad Mon3tr has managed to assimilate into Rhodes Island in her current form. She may be <i>literally</i> one-of-a-kind, but she is thankfully not alone here. She will not forget the duty we once carried on our shoulders, so you can trust her implicitly. She will stay by your side for much longer.",
+        "jp": "Mon3trがこうした形でロドスに馴染んだことを非常に嬉しく思う。彼女には同じ種族と呼べる相手はいないが、幸いなことに多くの者に仲間として見られているようだ。かつて私と共に背負った使命を彼女が忘れることはないから、全面的に信頼していい。これからの未来で、彼女の方が私よりも長く君に寄り添うことになるだろう。",
+        "kr": "Mon3tr가 이런 형태로 로도스 아일랜드에 녹아든 것을 매우 기쁘게 생각해. Mon3tr에겐 같은 종족이라 부를 수 있는 상대가 없지만, 다행히도 많은 이에게 동료로 받아들여지고 있는 것 같군. Mon3tr가 한때 나와 함께 짊어졌던 사명을 잊는 일은 없을 테니, 전적으로 신뢰해도 좋아. 앞으로 다가올 미래에선, Mon3tr가 나보다 오래도록 네 곁에서 머무르게 되겠지.",
+        "cn": "我很高兴Mon3tr可以用这种方式融入罗德岛，虽然没有同类，但所幸还有许多人将她视作同伴。她不会忘记与我一同承担过的使命，你可以完全信任她。此后的时间里，她会陪伴你更久。"
+      },
+      "asset": "char_1052_kalts2/CN_004"
+    },
+    {
+      "id": "char_1052_kalts2_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Priestess has handed her choice to you, and will not menace us for the time being. The Originium Incident has ripped open the wounds hidden by this land, and without a leader, despair could very well destroy us all before disaster has a chance to strike. No matter the era, civilization's greatest enemy has always been humanity itself.",
+        "jp": "ひとまずのところ、プリースティスはロドスの安全を脅かすことはないだろう。彼女は選択を君に委ねたのだ。源石に生じた異変はこの大地が隠し続けてきた古傷を暴いた。適切な導きがなければ、災厄よりも先に絶望が我々を滅ぼすだろう。いつの時代も、文明にとって最大の敵は人類そのものだ。",
+        "kr": "일단은 프리스티스가 로도스 아일랜드의 안전을 위협할 일은 없겠지. 프리스티스는 선택을 네게 맡긴 거야. 오리지늄에 발생한 이변은 이 대지가 숨겨온 오래된 상처를 드러냈어. 적절한 인도가 없다면, 절망이 재난보다 먼저 우리를 멸망시키겠지. 어느 시대에서도, 문명의 가장 큰 적은 인류 그 자체야.",
+        "cn": "普瑞赛斯暂时不再威胁罗德岛的安全，她将选择交给了你。源石异变撕裂了这片大地隐藏起来的旧创，如果不加以引导，绝望很可能会先于灾难毁灭我们。无论何时，文明最大的敌人都是人类本身。"
+      },
+      "asset": "char_1052_kalts2/CN_005"
+    },
+    {
+      "id": "char_1052_kalts2_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "Do you still feel lost, even now? One can only find meaning in one's existence provided a place to stand—life's inherent nature; but for me, that place is a duty, a commitment. I no longer question what my life is for, as the individual by the name of Kal'tsit has found herself at the end of her journey.",
+        "jp": "今の君は、まだ迷いを感じるのだろうか？人々が自身の意義を見出す際の拠り所となり得るのは生命の本性だけだが、私にとってのそれは一つの使命であり、約束だ。私はもう、自らの存在意義を疑ったりはしない。長い旅路の果て、「ケルシー」という名の個体は、すでに己自身を見つけ出したのだから。",
+        "kr": "지금의 너는 아직 망설임을 느끼고 있는 건가? 사람들이 자신의 의의를 찾아낼 때 근거로 삼을 수 있는 것은 생명의 본성뿐이지만, 나에게 그것은 하나의 사명이자 약속이야. 나는 더 이상 내 존재 의의를 의심하지 않아. 긴 여정의 끝에서, '켈시'라는 이름의 개체는 이미 자기 자신을 찾아냈으니까.",
+        "cn": "如今的你还会迷茫吗？可以让人们寻找自身意义的支点唯有生命的本性，但对我而言，是一项使命，一个承诺。我不会再质疑自己存在的意义，在旅途的尽头，名为凯尔希的个体已经找到了她自己。"
+      },
+      "asset": "char_1052_kalts2/CN_006"
+    },
+    {
+      "id": "char_1052_kalts2_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Thinking back on those farewells I could neither forget nor undo… I never expected a second shot at life. And I am grateful. The time that passed for me was something like a dream, while the rest of you were waiting in torment. Forgive me... you are correct, a parting like that would not be fair to anyone.",
+        "jp": "あの数々の別れは心から拭い去ることができず、取り返しのつくものでもない。私も、もう一度生きる機会を得られるとは考えたこともなかった。この幸運を感激し、感謝もしている。私にとっては、ひと時の夢を見ていたようなものだが、君たちは耐え難い時間を過ごしたのだろう。すまない……君の言う通りだ、こうした別れは不公平だな。",
+        "kr": "그 수많은 이별은 마음속에서 지워낼 수도 없고, 되돌릴 수도 없어. 나 역시 다시 한번 살아갈 기회를 얻게 될 것이라고는 생각해 본 적도 없었지. 이 행운에 감격하고 있고, 감사함도 느끼고 있어. 내겐 잠깐의 꿈과 같지만, 너희는 견디기 힘든 시간을 보냈겠지. 미안해…… 네 말이 맞았어, 이런 이별은 불공평해.",
+        "cn": "那些离别无法释怀亦无法挽回，我也不曾想过还能得到另一次的生命，我很庆幸，也很感激。我只是像做了一场梦，而你们一定经历了煎熬的等待。抱歉……你说得对，这样的离别并不公平。"
+      },
+      "asset": "char_1052_kalts2/CN_007"
+    },
+    {
+      "id": "char_1052_kalts2_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Our conversations will no longer be restricted, for I have no more secrets to hide from you. I will gladly share my experiences from past millennia, though I fear those thoughts and feelings will be hard to put into words. Very well, I will tell you as many stories as I can before the memories fade.",
+        "jp": "我々の対話において、制限がかけられることはもうない。今の君に対し、私が隠し立てするような秘密はもはや何もないからな。万年に及ぶ過去の見聞を喜んで君に共有する。もっとも、その時々の思考や感覚を言葉だけで伝えるのは難しいかもしれないが。ああ、記憶が薄れてしまう前に、できる限り君に話して聞かせるとしよう。",
+        "kr": "우리의 대화에 제한이 생기는 일은 이제 없을 거야. 지금의 네게 내가 끝까지 숨겨야 할 비밀은 이제 아무것도 없으니까. 만 년에 걸친 과거의 견문을 기꺼이 너와 공유하겠어. 하지만, 그때의 사고나 감상을 말로만 전달하는 것은 어려울지도 몰라. 그래, 기억이 흐려지기 전에 가능한 한 네게 이야기해 줄게.",
+        "cn": "我们的交谈不会再受到限制，对现在的你来说我已经没有什么秘密。我乐意与你分享过往万年的见闻，可是那些思绪与感受恐怕难以用言语传达。好，在这些记忆淡去之前，我会尽可能讲给你听。"
+      },
+      "asset": "char_1052_kalts2/CN_008"
+    },
+    {
+      "id": "char_1052_kalts2_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "I will never forget what someone told me of life and love, and finally, I can give an answer with this body before it expires. I will patiently endure time's pressure on me, and stay true to my oath til my next and final death do us part.",
+        "jp": "かつて私と命や愛について語り合った者のことを、私は永遠に忘れない。ようやくこの肉体の持つ限られた時間を使って、それに応えることができるようになった。私は時による研磨を忍耐強く受け入れ、口にした誓いに背むくことなく歩んでいこう。いつの日か、本当の死が我々を分かつ時まで。",
+        "kr": "한때 나와 생명과 사랑에 관해 이야기를 나누었던 사람을 나는 영원히 잊지 않겠어. 그리고 마침내, 이 육체가 가진 유한한 시간을 써서 그 마음에 답할 수 있게 되었어. 흐르는 세월이 나를 깎아낸다 한들, 난 인내심 있게 받아들일 거야. 그리고 입에 담았던 맹세를 저버리지 않고 걸어가겠어, 언젠가 진정한 죽음이 우리를 갈라놓는 그날까지.",
+        "cn": "我永远不会忘记有人曾与我谈论过生命与爱，我终于可以在这副躯体有限的时间里做出回应。我会耐心接受时间的磋磨，也会将立下的誓言履行下去，直到下一次，真正的死亡使我们分离。"
+      },
+      "asset": "char_1052_kalts2/CN_009"
+    },
+    {
+      "id": "char_1052_kalts2_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Fortunately… this is not just another dream.",
+        "jp": "幸いなことに……これはもう一つの夢ではなさそうだ。",
+        "kr": "다행히도…… 이건 또 다른 꿈이 아닌 모양이군.",
+        "cn": "所幸……这并不是另一个梦。"
+      },
+      "asset": "char_1052_kalts2/CN_010"
+    },
+    {
+      "id": "char_1052_kalts2_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Dr. {@nickname}…?",
+        "jp": "Dr.{@nickname}……？",
+        "kr": "박사……?",
+        "cn": "Dr.{@nickname}……？"
+      },
+      "asset": "char_1052_kalts2/CN_011"
+    },
+    {
+      "id": "char_1052_kalts2_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Things will only get harsher in the future, so we ought to draw as much experience as possible.",
+        "jp": "今後の状況はより厳しさを増すだろう。我々は経験から学ばねばならない。",
+        "kr": "앞으로 상황은 더욱 심각해지겠지. 우리는 경험으로부터 배워나가야 해.",
+        "cn": "往后的状况只会更为严峻，我们应当吸取经验。"
+      },
+      "asset": "char_1052_kalts2/CN_012"
+    },
+    {
+      "id": "char_1052_kalts2_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "You have many companions you can depend on. As a leader, you should get used to relying on them for your strength.",
+        "jp": "君の傍には信頼できる仲間が増えている。指導者として、彼らの助力を得ることに慣れるべきだ。",
+        "kr": "네 곁에 신뢰할 수 있는 동료가 늘어나고 있어. 지도자로서 그들의 조력을 얻는 것에 익숙해져야 할 거야.",
+        "cn": "你有了很多可以信任的同伴，作为领导者，你应该习惯让他们成为助力。"
+      },
+      "asset": "char_1052_kalts2/CN_013"
+    },
+    {
+      "id": "char_1052_kalts2_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "You no longer need my guidance, while Rhodes Island and this great land will have even greater need of you. Do not forget your initial matter of debate, Doctor: 'Find yourself.'",
+        "jp": "もはや私が君に道を示してやる必要はないが、ロドスとこの大地は、今後これまで以上に君を必要とするだろう。君の最初の命題を忘れるな。「君自身を、見つけるんだ」。",
+        "kr": "이제는 내가 너에게 길을 제시해 줄 필요는 없겠지만, 로도스 아일랜드와 이 대지는 앞으로 지금까지 이상으로 너를 필요로 하게 되겠지. 네 최초의 명제를 잊지 마. “너 자신을 찾아.”",
+        "cn": "你已经不再需要我的指引，而罗德岛与这片大地今后会更加需要你。不要忘记你最初的辩题，“去找到你自己”。"
+      },
+      "asset": "char_1052_kalts2/CN_014"
+    },
+    {
+      "id": "char_1052_kalts2_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "I can join the planning for our first-aid measures.",
+        "jp": "救急治療プランの策定に参加できる。",
+        "kr": "응급 치료 계획 입안에 참여할 수 있겠군.",
+        "cn": "我可以参与制定急救方案。"
+      },
+      "asset": "char_1052_kalts2/CN_017"
+    },
+    {
+      "id": "char_1052_kalts2_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Sure thing.",
+        "jp": "問題ない。",
+        "kr": "문제없어.",
+        "cn": "没有问题。"
+      },
+      "asset": "char_1052_kalts2/CN_018"
+    },
+    {
+      "id": "char_1052_kalts2_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Mon3tr, there is no need to worry. You're better off staying here to protect Doctor.",
+        "jp": "Mon3tr、心配することはない。君はここに残り、ドクターを護るべきだ。",
+        "kr": "Mon3tr, 걱정할 필요 없어. 너는 여기 남아서 박사를 지키는 게 나아.",
+        "cn": "Mon3tr，不用担心，你更应该留在这里保护好博士。"
+      },
+      "asset": "char_1052_kalts2/CN_019"
+    },
+    {
+      "id": "char_1052_kalts2_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Minimize casualties, by all means. We must preserve every shred of hope left on this land.",
+        "jp": "可能な限り死傷者を減らすんだ。我々はテラのためにでき得る限り多くの希望を残さねばならない。",
+        "kr": "최대한 사상자를 줄여. 우리는 테라를 위해 가능한 한 많은 희망을 남겨야 해.",
+        "cn": "尽一切可能减少伤亡，我们需要为泰拉保留更多希望。"
+      },
+      "asset": "char_1052_kalts2/CN_020"
+    },
+    {
+      "id": "char_1052_kalts2_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Treatment preparations complete.",
+        "jp": "治療の準備はできている。",
+        "kr": "치료 준비는 되어있어.",
+        "cn": "治疗准备已就绪。"
+      },
+      "asset": "char_1052_kalts2/CN_021"
+    },
+    {
+      "id": "char_1052_kalts2_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "I trust you.",
+        "jp": "君を信じよう。",
+        "kr": "너를 믿겠어.",
+        "cn": "我相信你。"
+      },
+      "asset": "char_1052_kalts2/CN_022"
+    },
+    {
+      "id": "char_1052_kalts2_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "Wide-range healing unit deployed.",
+        "jp": "全域治療ユニット、展開。",
+        "kr": "전역 치료 유닛, 전개.",
+        "cn": "全域治疗单元已部署。"
+      },
+      "asset": "char_1052_kalts2/CN_023"
+    },
+    {
+      "id": "char_1052_kalts2_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "I'll keep the Operators safe. Focus on command.",
+        "jp": "安心して作戦を遂行してくれ。オペレーターの安全は私が保障する。",
+        "kr": "안심하고 작전을 수행해. 오퍼레이터들의 안전은 내가 보장하지.",
+        "cn": "安心执行计划，我会保障干员安全。"
+      },
+      "asset": "char_1052_kalts2/CN_024"
+    },
+    {
+      "id": "char_1052_kalts2_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Executing Ark Life Protocol.",
+        "jp": "アークライフプロトコル、起動。",
+        "kr": "아크라이프 프로토콜, 기동.",
+        "cn": "方舟生物协议启动。"
+      },
+      "asset": "char_1052_kalts2/CN_025"
+    },
+    {
+      "id": "char_1052_kalts2_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Command: Restore.",
+        "jp": "コマンド――「修復」。",
+        "kr": "명령…… '수복'.",
+        "cn": "指令：修复。"
+      },
+      "asset": "char_1052_kalts2/CN_026"
+    },
+    {
+      "id": "char_1052_kalts2_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Mon3tr, I need you to protect the wounded.",
+        "jp": "Mon3tr、負傷者の保護を頼む。",
+        "kr": "Mon3tr, 부상자의 보호를 부탁할게.",
+        "cn": "Mon3tr，我需要你保护伤员。"
+      },
+      "asset": "char_1052_kalts2/CN_027"
+    },
+    {
+      "id": "char_1052_kalts2_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "Don't be afraid, this power will only be used to heal.",
+        "jp": "恐れることはない。この力は治療のみに使用される。",
+        "kr": "두려워할 것 없어. 이 힘은 치료에만 사용하니까.",
+        "cn": "不要害怕，这种力量只会用于治愈。"
+      },
+      "asset": "char_1052_kalts2/CN_028"
+    },
+    {
+      "id": "char_1052_kalts2_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Perhaps we'll manage to see it… the future that belongs to all the people.",
+        "jp": "全ての人々のための未来を、我々は目にすることができるかもしれない。",
+        "kr": "모든 사람을 위한 미래를 우리는 목도할 수 있을지도 몰라.",
+        "cn": "也许我们能够看到那个属于所有人的未来。"
+      },
+      "asset": "char_1052_kalts2/CN_029"
+    },
+    {
+      "id": "char_1052_kalts2_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "No casualties reported.",
+        "jp": "死傷者はいないな。",
+        "kr": "사상자는 없군.",
+        "cn": "没有伤亡。"
+      },
+      "asset": "char_1052_kalts2/CN_030"
+    },
+    {
+      "id": "char_1052_kalts2_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "The combat situation has been complicated, and we cannot avoid unexpected variables in our plans. But there are still ways to remedy them.",
+        "jp": "戦場は複雑化している。想定外の不確定要素は避けられないが、まだ補う手段はある。",
+        "kr": "전장은 복잡해지고 있어. 상정하지 못한 불확정 요소는 피할 수 없겠지만, 아직 보완할 수단은 있어.",
+        "cn": "战场在变得复杂，我们无法避免计划之外的变数，但总还有补救手段。"
+      },
+      "asset": "char_1052_kalts2/CN_031"
+    },
+    {
+      "id": "char_1052_kalts2_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Let the others retreat first. Mon3tr, I need you to help me with the cleanup operation.",
+        "jp": "他の者を先に撤退させろ。Mon3tr、事後処理の手伝いを頼む。",
+        "kr": "다른 사람들을 먼저 퇴각시켜. Mon3tr, 사후 처리를 도와줘.",
+        "cn": "让其他人先撤离。Mon3tr，我需要你协助我进行善后工作。"
+      },
+      "asset": "char_1052_kalts2/CN_032"
+    },
+    {
+      "id": "char_1052_kalts2_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Same as it ever was.",
+        "jp": "以前と同じだな。",
+        "kr": "예전과 같군.",
+        "cn": "和过去一样。"
+      },
+      "asset": "char_1052_kalts2/CN_033"
+    },
+    {
+      "id": "char_1052_kalts2_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "You don't have to check up on me every minute, this body is no different to the others.",
+        "jp": "私の状態を頻繁に確認する必要はない。この肉体は常人と何ら変わりないのだから。",
+        "kr": "내 상태를 자주 확인할 필요는 없어. 이 육체는 보통 사람과 아무것도 다를 게 없으니까.",
+        "cn": "不必频繁确认我的状态，这副躯体与常人无异。"
+      },
+      "asset": "char_1052_kalts2/CN_034"
+    },
+    {
+      "id": "char_1052_kalts2_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "If my condition really does concern you, then I will tell you, I am fine.",
+        "jp": "君がそこまで気にするというのなら話しておくが、今の私は健康そのものだ。",
+        "kr": "네가 그렇게까지 신경 쓴다면 말해 두겠지만, 지금의 나는 아주 건강해.",
+        "cn": "如果你的确很在意的话，我现在很好。"
+      },
+      "asset": "char_1052_kalts2/CN_036"
+    },
+    {
+      "id": "char_1052_kalts2_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_1052_kalts2/CN_037"
+    },
+    {
+      "id": "char_1052_kalts2_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "New Year's has come again, and this time I feel the flow of time passing through my body. This is not dread, for the limitations of time are what make it valuable, and perhaps it is through experiences like these that I can live a more normal life. Dr. {@nickname}, I wish you good health in the new year.",
+        "jp": "またこの日が巡ってきたか。ようやく時間が私の身体を流れていくのを感じることができるようになった。これは恐ろしいことではない。時間は有限だからこそ尊いものだ。あるいはこうした体験を得ることで、普通の生命に近づけるのかもしれない。Dr.{@nickname}、君の新たな一年の平穏と健康を祈ろう。",
+        "kr": "또 이날이 돌아온 건가. 이제야 시간이 내 몸에 흐르는 것을 실감할 수 있게 되었어. 이건 두려운 일이 아니야. 시간은 유한하기에 귀중한 것이니까. 아니면 이런 경험을 통해 평범한 생명에 가까워지는 걸지도 모르겠군. 박사, 네 새로운 한 해에 평온과 건강을 기원할게.",
+        "cn": "又到了这个节日，我终于能够感受到时间在我身上流逝。这并不可怕，时间因有限而珍贵，或许这样的体验才更接近普通的生命。Dr.{@nickname}，祝愿你在新的一年平安健康。"
+      },
+      "asset": "char_1052_kalts2/CN_038"
+    },
+    {
+      "id": "char_1052_kalts2_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "I am here, Dr. {@nickname}.",
+        "jp": "Dr.{@nickname}、私はここにいる。",
+        "kr": "박사, 나는 여기 있어.",
+        "cn": "Dr.{@nickname}，我在。"
+      },
+      "asset": "char_1052_kalts2/CN_042"
+    },
+    {
+      "id": "char_1052_kalts2_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Time has wiped away all traces of the world you once belonged to, and even the calendar system that once counted life's passage no longer exists. So, I would rather offer you my blessings the way people do on this great land. I hope it will grant you faith that even on your long and treacherous journey, you were and are never alone.",
+        "jp": "時間が君の本来属していた世界の痕跡を消し去り、文明が持続する時間を計り、記録するための暦さえもはや存在しない。だからこそ、私はこの大地の流儀で君に祝福を送りたいのだ。君の旅路がいかに長く、危険に満ちていようとも、決して一人ではない。それを信じてもらいたい。",
+        "kr": "시간은 네가 원래 속해 있던 세계의 흔적을 지워버렸고, 문명이 지속되는 시간을 측정하고 기록하기 위한 역법조차 더 이상 존재하지 않아. 그렇기 때문에라도 나는, 이 대지의 방식대로 네게 축복을 전하고 싶어. 네 여정이 아무리 길고, 위험으로 가득할지라도, 너는 절대 혼자가 아니야. 이것을 믿어줬으면 해.",
+        "cn": "时间已经抹去了你原本所属的那个世界的痕迹，为生命计数的历法都已不复存在。所以，我更愿意用这片大地的方式为你送上祝福。我希望能让你相信，即使属于你的旅程漫长而危险，你也从不孤独。"
+      },
+      "asset": "char_1052_kalts2/CN_043"
+    },
+    {
+      "id": "char_1052_kalts2_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "Rhodes Island's ideals have indeed united many. Even after suffering countless unbearable hardships, there are still those who yearn for a hopeful future. Regardless of whether we can truly overcome all of this suffering, the vision we carry on our shoulders ultimately belongs to all of Terra, and it ought to be remembered.",
+        "jp": "ロドスの理想は多くの人々を団結させた。数え切れないほどの耐え難い思いと痛みを経験してもなお、変わらず未来を希求する者たちがいる。我々がこれら全ての苦難を乗り越えられるかどうかにかかわらず、ロドスが背負う理想は常に全テラのものであり、銘記されるべきものだ。",
+        "kr": "로도스 아일랜드의 이상은 수많은 사람을 단결시켰어. 헤아릴 수 없을 만큼 견디기 힘든 슬픔과 고통을 겪고도 변함없이 미래를 갈구하는 이들이 있지. 우리가 이 모든 고난을 이겨낼 수 있는가와는 상관없이, 로도스 아일랜드가 짊어진 이상은 언제나 테라 전체의 것이며, 반드시 기억되어야 해.",
+        "cn": "罗德岛的理想已经团结了许多人，在经历了无数不堪与苦痛后，依然有人在期冀着未来。无论我们能否跨越这一切苦难，罗德岛承载的愿景始终属于整个泰拉，而它理应被铭记。"
+      },
+      "asset": "char_1052_kalts2/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Sura Siu",
+      "global": "Sura Siu"
+    },
+    "cn": {
+      "native": "刘雪",
+      "global": "Xue Liu"
+    },
+    "jp": {
+      "native": "日笠陽子",
+      "global": "Yoko Hikasa"
+    },
+    "kr": {
+      "native": "한채언",
+      "global": "Han Chae-eon"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}
