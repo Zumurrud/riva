@@ -1,0 +1,565 @@
+{
+  "charid": "char_4215_buddy",
+  "nameid": "buddy",
+  "names": {
+    "en": "Rhodes Island Recon",
+    "jp": "ロドス隠密隊",
+    "kr": "로도스 아일랜드 그림자 부대",
+    "cn": "罗德岛隐秘队"
+  },
+  "voices": [
+    {
+      "id": "char_4215_buddy_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Orchid tells of hunting meownsters known as 'paperwork' on the daily. You hunt them as well, Doctor?",
+        "jp": "ドクター殿はオーキッド殿みたいに、毎日「書類」ってモンスターを討伐してるのかニャ？",
+        "kr": "박사 공은 오키드 공처럼, 매일 '서류'라는 몬스터를 토벌하고 있는 거냥?",
+        "cn": "博士和梓兰一样，每天都要讨伐名为“文件”的怪物喵？"
+      },
+      "asset": "char_4215_buddy/CN_001"
+    },
+    {
+      "id": "char_4215_buddy_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Yoshitsune, do mew remember how the Buddy Plaza looked? Yes, just a whisker of ink here—good, another chapter done! Deliver it to Spot for purr-usal! Ah, there really is no better way to reminisce than by illustrating the true tails of our homeland. How sharp Spot was to suggest this!",
+        "jp": "ヨシツネ、オトモ広場を覚えてるかニャ？たしかに、ここはこう描いて……よし、できたニャ！早くスポットに見せに行くニャ！その通りニャ！故郷を偲ぶなら、あの頃の思い出を漫画にするのが一番ニャ。このアイデアを出してくれたスポットは天才ニャ！",
+        "kr": "요시츠네, 동반자 광장을 기억하냥? 어디, 여기는 이렇게 그리고…… 좋아, 다 됐다냥! 빨리 스팟한테 보여주러 가야겠다냥! 그렇다냥! 고향이 그립다면 그때의 추억을 만화로 그리는 게 최고다냥. 이 아이디어를 낸 스팟은 천재다냥!",
+        "cn": "义经，你还记得随从广场的样子喵？确实喵，这里应该这样画喵——好，这一话完成了，赶紧去给斑点看看喵！没错，把家乡的故事画出来是怀念家乡最好的方式喵，提出这个点子的斑点真聪明喵！"
+      },
+      "asset": "char_4215_buddy/CN_002"
+    },
+    {
+      "id": "char_4215_buddy_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Having known Her Meowjesty Hofukaru, I'll say that Popukar is nothing alike! At first, the way she stared at me, I feared I'd offended her—my nights were sleepless! Eventually, I balled up the nerve to ask her, and lo and behold, she just wanted to pet me! We're such good friends meow, we even share the same bed!",
+        "jp": "ポプカル殿は、ホフカル陛下と性格がまったく違うニャ！この前じっと見られて、ボクが悪いことをしたのかなって、夜も眠れなかったニャ！でも、勇気を出して聞いたら、ポプカル殿はボクを撫でたかっただけだったニャ！今では一緒に寝る仲良しニャ！",
+        "kr": "포푸카 공은, 호후카 폐하와 성격이 완전히 다르다냥! 얼마 전엔 가만히 바라보길래, 내가 뭐 잘못했나 싶어서 밤에 잠도 못 잤다냥! 그래도, 용기 내서 물어봤더니 포푸카 공은 그냥 쓰다듬고 싶었던 거였다냥! 지금은 같이 자는 동료다냥!",
+        "cn": "泡普卡和宝巫迦陛下的性格完全不同喵！之前她一直盯着我看，我还以为自己做了什么坏事，害怕得睡不着喵！壮着胆子去问她，原来只是想摸摸我喵！现在已经是能够一起睡觉的好朋友了喵！"
+      },
+      "asset": "char_4215_buddy/CN_003"
+    },
+    {
+      "id": "char_4215_buddy_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "Doctor, fur-give us! Yoshitsune almost clobbered Midnight in training! He briefly mistook the man fur our indomitable Shogun, and his reflexes kicked in—ah, not to imply your Midnight's a kitten in mittens, certainly not!",
+        "jp": "ドクター殿、すまないニャ！この前の訓練で、ヨシツネが危うくミッドナイト殿に怪我をさせるところだったニャ。ミッドナイト殿をあの打たれ強い将軍と勘違いして、つい、いつもの調子でやりすぎちゃって――あ、もちろん、こっちのミッドナイト殿が弱いって意味じゃないニャ！",
+        "kr": "박사 공, 미안하다냥! 저번 훈련에서 요시츠네가 미드나이트 공에게 상처를 입힐 뻔했다냥. 미드나이트 공을 그 강한 장군하고 착각하는 바람에, 무심코 평소대로 너무 세게 해버려서…… 아, 물론 이쪽 미드나이트 공이 약하다는 의미는 아니다냥!",
+        "cn": "博士，对不起喵！义经之前在训练中差点伤到月见夜喵！因为他把月见夜认成了那个百折不挠的将军，所以下意识就——啊，不是说这边的月见夜不够坚强的意思喵！"
+      },
+      "asset": "char_4215_buddy/CN_004"
+    },
+    {
+      "id": "char_4215_buddy_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Catapult's gone again? I'll join Orchid in tracking her down! What? Yoshitsune, do you mean to stop me?! Purr-posterous, you're on Catapult's side?! So be it! It's mew or me! Let's duel!",
+        "jp": "カタパルト殿がまたどこかに行ったニャ？まかせてニャ！オーキッド殿を手伝ってくるニャ！ヨシツネ、なんで道を塞ぐニャ？カタパルト殿の味方をするのかニャ！？ならしょうがない……いざ尋常に勝負ニャ！",
+        "kr": "캐터펄트 공이 또 어딘가 가버렸냥? 맡겨달라냥! 오키드 공을 도와주고 오겠다냥! 요시츠네, 왜 길을 막는 거냥? 캐터펄트 공을 편들 셈이냥?! 어쩔 수 없다냥…… 승부다냥!",
+        "cn": "空爆又不见了？我去帮梓兰找找喵！什么，义经，你要拦我？！你居然站在空爆那边喵？！没办法了，决一胜负吧喵！"
+      },
+      "asset": "char_4215_buddy/CN_007"
+    },
+    {
+      "id": "char_4215_buddy_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "You want to learn the way of the Wirebug, Doctor? Very well! See the silk it secretes from its rear? Grab onto that, then aim in your desired direction, and throw—holey socks, the Doctor's gone flying! Quick, Yoshitsune, get ready to catch!",
+        "jp": "ドクター殿も翔蟲を使いたいニャ？大丈夫ニャ！翔蟲から出ている糸を掴んで、飛びたい場所に翔蟲を放つニャ！あっ、ドクター殿が飛んでっちゃったニャ！ヨシツネ、早く受け止めるニャ！",
+        "kr": "박사 공도 밧줄벌레를 써보고 싶냥? 괜찮다냥! 밧줄벌레에 나와 있는 실을 잡고, 날아가고 싶은 장소에 밧줄벌레를 풀어놓는 거다냥! 앗, 박사 공이 날아가 버렸다냥! 요시츠네, 빨리 받아라냥!",
+        "cn": "博士也想使用翔虫喵？没问题喵！抓住它尾部分泌的丝线，然后往想要的方向丢出去——糟糕，博士把自己甩飞了，义经，快接住喵！"
+      },
+      "asset": "char_4215_buddy/CN_008"
+    },
+    {
+      "id": "char_4215_buddy_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "Mreep?! Mew'll be late for a meeting? Yoshitsune—Doctor, Yoshitsune's telling mew to get on! Now, word of warning, he's a fast runner, maybe too fast for your constitution—oh dear, and they're gone. Yes, I hear the Doctor caterwauling already. Oh well, I'll just have to deliver some medicine.",
+        "jp": "ニャ！？会議に間に合わない？ヨシツネ――ドクター殿、ヨシツネが「背中に乗って」って言ってるニャ！ヨシツネはすごく速いから、ドクター殿は気をつけ――行っちゃったニャ。あっ、ドクター殿の悲鳴が聞こえたような……回復薬を持ってくニャ。",
+        "kr": "냥?! 회의 시간에 늦었냥? 요시츠네…… 박사 공, 요시츠네가 등에 타라고 하고 있다냥! 요시츠네는 엄청 빠르니까, 박사 공 조심…… 가버렸다냥. 아, 박사 공의 비명이 들리는 듯한…… 회복약 가져와야겠다냥.",
+        "cn": "喵？！开会要来不及了？义经——博士，义经让你骑上他喵！但是，要小心，义经的速度很快，以博士的体质——啊，走掉了喵。好像已经听到博士的惨叫声了，没办法，去给博士送药吧喵。"
+      },
+      "asset": "char_4215_buddy/CN_009"
+    },
+    {
+      "id": "char_4215_buddy_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Yoshitsune, that's my tail you're lying on… mrow? Oh, it was the Doctor.",
+        "jp": "ヨシツネ、ボクのしっぽ踏んでる……ニャ？なんだ、ドクター殿だったのかニャ……",
+        "kr": "요시츠네, 내 꼬리 밟고 있……냥? 뭐야, 박사 공이었냥……",
+        "cn": "义经，你压到我的尾巴了喵……喵？原来是博士喵……"
+      },
+      "asset": "char_4215_buddy/CN_010"
+    },
+    {
+      "id": "char_4215_buddy_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Felicitations! We are Masamune and Yoshitsune of the Kamura Village Meowcenaries! Reconnaissance, material gathering, just leave it to us! Phew—compared to the bungled introduction we gave Her Meowjesty, that was perfect!",
+        "jp": "ボクはカムラの里出身、オトモ隠密隊のマサムネ！こっちはヨシツネニャ！情報収集や素材集めはボクたちにお任せニャ！ふう……先代陛下に会ったときより、うまく自己紹介できたニャ！",
+        "kr": "나는 카무라 마을 출신, 동반자 그림자 부대의 마사무네! 이쪽은 요시츠네다냥! 정보 수집이나 소재 모으는 건 우리들한테 맡겨라냥! 후우……선대 폐하를 만났을 때 보다 자기소개 제대로 했다냥!",
+        "cn": "我们是来自炎火村随从隐秘队的政宗和义经喵！调查情报和收集素材就交给我们喵！呼——比第一次见到前代陛下时的自我介绍好多了喵！"
+      },
+      "asset": "char_4215_buddy/CN_011"
+    },
+    {
+      "id": "char_4215_buddy_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "That's right, every hunter worth their stripes has their own approach to combat!",
+        "jp": "やっぱり強いハンターは、みんな戦い方にこだわりがあるニャ！",
+        "kr": "역시 강한 헌터는 다들 싸우는 방식에 고집이 있다냥!",
+        "cn": "强大的猎人果然都有各自独特的战斗方式喵！"
+      },
+      "asset": "char_4215_buddy/CN_012"
+    },
+    {
+      "id": "char_4215_buddy_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "Hunting? Recon? Just leave it in our paws!",
+        "jp": "狩りも調査も、全部ボクたちにお任せニャ！",
+        "kr": "사냥도 조사도, 전부 우리한테 맡겨라냥!",
+        "cn": "狩猎也好，调查也好，都交给我们喵！"
+      },
+      "asset": "char_4215_buddy/CN_017"
+    },
+    {
+      "id": "char_4215_buddy_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "It's purr-ime time to show what we're made of!",
+        "jp": "そうニャ。ボクたちオトモ隠密隊の腕の見せ所ニャ！",
+        "kr": "그렇다냥. 우리 동반자 그림자 부대의 실력을 보여줄 때다냥!",
+        "cn": "没错，这可是我们表现的好机会喵！"
+      },
+      "asset": "char_4215_buddy/CN_018"
+    },
+    {
+      "id": "char_4215_buddy_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Begin quest!",
+        "jp": "狩猟開始ニャ！",
+        "kr": "사냥 개시다냥!",
+        "cn": "狩猎开始喵！"
+      },
+      "asset": "char_4215_buddy/CN_019"
+    },
+    {
+      "id": "char_4215_buddy_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Doctor, Yoshitsune's caught the enemy's scent!",
+        "jp": "ドクター殿、ヨシツネは敵のにおいがするって言ってるニャ！",
+        "kr": "박사 공, 요시츠네가 적 냄새가 난다고 한다냥!",
+        "cn": "博士，义经嗅到了敌人的味道喵！"
+      },
+      "asset": "char_4215_buddy/CN_020"
+    },
+    {
+      "id": "char_4215_buddy_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Yoshitsune says the enemy's prowling nearby!",
+        "jp": "ヨシツネが近くに敵がいるって言ってるニャ！",
+        "kr": "요시츠네가 가까이에 적이 있다고 한다냥!",
+        "cn": "义经说，敌人就在附近了喵！"
+      },
+      "asset": "char_4215_buddy/CN_021"
+    },
+    {
+      "id": "char_4215_buddy_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "Stay, Yoshitsune, stay!",
+        "jp": "ヨシツネ、焦っちゃだめニャ！",
+        "kr": "요시츠네, 조급하면 안 된다냥!",
+        "cn": "义经，不要冲动喵！"
+      },
+      "asset": "char_4215_buddy/CN_022"
+    },
+    {
+      "id": "char_4215_buddy_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "This is a job fur us!",
+        "jp": "ボクたちに任せてニャ！",
+        "kr": "우리한테 맡겨라냥!",
+        "cn": "交给我们喵！"
+      },
+      "asset": "char_4215_buddy/CN_023"
+    },
+    {
+      "id": "char_4215_buddy_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "Let's find intel and materials to give the Doctor fuzzy feelings!",
+        "jp": "絶対に、ドクター殿に満足してもらえる情報と素材を持ってくるニャ！",
+        "kr": "무조건 박사 공이 만족할 만한 정보와 소재를 가지고 오겠다냥!",
+        "cn": "一定要带回让博士满意的情报和素材喵！"
+      },
+      "asset": "char_4215_buddy/CN_024"
+    },
+    {
+      "id": "char_4215_buddy_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Feast on eight paws' worth of Meowcenary might!",
+        "jp": "オトモ隠密隊の実力をお見せするニャ！",
+        "kr": "동반자 그림자 부대의 실력을 보여주겠다냥!",
+        "cn": "让你们见识一下隐秘队的实力喵！"
+      },
+      "asset": "char_4215_buddy/CN_025"
+    },
+    {
+      "id": "char_4215_buddy_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Leave 'em chasing their own tails!",
+        "jp": "一気に片を付けるニャ！",
+        "kr": "한 방에 정리하겠다냥!",
+        "cn": "一鼓作气解决他们喵！"
+      },
+      "asset": "char_4215_buddy/CN_026"
+    },
+    {
+      "id": "char_4215_buddy_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "You almost hit me, you fur-brain!",
+        "jp": "危ないニャ！ボクに当たるとこだったニャ！",
+        "kr": "위험하다냥! 내가 맞을뻔했다냥!",
+        "cn": "差点打到我了喵！"
+      },
+      "asset": "char_4215_buddy/CN_027"
+    },
+    {
+      "id": "char_4215_buddy_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "We'll purr-loin good materials this time, I can feel it!",
+        "jp": "レア素材が手に入る予感ニャ！",
+        "kr": "희귀 소재를 얻을 것 같은 예감이다냥!",
+        "cn": "感觉能获得很好的素材喵！"
+      },
+      "asset": "char_4215_buddy/CN_028"
+    },
+    {
+      "id": "char_4215_buddy_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "What purr-fect command of such a hair-raising mission! You're as fine as the hunters of legend, Doctor!",
+        "jp": "みんなを率いて、こんな大変な任務もやり遂げてしまうドクター殿は、まるで伝説のハンターみたいだニャ！",
+        "kr": "모두를 이끌고 이런 큰 임무도 완수하는 박사 공은, 마치 전설의 헌터 같다냥!",
+        "cn": "能够指挥完成这么困难的任务，博士简直就和那些传说中的猎人一样了不起喵！"
+      },
+      "asset": "char_4215_buddy/CN_029"
+    },
+    {
+      "id": "char_4215_buddy_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "What rare materials did we get this time? I'm itching to know!",
+        "jp": "どんなレア素材が出るのか楽しみニャ！",
+        "kr": "어떤 희귀 소재가 나올지 기대된다냥!",
+        "cn": "这次会获得什么样的稀有素材呢，好期待喵！"
+      },
+      "asset": "char_4215_buddy/CN_030"
+    },
+    {
+      "id": "char_4215_buddy_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "Doctor, stay vigilant! We still have enemies meowt and about!",
+        "jp": "油断は禁物ニャ、ドクター殿！まだ近くに敵がいるニャ！",
+        "kr": "방심은 금물이다냥, 박사 공! 아직 근처에 적이 있다냥!",
+        "cn": "博士，不能掉以轻心，附近还有敌人喵！"
+      },
+      "asset": "char_4215_buddy/CN_031"
+    },
+    {
+      "id": "char_4215_buddy_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Cart's good to go! Whisk the Doctor out of here!",
+        "jp": "ネコタクを持ってきたニャ！早くドクター殿を運ぶニャ！",
+        "kr": "수레 가져왔다냥! 빨리 박사 공을 옮겨라냥!",
+        "cn": "板车准备好了，快把博士运回去喵！"
+      },
+      "asset": "char_4215_buddy/CN_032"
+    },
+    {
+      "id": "char_4215_buddy_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "I wonder who's got the bigger steelworks? Rhodes Island, or Kamura Village?",
+        "jp": "ロドスとカムラの里の鍛冶場……どっちが大きいかニャ？",
+        "kr": "로도스 아일랜드와 카무라 마을의 대장간…… 어디가 클까냥?",
+        "cn": "不知道罗德岛和炎火村的锻造场比，哪个比较大喵？"
+      },
+      "asset": "char_4215_buddy/CN_033"
+    },
+    {
+      "id": "char_4215_buddy_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Mrr-rauders?! Oh, it's mew, Doctor!",
+        "jp": "敵襲ニャ！？……あっ！ドクター殿だったニャ！",
+        "kr": "적습이냥?! ……앗! 박사 공이었다냥!",
+        "cn": "敌袭喵？原来是博士喵！"
+      },
+      "asset": "char_4215_buddy/CN_034"
+    },
+    {
+      "id": "char_4215_buddy_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "You have some impawssibly complex contraptions aboard Rhodes Island…",
+        "jp": "ロドスの機械は複雑だニャ……",
+        "kr": "로도스 아일랜드의 기계는 복잡하다냐……",
+        "cn": "罗德岛上的各种器械，好复杂喵……"
+      },
+      "asset": "char_4215_buddy/CN_036"
+    },
+    {
+      "id": "char_4215_buddy_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4215_buddy/CN_037"
+    },
+    {
+      "id": "char_4215_buddy_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "Yoshitsune, you feel it, don't you? Ten years since we left Kamura Village, and we still haven't settled who's really top dog. Hmph! You're not the only one who's gotten stronger. Today's the day! This snowball fight decides which of us—CATAPULT! I'LL NIP YOU FOR AMBUSHING ME!",
+        "jp": "ヨシツネ、キミもわかってるニャ？カムラの里を離れてからの十年、ボクらの本当の決着は一度もついてないニャ。強くなったのはキミだけじゃないニャ。今日こそ、この雪合戦で白黒つけるときニャ！――ニャッ！？カタパルト殿、不意討ちとは卑怯ニャ！",
+        "kr": "요시츠네, 너도 알고 있냥? 카무라 마을을 떠난 지 10년, 우리의 진짜 승부는 한 번도 나지 않았다냥. 강해진 건 너뿐만이 아니다냥. 오늘이야말로, 이 눈싸움에서 흑백을 가릴 때다냥! ……냐아앙?! 캐터펄트 공, 기습은 비겁하다냥!",
+        "cn": "义经，你应该明白的喵？离开炎火村的十年来，我们从未真正分出胜负。哼，别以为只有你变强了，我也变强了喵。今天，是时候了喵，就在这场雪仗里决一胜负——空爆，你偷袭我喵！"
+      },
+      "asset": "char_4215_buddy/CN_038"
+    },
+    {
+      "id": "char_4215_buddy_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Doctor! Meow's the time for a hunt!",
+        "jp": "ドクター殿、一狩り行くニャ！",
+        "kr": "박사 공, 사냥의 시간이다냥!",
+        "cn": "博士，一起去狩猎喵！"
+      },
+      "asset": "char_4215_buddy/CN_042"
+    },
+    {
+      "id": "char_4215_buddy_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Doctor, as a token of a-purr-eciation for looking after us, Yoshitsune and I made you a portion of super-sumptuous Kamura-style Bunny Dango! It's a refinement on Yomogi's secret recipe, guaranteed to fill you with so much pep, you could work for nine lives straight! You what? You'll pass on it? Pardon?",
+        "jp": "ドクター殿、いつもお世話になってるお礼に、ボクとヨシツネでカムラの里名物の超豪華うさ団子を用意したニャ！ヨモギ殿の秘伝レシピをもとに改良して作ったから、食べれば元気百倍でバリバリ働けるニャ！――えっ、「それなら、やめておく」ニャ……！？",
+        "kr": "박사 공, 항상 신세 지고 있는 보답으로, 나랑 요시츠네가 카무라 마을의 명물인 초호화 토끼 경단을 준비했다냥! 요모기 공의 비전 레시피를 기반으로 개량해서 만들었으니까, 먹으면 기운 백배로 팍팍 일할 수 있다냥! ……어, '그러면 관두겠다'라고냥……?!",
+        "cn": "博士，为了感谢你一直以来对我们的照顾，我和义经准备了一份炎火村特色的超豪华版兔团子！根据艾草的秘传配方改良而成，保证你吃了以后能够精神百倍地继续工作喵！那还是算了？欸？"
+      },
+      "asset": "char_4215_buddy/CN_043"
+    },
+    {
+      "id": "char_4215_buddy_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "It seems the 'curse' that spread across Houei exists on Terra too. If we can furst figure out the secret of that 'curse', it's paw-ssible we might find a way home again! Think about that, another trip to Houei! It'd blow Popukar's party away to meet their own selves, I'd bet my tail on it!",
+        "jp": "ホウエイの国に広がっていた「呪い」は、テラにもあるみたいだニャ。もし「呪い」の秘密がわかったら、帰る方法が見つかるかもしれないし、もう一度ホウエイの国に行けるかもニャ！ポプカルたちが「自分そっくりな人」に会ったら、絶対びっくりするニャ！",
+        "kr": "호우에이국에 퍼져 있던 '저주'는, 테라에도 있는 것 같다냥. 혹시 '저주'의 비밀을 알아내면 돌아갈 방법을 찾을 지도 모르고, 다시 한번 호우에이국에 갈 수 있을지도 모른다냥! 포푸카나 다른 사람들이 '자기하고 완전 똑같은 사람'을 만나면, 무조건 깜짝 놀랄 거다냥!",
+        "cn": "在泡影国蔓延的“诅咒”，泰拉似乎也存在喵，如果能解开“诅咒”的秘密，我们说不定就能找到回家的路，还能再去一趟泡影国喵！泡普卡他们要是见到了“一模一样”的自己，肯定会吓一跳的喵！"
+      },
+      "asset": "char_4215_buddy/CN_044"
+    }
+  ],
+  "actors": {
+    "linkage": {
+      "native": "-",
+      "global": "-"
+    }
+  },
+  "availability": [
+    "linkage"
+  ]
+}

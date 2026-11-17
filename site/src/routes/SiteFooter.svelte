@@ -5,7 +5,7 @@
 <footer>
   <a href="https://github.com/Zumurrud/riva" target="_blank"><GithubIcon /></a>
   <span>Site version 0.99</span>
-  <span>Data last updated: 2026-10-14 (Critical Phase Transition on global)</span>
+  <span>Data last updated: 2026-11-17 (Thunder in the Azure Dream on global)</span>
 </footer>
 
 <style>

@@ -686,6 +686,34 @@
     "release_date": "2026-04-14"
   },
   {
+    "fullid": "char_1048_orchd2",
+    "nameid": "orchd2",
+    "numberid": "1048",
+    "name": {
+      "en": "Violet Mizutsune Orchid",
+      "jp": "焔狐竜オーキッド",
+      "kr": "염호룡 오키드",
+      "cn": "焰狐龙梓兰"
+    },
+    "nation": "rhodes",
+    "rating": 6,
+    "release_date": null
+  },
+  {
+    "fullid": "char_1049_catap2",
+    "nameid": "catap2",
+    "numberid": "1049",
+    "name": {
+      "en": "Zinogre S Catapult",
+      "jp": "ジンオウSカタパルト",
+      "kr": "진오우S 캐터펄트",
+      "cn": "雷狼龙S空爆"
+    },
+    "nation": "rhodes",
+    "rating": 5,
+    "release_date": null
+  },
+  {
     "fullid": "char_1050_chen3",
     "nameid": "chen3",
     "numberid": "1050",
@@ -5248,6 +5276,20 @@
     "nation": "columbia",
     "rating": 5,
     "release_date": "2026-05-21"
+  },
+  {
+    "fullid": "char_4215_buddy",
+    "nameid": "buddy",
+    "numberid": "4215",
+    "name": {
+      "en": "Rhodes Island Recon",
+      "jp": "ロドス隠密隊",
+      "kr": "로도스 아일랜드 그림자 부대",
+      "cn": "罗德岛隐秘队"
+    },
+    "nation": "rhodes",
+    "rating": 1,
+    "release_date": null
   },
   {
     "fullid": "char_421_crow",

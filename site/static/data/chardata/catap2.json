@@ -1,0 +1,644 @@
+{
+  "charid": "char_1049_catap2",
+  "nameid": "catap2",
+  "names": {
+    "en": "Zinogre S Catapult",
+    "jp": "ジンオウSカタパルト",
+    "kr": "진오우S 캐터펄트",
+    "cn": "雷狼龙S空爆"
+  },
+  "voices": [
+    {
+      "id": "char_1049_catap2_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Time to get some work done, woohoo! Ooor… we could stick to tradition and get some gaming in first.",
+        "jp": "今日の仕事も張りきっていきますかー！と言いたいとこだけど、やっぱりいつも通りまずはゲームで準備体操、っと。",
+        "kr": "오늘 일도 힘차게 가 볼까~! 라고 말하고 싶지만, 역시 평소처럼 우선 게임으로 준비 체조를 해보실까.",
+        "cn": "让我们充满活力地开始工作吧！——虽然我想这么说，不过，还是老样子，先玩会儿游戏吧。"
+      },
+      "asset": "char_1049_catap2/CN_001"
+    },
+    {
+      "id": "char_1049_catap2_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Crap, I don't think I can look Midnight in the eye anymore. It used to be fun watching him bomb his cheesy pick-up lines, but now that I know he's actually a pretty serious guy… it's <i>way</i> funnier! I can't keep a straight face! What, you already knew? Tch, boring.",
+        "jp": "やっば～、もうミッドナイトの顔をまっすぐ見られないよ。前まではナンパしてはフラれまくるのを見てスカッとしてたけど、くそ真面目なあいつを知っちゃってから、あのツラ拝むと……思わず噴き出しちゃってさ！えっ、ドクターはあいつも根は真面目だってこと知ってたわけ？ちぇー、つまんないの。",
+        "kr": "이런~ 이제 미드나이트의 얼굴을 똑바로 쳐다볼 수가 없어. 전에는 헌팅하다가 차이고 다니는 걸 보고 속이 시원했는데, 완전 진지한 그 녀석을 알아버린 뒤로는 그 낯짝을 보기만 해도…… 나도 모르게 웃음이 터져서 말이야! 어, 박사도 걔가 속은 진지하다는 거 알고 있었어? 쳇~ 재미없네.",
+        "cn": "糟了，我感觉现在没法面对月见夜了。我以前只觉得看他搭讪失败很有趣，现在，我知道他其实是个很认真的人之后，就觉得……超级好笑，根本忍不住！什么，你早就知道了？嘁，没劲。"
+      },
+      "asset": "char_1049_catap2/CN_002"
+    },
+    {
+      "id": "char_1049_catap2_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Spot just hasn't shown his full potential yet. With a little elbow grease, he could even create something as cool as Rhodes Island. Which is why we should think up a way to put his talents to good use! Hey, don't go! I'm being serious here!",
+        "jp": "あたしらがよく知る方のスポットは、まだ自分のポテンシャルを引き出しきれてないと思うんだよねー。もうちょい頑張れば、ロドス本艦みたいなすっごいやつも作れるかもしれないのにさ。だから、一緒にあいつをマジにさせる方法考えようよ！ちょっと待ってよ、こっちは真剣なんだから！",
+        "kr": "우리가 잘 알고 있는 쪽의 스팟은, 아직 자신의 포텐셜을 다 못 끌어냈다고 생각한단 말이지~ 쫌만 더 힘내면 로도스 아일랜드 본함 같이 대단한 것도 만들 수 있을지 모르는데 말이야. 그러니까, 걔를 진지해지게 만들 방법을 같이 생각해 보자고! 잠깐 기다려봐, 난 진지하다니까!",
+        "cn": "我们认识的斑点，其实没有完全发挥他的潜力，他只要努力一下，说不定能造出和罗德岛一样厉害的大家伙呢。所以，我们一起想个办法让他拿出真本事吧！哎，别走啊，我是认真的！"
+      },
+      "asset": "char_1049_catap2/CN_003"
+    },
+    {
+      "id": "char_1049_catap2_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "Inside me there are two Kurantas, both at each other's throats! The hunter Kuranta wants to go hunting, while the lazy Kuranta wants to melt into the sofa. Man, this is harder than fighting the Zinogre! Help me decide, Orchid! …Do whatever I please? C'mon, don't give me that!",
+        "jp": "今、頭ん中で二人のあたしが縄張り争いしてんの！ハンターのあたしは狩りに行きたくてうずうずしてるけど、怠け者のあたしはソファーを離れたくなくて――ジンオウガ討伐の時より激しい争いが繰り広げられてるんだから！オーキッドの姉さん、早くあたしを叱ってー！……好きにしたらって、そんなー！",
+        "kr": "지금, 머릿속에서 두 명의 내가 영역 싸움을 하고 있어! 헌터 쪽 나는 사냥하러 가고 싶어서 근질거리고, 게으름뱅이 쪽 나는 소파에서 떨어지고 싶지 않아서…… 진오우거 토벌 때보다 격렬한 싸움이 펼쳐지고 있으니까! 오키드 언니, 빨리 나를 혼내 줘~! ……맘대로 하라니, 어떻게 그런~!",
+        "cn": "我的心里现在有两个我在搏斗！猎人的我想要去狩猎，但懒惰的我不想离开沙发——这简直比和雷狼龙战斗还要艰难！梓兰姐，你快来劝劝我……随我的便？不要啊！"
+      },
+      "asset": "char_1049_catap2/CN_004"
+    },
+    {
+      "id": "char_1049_catap2_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Check it out! If I stick the sword into the shield, it becomes a huge axe! Cool, right? Getting mistaken for a knight of Kazimierz kinda pisses me off, but wouldn't it be fun to use it to mess with anyone who does? Heck, maybe I should head back home and enter a tournament just for kicks, heh.",
+        "jp": "はいちゅうもーく！剣を盾にブスッと差し込めば、でっかい斧に大変身！イケてるでしょ？カジミエーシュの騎士と間違われるのはイヤだけど、勘違いした連中をこの斧でからかうのは面白そうだし、ちゃっかり騎士競技に参戦しちゃってもいいかもー。へへーん。",
+        "kr": "자 주목! 검을 방패에 착 꽂으면, 커다란 도끼로 대변신! 쩔지? 카시미어 기사랑 착각하는 건 싫지만, 착각한 애들을 이 도끼로 놀려주는 건 재밌을 것 같고, 아예 확 기사 토너먼트에 참전해 버려도 좋을지도~ 헤헹~",
+        "cn": "你看，把剑这样插进盾里，它就会变成一把大斧！帅不帅？虽然我讨厌被当作卡西米尔的骑士，但用这把斧子逗逗这样想的人感觉也很有趣，我甚至想回去参赛玩玩了，嘿嘿。"
+      },
+      "asset": "char_1049_catap2/CN_005"
+    },
+    {
+      "id": "char_1049_catap2_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "Hm? Dobermann's still not around today? I'm all done with my training drills, so I was hoping she could help me get started on some new ones. Try a non-combat course? Nah, I'm still the same old me. I'd be snoring on my desk in three minutes flat.",
+        "jp": "んぇ？ドーベルマン教官ったら、今日もいないの？訓練任務は全部こなしたし、もっと課題を出してもらおうと思ってたんだけどなー。戦闘以外のカリキュラムもやってみろって？ダメダメ、ああいうのは相変わらず三分でぐっすりだからさ。",
+        "kr": "으엉? 도베르만 교관도 참, 오늘도 없어? 훈련 임무는 다 했고, 더 과제를 낼 줄 알았는데 말이지~ 전투 이외의 커리큘럼도 해 보라고? 안 돼 안 돼. 그런 건 여전히 3분 만에 숙면이니까.",
+        "cn": "嗯？杜宾今天又不在？训练任务我都已经完成了，还想找她多布置些呢。试试战斗以外的课程？不行不行，那种我还是老样子，三分钟就睡过去啦。"
+      },
+      "asset": "char_1049_catap2/CN_006"
+    },
+    {
+      "id": "char_1049_catap2_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Not really sure how to put this, but that fight with the Zinogre was the first time I ever felt, like, satisfied. Ever since we got back, I've been itching for some more excitement—Yes, sorry Popukar, I know I did wrong. I shouldn't have upset you like that.",
+        "jp": "口下手だからうまく説明できないんだけど、ジンオウガと対峙した時、生まれて初めて心のどっかが満たされた感じがしたんだ。だからこっちに戻ってきてからも、ああいうドキドキを求めちゃって――ごめんってポプカルちゃん。もうしないから怒らないでっ！",
+        "kr": "말솜씨가 없어서 잘 설명은 못하겠지만, 진오우거와 대치하던 때에, 난생처음으로 마음 어딘가가 채워진 느낌이 들었어. 그러니까 여기 돌아와서도 그런 두근두근한 걸 찾아버려서…… 미안하다니까 포푸카. 이제 안 할 테니까 화내지 마!",
+        "cn": "我嘴笨，说不上来，但是，和雷狼龙的战斗，是我第一次觉得心里有什么东西被满足了，所以，回来之后我也想找一些那样的刺激——我知道错啦，泡普卡，我不该因为这个惹你生气的。"
+      },
+      "asset": "char_1049_catap2/CN_007"
+    },
+    {
+      "id": "char_1049_catap2_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "The Black Flow, the foehn hotlands, the icefields of Sami… Heard they've got all kinds of monsters worth taking on. But hunting solo sounds boring, so how do I trick the rest into tagging along? Oh, a little tweak to Orchid's team-building event request form oughta do it!",
+        "jp": "黒流樹海にフェーンホットランド、サーミの氷原なんかには挑みがいのあるすんごいモンスターが居るらしいんだ。でも一人で行ってもつまんないから、みんなを巻き込んで連れてく方法を考えるとしますかね。そうだ、オーキッドの姉さんの親睦会申請をこっそりイジっちゃえばいいんだ！",
+        "kr": "블랙 플로우나 푄 고온지대, 사미의 빙원 같은 데는 도전할 맛 나는 대단한 몬스터가 있다는 것 같아. 그래도 혼자 가면 재미없으니까, 모두를 끌어들여서 데려갈 방법을 생각해 볼까나. 그래, 오키드 언니의 친목회 신청을 몰래 손대면 되겠다!",
+        "cn": "黑流树海、焚风热土、萨米冰原——听说这些地方有不少厉害的怪物值得挑战。不过一个人去好无聊，得想个办法拉上大伙一起。偷偷改一下梓兰姐的团建申请表好了！"
+      },
+      "asset": "char_1049_catap2/CN_008"
+    },
+    {
+      "id": "char_1049_catap2_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "I'm back! Man, I'm spent. Ah sofa, my beloved sofa, till death do us part—My injuries? Eh, they're just scratches. Oh right, and the trophy from the hunt's in storage. It's a big one. But whatever, time to catch up on my beauty sleep. Nighty-night!",
+        "jp": "ふぇーただいま～！もうヘットヘト。ソファーちゃん、愛しのソファーちゃん、あたしを一生包み込んでー……体の傷？ただのかすり傷だから気にしなさんなって。そうだ、狩猟の成果だけど、倉庫にどデカいのを置いてあるからね。そんじゃ、もう寝るからおやすみ！",
+        "kr": "후아~ 다녀왔어~! 힘 다 빠졌네. 소파여, 사랑하는 소파여, 나를 평생 안아주오~! 몸에 상처? 그냥 긁힌 상처니까 신경 쓰지 말라니까. 아 그래, 사냥 성과 얘긴데, 창고에 완전 큰 거 갖다 놨어. 그러면, 이제 잘 거니까, 굿나잇!",
+        "cn": "我回来了！累死我了，沙发，我最喜欢的沙发，我要在上面躺一辈子——身上这些伤口？别在意，小伤而已。对了，狩猎的成果在仓库里，是个大家伙。我不管了，我要睡一会儿，晚安！"
+      },
+      "asset": "char_1049_catap2/CN_009"
+    },
+    {
+      "id": "char_1049_catap2_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Isn't the sound of me sharpening my weapon just super-calming and hypnotic, Doctor? How about I sharpen it some more, get you a good night's sleep?",
+        "jp": "ドクター、砥石で武器を研ぐ音ってなんか安心して眠くなるよね？ぐっすり眠れるように、もうちょい研いでてあげようか？",
+        "kr": "박사, 숫돌로 무기 가는 소리는 뭔가 안심돼서 잠 오지 않아? 푹 잘 수 있게, 좀 더 갈아 줄까?",
+        "cn": "博士，我打磨武器的声音，是不是听着特别安心，特别催眠？要不我再多磨一会儿，让你好好睡一觉？"
+      },
+      "asset": "char_1049_catap2/CN_010"
+    },
+    {
+      "id": "char_1049_catap2_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "It's just a change of equipment, Doctor. Can't I handle it with the usual paperwork? Oh, these combat mission applications? Don't worry about them—just thinking of trying something new.",
+        "jp": "ドクター、装備を変えただけだし、こういう形式的なのはサクッと適当にやっちゃえばよくない？戦闘任務の申請もいくつか出しただろって？まぁ細かいことはいいじゃん、新しいことを試してみたかっただけだからさ。",
+        "kr": "박사, 장비를 바꾼 것뿐인데, 이런 형식적인 건 적당히 쓱 해버리는 게 좋지 않아? 전투 임무 신청도 제출한 거 아니냐고? 뭐 사소한 건 됐잖아. 새로운 걸 시험해 보고 싶었을 뿐이니까.",
+        "cn": "博士，只是换了身装备，这种事走个过场就好了吧？那几个战斗任务的申请？别在意，只是想尝试一些新鲜事物而已啦。"
+      },
+      "asset": "char_1049_catap2/CN_011"
+    },
+    {
+      "id": "char_1049_catap2_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Whoa! You can <i>do</i> that with that move?! I gotta hit the training grounds to try it out!",
+        "jp": "おおっ！この技ってこういう使い方もできるんだ！さっそく訓練場で試してみる！",
+        "kr": "오오! 이 기술은 이렇게 사용할 수도 있구나! 바로 훈련장에서 시험해 볼게!",
+        "cn": "啊！这一招原来还能这么用！我去训练场试试！"
+      },
+      "asset": "char_1049_catap2/CN_012"
+    },
+    {
+      "id": "char_1049_catap2_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "I've been putting in the effort these days, so Dobermann's <i>gotta</i> have something nice to say this time! Let's see here… 'Improvements to combat skills and attitude have highlighted the problem of her self-serving nature'… Huh?!",
+        "jp": "最近けっこう頑張ってるから、ドーベルマン教官も褒めてくれてるはずだよね。ちょっと評価を見せてよ！どれどれ……「戦闘スキルの向上と心境の変化により、マイペースな側面がより顕著になった」って……はぁ！？",
+        "kr": "최근에 꽤 열심히 하고 있으니까, 도베르만 교관도 칭찬해 주겠지. 평가 좀 보여줘 봐! 어디 어디…… “전투 스킬 향상과 심경 변화에 따라, 마이페이스적인 측면이 더 분명하게 나타난다”라고…… 뭐어?!",
+        "cn": "我最近还挺努力的，杜宾肯定有夸我吧，让我看看评语！“战斗技巧的提升和心态的转变导致我行我素的问题愈发突出”……哈？！"
+      },
+      "asset": "char_1049_catap2/CN_013"
+    },
+    {
+      "id": "char_1049_catap2_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "Why we fight, why we take up arms—do any of those things really matter? Alright, I've made up my mind! My goal is… to hunt the land's biggest, baddest beasts!",
+        "jp": "戦う目的とか、武器を掲げる意味とかってホントにそんな重要？はいはい、じゃあ……決めたっ！あたしの目標は――この大地で一番強いモンスターを討伐すること！",
+        "kr": "싸우는 목적이라든가, 무기를 드는 의미 같은 게 진짜 그렇게 중요한가? 예이 예이, 그러면…… 정했다! 내 목표는…… 이 대지에서 가장 강한 몬스터를 토벌하는 것!",
+        "cn": "战斗的目的、拿起武器的意义，这些事情真的有那么重要吗？好吧，我决定了！我的目标是——狩猎大地上最厉害的野兽！"
+      },
+      "asset": "char_1049_catap2/CN_014"
+    },
+    {
+      "id": "char_1049_catap2_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "Is it time already? Sweet, I just finished resting up! Let's go!",
+        "jp": "もう時間？よーし、休憩は十分！出発！",
+        "kr": "시간 다 됐어? 좋~아, 휴식은 이제 충분! 출발!",
+        "cn": "时间到了？好嘞，我正好休息够了！出发！"
+      },
+      "asset": "char_1049_catap2/CN_017"
+    },
+    {
+      "id": "char_1049_catap2_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Leave the biggest one to me. The rest of you handle the small fries, alright?",
+        "jp": "一番ヤバいのはあたしに任せて、残りはみんなでなんとかするって感じでいいよね？",
+        "kr": "가장 위험한 놈은 나한테 맡기고, 나머지 다른 건 다 같이 어떻게든 한다는 느낌이면 괜찮지?",
+        "cn": "最厉害的家伙交给我，其他你们解决，没问题吧？"
+      },
+      "asset": "char_1049_catap2/CN_018"
+    },
+    {
+      "id": "char_1049_catap2_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Waitwaitwait, I forgot my Whetstone!",
+        "jp": "ちょっと待って、砥石忘れた！",
+        "kr": "잠깐 기다려봐, 숫돌 까먹었다!",
+        "cn": "等会儿，我忘了带砥石！"
+      },
+      "asset": "char_1049_catap2/CN_019"
+    },
+    {
+      "id": "char_1049_catap2_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "I still hate fighting, but hunting? Love it, heheh.",
+        "jp": "やっぱ戦争は嫌いだけど、狩りはけっこう楽しいもんねぇ。へへっ。",
+        "kr": "역시 전쟁은 싫지만, 사냥은 꽤 즐겁단 말이지. 헤헷.",
+        "cn": "虽然我讨厌战争，不过狩猎还是很有趣的，嘿嘿。"
+      },
+      "asset": "char_1049_catap2/CN_020"
+    },
+    {
+      "id": "char_1049_catap2_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Wait a sec, steak's nearly done.",
+        "jp": "ちょーっと待ってね、もうすぐ肉がこんがり焼けるから。",
+        "kr": "자암~깐 기다려봐. 이제 곧 고기가 잘 구워질 거니까.",
+        "cn": "再等一会儿，我的肉要烤好了。"
+      },
+      "asset": "char_1049_catap2/CN_021"
+    },
+    {
+      "id": "char_1049_catap2_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "Anyone else up for some Bunny Dango?",
+        "jp": "一緒にうさ団子食べとく？",
+        "kr": "같이 토끼 경단 먹어 둘까?",
+        "cn": "一起吃兔团子吗？"
+      },
+      "asset": "char_1049_catap2/CN_022"
+    },
+    {
+      "id": "char_1049_catap2_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "You're the guys I'm taking on? Gotta say, not half bad!",
+        "jp": "あんたらが相手？いいツラ構えだね！",
+        "kr": "니들이 상대야? 상판 좋네!",
+        "cn": "你们就是我的对手？还不赖嘛！"
+      },
+      "asset": "char_1049_catap2/CN_023"
+    },
+    {
+      "id": "char_1049_catap2_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "You all better watch out, 'cause I'm feeling pretty good right now!",
+        "jp": "今すっごく元気だから、気をつけた方がいいよー！",
+        "kr": "지금 엄청 쌩쌩하니까, 조심하는 게 좋아~!",
+        "cn": "我现在精神很好，你们可要小心了！"
+      },
+      "asset": "char_1049_catap2/CN_024"
+    },
+    {
+      "id": "char_1049_catap2_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Time to show your stuff, Wirebugs!",
+        "jp": "翔蟲ちゃん、出番だよっ！",
+        "kr": "밧줄벌레야, 네 차례야!",
+        "cn": "小翔虫，到你出场了！"
+      },
+      "asset": "char_1049_catap2/CN_025"
+    },
+    {
+      "id": "char_1049_catap2_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Taste my Morph Slash!",
+        "jp": "変形斬りをくらえっ！",
+        "kr": "변형베기를 받아랏!",
+        "cn": "吃我变形斩！"
+      },
+      "asset": "char_1049_catap2/CN_026"
+    },
+    {
+      "id": "char_1049_catap2_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Phials, check. Charge, check. Alright, let's rock!",
+        "jp": "ビンよーし、チャージよーし。よし、いっくよー！",
+        "kr": "병 오케이, 차지 오케이. 좋아, 간다앗!",
+        "cn": "瓶子，没问题。充能，没问题。好，该上了！"
+      },
+      "asset": "char_1049_catap2/CN_027"
+    },
+    {
+      "id": "char_1049_catap2_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "My shield's glowing. Know what that means?",
+        "jp": "あたしの盾が光ってるでしょ。これがどういうことかわかるかな？",
+        "kr": "내 방패가 빛나고 있잖아. 이게 뭔지 알려나~?",
+        "cn": "我的盾正在发光，知道这意味着什么吗？"
+      },
+      "asset": "char_1049_catap2/CN_028"
+    },
+    {
+      "id": "char_1049_catap2_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "What a haul! Whoa, check out this beauty! Let's head back so we can show it off!",
+        "jp": "大猟だー！このデカいの見てよ、早く持って帰ってみんなに自慢しなきゃ！",
+        "kr": "월척이다~! 이 큰 거 봐봐, 빨리 가지고 가서 자랑해야지!",
+        "cn": "大丰收！瞧瞧这大家伙，赶紧带回去给大伙炫耀一下吧！"
+      },
+      "asset": "char_1049_catap2/CN_029"
+    },
+    {
+      "id": "char_1049_catap2_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "Hah! Did you see that perfect Super Amped Element Discharge I did just now?!",
+        "jp": "ハハッ、さっきの完っ璧な超高出力属性解放斬り、見てくれた！？",
+        "kr": "하핫, 아까 초고출력 속성해방베기, 봤어?!",
+        "cn": "哈，看到我刚才那一记完美的超高输出属性解放斩了吗？！"
+      },
+      "asset": "char_1049_catap2/CN_030"
+    },
+    {
+      "id": "char_1049_catap2_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "Tch, it got away. Whatever, I managed to memorize its moves. I'll do better next time, guaranteed.",
+        "jp": "ちぇーっ、逃げられちゃったい。まあいいや、あいつの動きはばっちしインプットしたから、次はもっと上手く立ち回れるはず。",
+        "kr": "쳇~ 놓쳤네. 뭐 됐어. 녀석의 움직임은 딱 새겨 놨으니까, 다음에는 더 잘 대처할 수 있겠지.",
+        "cn": "啧，让它给跑了。不过没事，我已经记住了它的招式，下次一定能做得更好。"
+      },
+      "asset": "char_1049_catap2/CN_031"
+    },
+    {
+      "id": "char_1049_catap2_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Masamune! Get the cart ready for the Doctor, stat!",
+        "jp": "マサムネ、早くドクターにネコタク手配してあげて！",
+        "kr": "마사무네, 빨리 박사한테 수레 보내줘!",
+        "cn": "政宗，快给博士准备板车！"
+      },
+      "asset": "char_1049_catap2/CN_032"
+    },
+    {
+      "id": "char_1049_catap2_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "Ahh… Feels good to be back.",
+        "jp": "んーっ、やっぱりお家が一番。",
+        "kr": "으음~ 역시 집이 최고야.",
+        "cn": "嗯~还是回家好啊。"
+      },
+      "asset": "char_1049_catap2/CN_033"
+    },
+    {
+      "id": "char_1049_catap2_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "I knew it was you, Doctor.",
+        "jp": "ドクター、やっぱりあんたの仕業だと思った。",
+        "kr": "박사, 역시 네 짓일 것 같았어.",
+        "cn": "博士，我就知道是你。"
+      },
+      "asset": "char_1049_catap2/CN_034"
+    },
+    {
+      "id": "char_1049_catap2_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "So, where's my next mission taking me, Doctor?",
+        "jp": "ドクター、次の任務はどこ行くの？",
+        "kr": "박사, 다음 임무는 어디로 가?",
+        "cn": "博士，下个任务去哪里？"
+      },
+      "asset": "char_1049_catap2/CN_036"
+    },
+    {
+      "id": "char_1049_catap2_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_1049_catap2/CN_037"
+    },
+    {
+      "id": "char_1049_catap2_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "These year-end self-reflections are such a pain. Basically, if I wasn't hunting, I was gaming, but if I put that down, Orchid's gonna kill me. Oh, I know! 'Made lots of contributions during self-improvement and group activities.' Perfect!",
+        "jp": "年末の自己評価って書くのめんどいよねー。ここ一年は狩りに精を出してるか遊んでるかだったけど、そのまま書いたらきっとオーキッドの姉さんに殺されちゃうし。そうだ、「自己鍛錬と集団行動への参加の面でかなり成長した」って書いちゃおっと。うん、完璧！",
+        "kr": "연말 자기 평가는 쓰기 귀찮단 말이지~ 지난 1년은 사냥 열심히 하기 아니면 놀기였지만, 그대로 썼다가는 분명 오키드 언니한테 죽을 거고. 아 그래, “자기 단련과 집단행동 참여 면에서 상당히 성장했다”로 써야지. 응, 완벽!",
+        "cn": "年终自评好麻烦啊，我这一年不是在狩猎就是在玩，但要是就这么写上去，梓兰姐肯定会杀了我的。对了，我就写，“在自我提升和集体活动参与方面颇有建树”，完美！"
+      },
+      "asset": "char_1049_catap2/CN_038"
+    },
+    {
+      "id": "char_1049_catap2_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Wanna start up a hunt, Doctor?",
+        "jp": "ドクター、一狩り行こうぜ！",
+        "kr": "박사, 사냥의 시간이야!",
+        "cn": "博士，一起去狩猎吗？"
+      },
+      "asset": "char_1049_catap2/CN_042"
+    },
+    {
+      "id": "char_1049_catap2_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Doctor, you smell that meat cooking? Now tell me, is it a hunger-induced hallucination, or the real deal? That's right, put down those documents, 'cause we're celebrating your birthday with some well-done steaks—Ah, crap! Open the window, quick! It's burning, it's burning!",
+        "jp": "ドクター、肉の焼けるにおいに気付いたんじゃない？もしかして、お腹が空きすぎて幻覚でも始まったと思った？それもそうだよねー、仕事なんか置いといて、美味しいお肉で盛大に誕生日を――ヤバッ、ドクター窓！窓開けて！油断してたらコゲ肉になっちゃった！",
+        "kr": "박사, 고기 굽는 냄새 때문에 눈치챈 거 아니야? 혹시, 배가 너무 고파서 환각이라도 보이기 시작한 줄 알았어? 그것도 그렇지~ 일 같은 건 그냥 치워 두고, 맛있는 고기로 성대하게 생일을…… 우왓, 박사 창문! 창문 열어! 방심했더니 탄 고기가 됐어!",
+        "cn": "博士，你是不是闻到了一股肉味？你是不是觉得自己饿了，产生了幻觉？没错，你应该放下手上的工作，吃一顿烤肉庆祝你的生日——糟糕，博士，快点开窗，烤煳了烤煳了！"
+      },
+      "asset": "char_1049_catap2/CN_043"
+    },
+    {
+      "id": "char_1049_catap2_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "If it weren't for Rhodes Island, I probably wouldn't be living the carefree life I've got now. While you guys definitely don't need me to thank you… Nah, this kind of recording really isn't my style. Long story short, I also threw in some goodies from my last hunt, Doctor. Be back soon!",
+        "jp": "ロドスがなかったら、あたしはたぶんこんな自由に生きられなかっただろうね。まぁあんたたちはあたしのお礼なんていらないだろうけど――はぁ、こんなのを録音するのもらしくないなーって思うよ。とにかく、ドクター、この録音と一緒に今回の狩りの戦利品を送ったから受け取ってね！あたしもちゃっちゃと戻るからさ！",
+        "kr": "로도스 아일랜드가 없었다면, 나는 아마 이렇게 자유롭게 살 수 없었겠지. 뭐, 너희들은 내 감사 같은 건 필요 없겠지만…… 하아. 이런 걸 녹음하는 것도 나답지 않네~ 싶다. 어쨌든, 박사. 이 녹음과 함께 이번 사냥의 전리품을 보냈으니까 받아 줘! 나도 후딱 돌아갈 테니까!",
+        "cn": "如果没有罗德岛，我多半没办法这么自由自在地活着。虽说你们肯定不需要我的道谢——啧，感觉留下这种录音也不是我的风格。总之，博士，随录音给你寄了点这次狩猎的战利品，我很快就回来了！"
+      },
+      "asset": "char_1049_catap2/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Clare Louise Connolly",
+      "global": "Clare Louise Connolly"
+    },
+    "cn": {
+      "native": "井琉",
+      "global": "Jing Liu"
+    },
+    "jp": {
+      "native": "皆川純子",
+      "global": "Junko Minagawa"
+    },
+    "kr": {
+      "native": "강새봄",
+      "global": "Kang Sae-bom"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

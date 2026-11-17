@@ -1,0 +1,644 @@
+{
+  "charid": "char_1048_orchd2",
+  "nameid": "orchd2",
+  "names": {
+    "en": "Violet Mizutsune Orchid",
+    "jp": "焔狐竜オーキッド",
+    "kr": "염호룡 오키드",
+    "cn": "焰狐龙梓兰"
+  },
+  "voices": [
+    {
+      "id": "char_1048_orchd2_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "I see your workload hasn't changed, Doctor. Don't worry, I'll help you sort it out.",
+        "jp": "今日も仕事が山積みね、ドクターくん。でも安心して、私が一緒に片付けてあげるから。",
+        "kr": "오늘도 일거리가 산더미네, 박사. 그래도 안심해. 내가 같이 정리해 줄 테니까.",
+        "cn": "今天的工作一如既往地多，博士。别担心，我会和你一起处理。"
+      },
+      "asset": "char_1048_orchd2/CN_001"
+    },
+    {
+      "id": "char_1048_orchd2_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Even as we speak, I'm sure they're causing more trouble. What a headache. But it's fine. I've gotten used to their endless clamor by now, and really it just serves to highlight the preciousness of peace and quiet—Yes, thinking of it like that <i>does</i> help me cope.",
+        "jp": "どうせ今頃、チームのみんながまた何かやらかしてるんでしょうね。まあいいわ、毎日ひと騒動ないと逆に落ち着かないもの。それに、あの騒がしい連中がいないと、穏やかな暮らしのありがたみも際立たない――わかってるわよ。こうやって自分に言い聞かせてないとやってられないんだもの。",
+        "kr": "어차피 지금쯤 팀원들이 또 뭔가 저지르고 있겠지. 뭐 괜찮아. 매일 한 번 소동이 일어나지 않으면, 반대로 진정이 안 되는걸. 그리고 그 시끄러운 친구들이 없으면, 평화로운 삶의 감사함도 눈에 보이지 않아…… 알고 있어. 그냥, 이렇게라도 자신을 타이르지 않으면 못 해 먹겠는걸.",
+        "cn": "这会儿，组里那帮人肯定又给我闹出了一些岔子。算了，每天不这么闹一下，我反而不习惯。而且，没有那帮吵闹的家伙，也没法衬托宁静生活的珍贵——我知道，这么安慰自己我会好过一点。"
+      },
+      "asset": "char_1048_orchd2/CN_002"
+    },
+    {
+      "id": "char_1048_orchd2_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "People keep telling me that my new outfit has changed my demeanor. That isn't quite the reason why, but I do agree that a new look can change how you see yourself. Care to give it a try, Doctor? I could design something new for you, on the house.",
+        "jp": "最近、服が変わって別人みたいになったって色んな人から言われるの。私が変わった本当の理由は別のところにあるんだけど、そう思われるのも悪いことじゃないわ。話は戻るけど、服装次第でイメージが変わるのは事実だし、ドクターくんも試してみない？タダでデザインしてあげるから。",
+        "kr": "최근 여러 사람들한테 차림새가 변하더니 사람도 변한 것 같다는 소리를 들어. 내가 변한 진짜 이유는 다른 데 있지만, 그렇게 생각되는 것도 나쁜 건 아니야. 아무튼, 옷차림에 따라 이미지가 변하는 건 사실이니, 박사도 테스트해 보지 않을래? 무료로 디자인해 줄 테니까.",
+        "cn": "最近许多人都说，我换了一身衣服之后，给人的感觉都变了。虽然原因其实在别的方面，不过这样也不坏。说起来，换装确实能够改变形象，博士要不要也试试？我可以免费帮你设计。"
+      },
+      "asset": "char_1048_orchd2/CN_003"
+    },
+    {
+      "id": "char_1048_orchd2_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "I'm planning a trip for the team this spring, to go see Higashi's bamboo groves. Not that I expect to find any trace of Houei there. I just… miss the sound of the wind blowing through the trees.",
+        "jp": "春になったら、チームのみんなを極東に連れて行って、一緒に竹林の風景を眺めたいわね。もちろん、極東には「ホウエイ」なんて国はないだろうけど、風が笹を吹き揺らす音が少し恋しくなっただけなの。",
+        "kr": "봄이 되면, 팀 모두를 극동으로 데려가서, 같이 죽림의 풍경을 보고 싶네. 물론 극동에 '호우에이'라는 나라는 없겠지만, 바람이 대나무를 흔드는 소리가 조금 그리워졌을 뿐이야.",
+        "cn": "春天的时候，我打算带组里的人一起去一趟东国，去看看那里的竹林。那里当然不会有一个叫“泡影国”的国家，只是，我有些怀念风吹过竹叶发出的声音了。"
+      },
+      "asset": "char_1048_orchd2/CN_004"
+    },
+    {
+      "id": "char_1048_orchd2_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Just think about it. Sure, they cause me no end of trouble and take <i>forever</i> to finish their tasks, but they <i>do</i> finish them, don't they? So there's no need to be too hard on them, right? …No, I can't go easy on them. You call this a report, Spot?! I want a new one on my desk ASAP!",
+        "jp": "考えてみれば、うちのみんなは騒ぎを起こしてばっかりだけど、任せた仕事はモタつきはしてもしっかり片付けてくれるのよね。そう思うとあんまりキツく当たることもないのかも……いいえ、ダメね、甘やかしすぎは禁物だわ。スポット、この報告書は雑過ぎよ。書き直しなさい！",
+        "kr": "생각해 보면 우리 팀 모두는 매일 소동을 일으키긴 하지만, 맡겨진 일은 이러나 저러나 제대로 처리한단 말이지. 그러니까 너무 빡빡하게 대할 필요는 없을지도…… 아니야, 안 돼. 너무 무르게 하는 건 금물이야. 스팟, 이 보고서는 너무 대충이잖아. 다시 써와!",
+        "cn": "仔细想想，这帮人虽然天天惹事，但是交给他们的工作在磨磨蹭蹭之后还是都完成了，好像也没必要苛责他们什么……不行，不能对他们太好。斑点，这份报告太潦草了，给我重写！"
+      },
+      "asset": "char_1048_orchd2/CN_005"
+    },
+    {
+      "id": "char_1048_orchd2_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "What's wrong, Popukar? …Spot and Midnight snuck out for some extra training? I noticed. No doubt the extra hours Catapult and I have been putting in have them feeling a little antsy. *sigh* Always trying to protect their pride, those two. Not that I care. Come on, let's go bring them a late-night snack.",
+        "jp": "ポプカル、どうしたの？……ミッドナイトとスポットがまたこっそり訓練に？私も気付いてたわ。たぶん、最近私とカタパルトが訓練に打ち込んでるから、危機感を持ったんでしょうね。はぁ、バレないように訓練するなんて、いいカッコしいなんだから。でもそんなの私の知ったことじゃないわ。行くわよ、夜食でも持ってってあげましょう。",
+        "kr": "포푸카, 무슨 일이야? ……미드나이트와 스팟이 또 몰래 훈련하러 갔다고? 나도 눈치채고 있었어. 아마 최근에 나랑 캐터펄트가 훈련에 몰두하고 있으니까, 위기감을 가진 거겠지. 하아. 몰래 훈련이라니, 멋있는 척 하긴. 뭐, 내가 알 바는 아니지. 가자. 야식이라도 갖다 주자고.",
+        "cn": "泡普卡，怎么了？……月见夜和斑点又偷偷去训练了？我知道。大概是因为我和空爆最近训练比较多，让他们有了些危机感吧。唉，死要面子。不过，我可不管，走吧，去给他们送点夜宵。"
+      },
+      "asset": "char_1048_orchd2/CN_006"
+    },
+    {
+      "id": "char_1048_orchd2_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "I've been wondering… did Dr. Kal'tsit make me the leader of A6 because she saw through my facade and realized I'd never be able to leave my teammates alone? Oh? You think I'm just easy to read? Ha. Then why don't you deal with this stack of documents yourself, Doctor?",
+        "jp": "思うに、ケルシー先生が私をA6の隊長に抜擢したのは、私の性格を見抜いてたからじゃないかしら。口ではどう言っても、結局周りの人を放っておけない性分だってわかってて……結構わかりやすいって？へぇ。じゃあドクターくん、この書類の山は自分で片付けてちょうだいね。",
+        "kr": "생각해 보면, 닥터 켈시가 나를 A6의 팀장으로 발탁한 건 내 성격을 꿰뚫어 봐서 그런 게 아닐까? 말로는 그렇게 해도, 결국 주변 사람을 못 내버려두는 성격이라는 걸 알고…… 꽤 알기 쉽다고? 헤에. 그럼 박사, 이 서류 더미를 혼자 처리해 줘.",
+        "cn": "我在想，凯尔希医生一开始让我担任A6的队长，是不是因为看穿了我的性格，知道我无论嘴上怎么说，实际上还是没法放着身边的人不管。我还挺好懂的？呵，博士，这堆文件你自己看着办吧。"
+      },
+      "asset": "char_1048_orchd2/CN_007"
+    },
+    {
+      "id": "char_1048_orchd2_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Midnight has his serious side, Catapult spares no effort when she's interested, Spot has his pride, and Popukar is sensible and capable. I've always felt their strengths were underappreciated, but maybe it's enough that I myself know them.",
+        "jp": "ミッドナイトは色んなことに誠実に向き合ってるし、カタパルトは好きなものには全身全霊を注いでる。スポットはああ見えて結構誇り高いし、ポプカルはお利口で腕も立つ。そういうみんなの長所を、もっとたくさんの人に見てもらうべきだって常日頃から思ってたけど、もしかしたら、私さえ知っていたらそれで十分なのかもしれないわね。",
+        "kr": "미드나이트는 여러 일에 성실하게 마주하고 있고, 캐터펄트는 좋아하는 것에는 전력을 쏟고 있어. 스팟은 저래 보여도 꽤 자긍심이 높고, 포푸카는 착하고 실력도 괜찮아. 그런 모두의 장점을 더 많이 사람들에게 보여줘야 한다고 늘 생각했었는데, 어쩌면 나만 알고 있으면 그걸로 충분할지도 모르겠네.",
+        "cn": "月见夜对待许多事情都很严肃，空爆会为了喜欢的东西倾注所有心血，斑点有他的骄傲，泡普卡懂事又能干。我总觉得，他们的这些优点应该被更多人看到，但或许，只有我知道也足够了。"
+      },
+      "asset": "char_1048_orchd2/CN_008"
+    },
+    {
+      "id": "char_1048_orchd2_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "Care for a slice, Doctor? They made this cake for me. I tried some myself, and it's not bad for an early attempt. God knows when they managed to squeeze in the baking lessons, though. I always tell them we won't be a team forever, but it only just hit me that we've already spent years of our lives together.",
+        "jp": "ドクターくんも一口どう？チームのみんなが作ったケーキなの。味見してみたけど、初心者にしては上出来だったわ。それにしても、いつの間にケーキの作り方なんて覚えたんでしょうね。私はいつも、「A6はいつまでもあるわけじゃない」なんて言ってるけど、もう何年一緒にいるのかも忘れちゃいそうなくらいの付き合いになったわね。",
+        "kr": "박사도 한입 어때? 팀원들이 만든 케이크야. 맛은 봤는데, 초심자 치고는 꽤 잘 나왔어. 그건 그렇고, 케이크 만드는 법은 언제 배웠나 몰라. 나는 항상 “A6는 언제까지나 있는 게 아니야”라고 말했지만, 이제는 몇 년이나 함께했는 지도 모르겠네.",
+        "cn": "博士要尝尝吗？这是他们做的蛋糕。我吃过了，以初学者的水平来说，还不错，也不知道他们什么时候偷偷学的这一手。我总是说，A6不可能一直存在，但我甚至都要忘了我们在一起几年了。"
+      },
+      "asset": "char_1048_orchd2/CN_009"
+    },
+    {
+      "id": "char_1048_orchd2_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "I see you're as laid back as they are, Doctor. Oh well. Unlike them, I have no reason to worry over you.",
+        "jp": "ドクターくんもなかなかマイペースよね。まあいいわ、あなたは私が世話を焼くまでもないもの。",
+        "kr": "박사도 꽤 마이페이스네. 뭐 괜찮아. 당신은 내가 챙길 것까지도 없는걸.",
+        "cn": "博士也是个随性的人呢，算了，反正博士没什么需要我操心的。"
+      },
+      "asset": "char_1048_orchd2/CN_010"
+    },
+    {
+      "id": "char_1048_orchd2_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "So I vanquished the general and ruler of a strange nation, then led the squad to battle 'a super strong monster'? Tch. Just you wait, Catapult! No, it's not <i>complete</i> nonsense, but… *sigh* Where do I even begin?",
+        "jp": "私が異国の国主と将軍を屈服させて、最後には討伐団を率いてとんでもないモンスターを倒したって？チッ、どうせカタパルトが言ってたんでしょ。あの子ったら、覚えておきなさいよ。まあ、全部が全部デタラメとは言い切れないけど、ただ……はぁ、どこから話したものかしらね……",
+        "kr": "내가 이국의 왕과 장군을 굴복시키고, 마지막에는 토벌단을 이끌고 말도 안 되는 몬스터를 쓰러뜨렸다고? 쳇. 어차피 캐터펄트가 그랬겠지. 걔도 진짜, 두고 보자고. 뭐 전부 다 헛소리라고는 못 하겠지만, 그냥…… 하아. 어디서부터 얘기해야 하나……",
+        "cn": "我征服了异国的国王和将军，最后带领队伍战胜了超级怪物？啧，空爆，你给我等着。不，也不能说她在胡扯，只是，唉，该从哪里说起呢……"
+      },
+      "asset": "char_1048_orchd2/CN_011"
+    },
+    {
+      "id": "char_1048_orchd2_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Gah, where did I save those bow tutorial videos?!",
+        "jp": "ああもう、前に保存しておいた弓の立ち回り解説動画はどこ行っちゃったの！？",
+        "kr": "아 진짜, 전에 저장했던 활 전투 해설 영상이 어디 간 거야?!",
+        "cn": "糟了，我之前保存的弓的教学视频哪儿去了？！"
+      },
+      "asset": "char_1048_orchd2/CN_012"
+    },
+    {
+      "id": "char_1048_orchd2_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "Dobermann said I've been at the training ground more often lately? Well, bow practice requires my full attention, so it's a good way to keep myself from overthinking things.",
+        "jp": "ドーベルマン教官から、私が前よりも積極的に訓練場に通ってるって聞いたの？……その、ほら、弓の練習をする時は全神経を集中させるから、あれこれ余計なことを考えなくて済むのがいいのよ。",
+        "kr": "도베르만 교관한테서, 내가 전보다 더 적극적으로 훈련장에 다닌다고 들었다고? ……그, 왜, 활 연습을 할 때는 온 신경을 집중하니까, 이런저런 쓸데없는 걸 생각 안 해도 되는 게 좋거든.",
+        "cn": "杜宾说我最近去训练场比以前频繁了？……不，只是练习使用弓需要全神贯注，所以我可以强迫自己不去想一些有的没的。"
+      },
+      "asset": "char_1048_orchd2/CN_013"
+    },
+    {
+      "id": "char_1048_orchd2_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "I'd still much rather battle documents with pens than beasts with weapons. Alas, life doesn't always go the way you want. Still, my design work has improved, so I suppose that's something to be happy about.",
+        "jp": "武器を握って獣と戦うよりも、ペンを取って書類と格闘する方が性に合ってるわ。はぁ、人生っていつも思い通りにはいかないものね。だけど、最近はそういう経験のおかげでデザインにも筆が乗るようになってきたから、そこは不幸中の幸いかしら。",
+        "kr": "무기를 들고 짐승과 싸우는 것보다, 펜을 들고 서류와 싸우는 편이 성격에 맞아. 하아. 인생이란 게 항상 생각한 대로 가지는 않네. 그래도 최근에는 그런 경험 덕분에 디자인도 잘 나오게 됐으니까, 그건 불행 중 다행이려나.",
+        "cn": "比起利用武器跟野兽战斗，我还是更喜欢拿起笔跟文件战斗。唉，人生总是无法事事如意。不过至少，我最近画设计图越来越顺畅了，也算一件好事吧。"
+      },
+      "asset": "char_1048_orchd2/CN_014"
+    },
+    {
+      "id": "char_1048_orchd2_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "I've read the mission briefing, so leave it to me.",
+        "jp": "任務概要には目を通してあるわ。任せてちょうだい。",
+        "kr": "임무 개요는 훑어봤어. 맡겨줘.",
+        "cn": "我已经读过任务简报了，交给我吧。"
+      },
+      "asset": "char_1048_orchd2/CN_017"
+    },
+    {
+      "id": "char_1048_orchd2_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Very well, I'll now assign the combat objectives.",
+        "jp": "それじゃあ、任務を割り当てていくわね。",
+        "kr": "그러면, 임무를 할당하도록 할게.",
+        "cn": "那么，由我来布置作战任务。"
+      },
+      "asset": "char_1048_orchd2/CN_018"
+    },
+    {
+      "id": "char_1048_orchd2_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "No problems with the supplies. Let's go.",
+        "jp": "補給物資も確認済みよ。問題ないわ、行きましょう。",
+        "kr": "보급 물자도 확인 끝났어. 문제없어. 가자.",
+        "cn": "我已经确认过后勤物资了，没有问题，出发吧。"
+      },
+      "asset": "char_1048_orchd2/CN_019"
+    },
+    {
+      "id": "char_1048_orchd2_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Stay calm and follow the plan, everyone. It'll be fine.",
+        "jp": "作戦通りに動いてちょうだいね。焦らなくていいから。",
+        "kr": "작전대로 움직여 줘. 초조해하지 않아도 되니까.",
+        "cn": "按照计划执行任务吧，没必要慌张。"
+      },
+      "asset": "char_1048_orchd2/CN_020"
+    },
+    {
+      "id": "char_1048_orchd2_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Shall we hold a strategy meeting?",
+        "jp": "作戦会議は必要？",
+        "kr": "작전 회의는 필요해?",
+        "cn": "要开作战会议吗？"
+      },
+      "asset": "char_1048_orchd2/CN_021"
+    },
+    {
+      "id": "char_1048_orchd2_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "I've come up with a few ideas. May I have a word?",
+        "jp": "いくつかアイデアがあるんだけど、聞く？",
+        "kr": "아이디어가 몇 개 있는데, 들어볼래?",
+        "cn": "我有一些想法，聊一聊？"
+      },
+      "asset": "char_1048_orchd2/CN_022"
+    },
+    {
+      "id": "char_1048_orchd2_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "I've figured out the enemy's weak points.",
+        "jp": "相手の弱点部位は見抜いてるわ。",
+        "kr": "상대의 약점 부위는 파악하고 있어.",
+        "cn": "对方的弱点，我已经看出来了。"
+      },
+      "asset": "char_1048_orchd2/CN_023"
+    },
+    {
+      "id": "char_1048_orchd2_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "Let's make this quick—I have a pile of work on my desk.",
+        "jp": "さっさと終わらせましょう。帰ってからもやることが山積みなの。",
+        "kr": "빨리 끝내자. 돌아가서도 할 일이 산더미야.",
+        "cn": "快点结束吧，回去还有许多事要做。"
+      },
+      "asset": "char_1048_orchd2/CN_024"
+    },
+    {
+      "id": "char_1048_orchd2_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "I'm counting on you, Wirebugs.",
+        "jp": "翔蟲、頼んだわ。",
+        "kr": "밧줄벌레, 부탁해.",
+        "cn": "翔虫，拜托你了。"
+      },
+      "asset": "char_1048_orchd2/CN_025"
+    },
+    {
+      "id": "char_1048_orchd2_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Forget about work…",
+        "jp": "仕事の悩みは一旦忘れて……",
+        "kr": "일 고민은 일단 잊고……",
+        "cn": "暂时忘掉工作上的事……"
+      },
+      "asset": "char_1048_orchd2/CN_026"
+    },
+    {
+      "id": "char_1048_orchd2_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Focus on the target…",
+        "jp": "目の前の相手に集中して……",
+        "kr": "눈앞의 상대에게 집중해서……",
+        "cn": "将精神集中在眼前……"
+      },
+      "asset": "char_1048_orchd2/CN_027"
+    },
+    {
+      "id": "char_1048_orchd2_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "I'm well prepared for situations like these.",
+        "jp": "こういう状況への対応策はとっくに用意してあるわ。",
+        "kr": "이런 상황의 대응책은 진작에 준비해 놨어.",
+        "cn": "为了应对这种情况，我早就做了准备。"
+      },
+      "asset": "char_1048_orchd2/CN_028"
+    },
+    {
+      "id": "char_1048_orchd2_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Missions like these always remind me that I've never been one for challenging myself. All I want is to protect what I hold dear.",
+        "jp": "この手の任務を終える度に思うんだけど、やっぱり歯ごたえのある作戦には向いてないみたい。私からすれば、自分の小さな居場所を守ることさえできればそれで十分なのよね。",
+        "kr": "이런 류의 임무를 끝낼 때마다 생각하는데, 역시 도전적인 작전은 안 맞는 것 같아. 나는 내 작은 보금자리를 지킬 수만 있으면 그걸로 충분하거든.",
+        "cn": "每次完成这样的任务之后，我都会想，这种挑战并不适合我。对我来说，能够守住自己的一方天地就足够了。"
+      },
+      "asset": "char_1048_orchd2/CN_029"
+    },
+    {
+      "id": "char_1048_orchd2_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "Damage assessments and injury reports… Leave the paperwork to me, Doctor. That's what I do best.",
+        "jp": "被害の集計に、負傷者の報告……ドクターくん、面倒事は全部こっちに任せてちょうだい。一応こういう仕事のプロだから。",
+        "kr": "피해 집계, 부상자 보고…… 박사, 귀찮은 일은 다 여기로 돌려줘. 어쨌든 이런 일은 프로니까.",
+        "cn": "清点损失，报告伤员……博士，这些麻烦事就交给我吧，我也算是这方面的专家了。"
+      },
+      "asset": "char_1048_orchd2/CN_030"
+    },
+    {
+      "id": "char_1048_orchd2_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "Don't worry, Doctor. Our losses are minimal, and we can still press on.",
+        "jp": "ドクターくん、心配いらないわ。今回の被害は僅かだし、まだ追撃する余地も残されてるもの。",
+        "kr": "박사, 걱정 안 해도 돼. 이번 피해는 경미하기도 하고, 아직 추격할 여지도 남아 있는걸.",
+        "cn": "博士，别担心，我们的损失很小，还能继续追击。"
+      },
+      "asset": "char_1048_orchd2/CN_031"
+    },
+    {
+      "id": "char_1048_orchd2_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "I suppose combat still isn't my forte.",
+        "jp": "やっぱりいつまで経っても戦いは苦手だわ。",
+        "kr": "역시 얼마나 지나도 싸움은 어렵네.",
+        "cn": "果然我还是不擅长战斗这种事情啊。"
+      },
+      "asset": "char_1048_orchd2/CN_032"
+    },
+    {
+      "id": "char_1048_orchd2_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "I've gotten used to the noise in here by now.",
+        "jp": "ここの騒がしさにももう慣れたわ。",
+        "kr": "이곳의 시끄러움도 이미 익숙해졌어.",
+        "cn": "这里的吵闹我也已经习惯了。"
+      },
+      "asset": "char_1048_orchd2/CN_033"
+    },
+    {
+      "id": "char_1048_orchd2_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Wait, don't pull on my sleeve!",
+        "jp": "ちょっと、袖を引っ張らないで！",
+        "kr": "잠깐, 소매 당기지 마!",
+        "cn": "等一下，别拉我的袖子！"
+      },
+      "asset": "char_1048_orchd2/CN_034"
+    },
+    {
+      "id": "char_1048_orchd2_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "That's all the work for today, Doctor. Time to clock out.",
+        "jp": "ドクターくん、今日の仕事はここまで。もう退勤よ！",
+        "kr": "박사, 오늘 일은 여기까지. 이제 퇴근이야!",
+        "cn": "博士，今天的工作到此为止，下班！"
+      },
+      "asset": "char_1048_orchd2/CN_036"
+    },
+    {
+      "id": "char_1048_orchd2_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_1048_orchd2/CN_037"
+    },
+    {
+      "id": "char_1048_orchd2_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "Popukar, why are you a tree? Midnight, where did this champagne tower come from? Catapult, this is a new year's party, not an exhibition for your hunting trophies! And Spot, please, stop putting your comic books on the projector—No no, this is my fault. I should never have agreed to let you all handle the decorations.",
+        "jp": "ポプカル、どうして木の仮装をしてるの？ミッドナイト、このシャンパンタワーはどういうこと？カタパルト、今日は新年のパーティーであって戦利品の展示会じゃないのよ！それからスポット、プロジェクターで漫画のスライドショーを流すのはやめて――はぁ、会場の設営をみんなに任せたのは私の判断ミスだったわね。",
+        "kr": "포푸카, 왜 나무 분장을 하고 있어? 미드나이트, 이 샴페인 타워는 뭐지? 캐터펄트, 오늘은 신년 파티지 전리품 전시회가 아니야! 그리고 스팟, 프로젝터에 만화 슬라이드 쇼를 트는 건 멈춰…… 하아. 회장 세팅을 얘들한테 맡긴 건 내 판단 미스였네.",
+        "cn": "泡普卡，为什么你变成了一棵树？月见夜，这座香槟塔又是哪来的？空爆，这是新年聚会，不是战利品展览会！还有斑点，求你别用投影仪播放漫画了——我错了，我不该答应让你们自己布置场地的。"
+      },
+      "asset": "char_1048_orchd2/CN_038"
+    },
+    {
+      "id": "char_1048_orchd2_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Is there anything I can help you with, Doctor?",
+        "jp": "ドクターくん、手伝ってほしいことはある？",
+        "kr": "박사, 도와줬으면 하는 건 있어?",
+        "cn": "博士，有什么事需要我帮忙吗？"
+      },
+      "asset": "char_1048_orchd2/CN_042"
+    },
+    {
+      "id": "char_1048_orchd2_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Happy birthday, Doctor. I made you this charm with a piece of Escarcoal I brought back from Houei. Write down a birthday wish and stuff it into the charm. Who knows? It might just come true.",
+        "jp": "誕生日おめでとう、ドクターくん。はいこれ、お守りを作ってみたの。中にはホウエイの国から持って来た「炎竹炭」のプレートが入ってるわ。誕生日の願い事をそこに書いて入れておけば、いつか叶うかもね。",
+        "kr": "생일 축하해, 박사. 자 이거, 부적을 만들어 봤어. 안에는 호우에이국에서 가져온 '염죽탄' 판이 들어 있어. 생일 소원을 써서 넣어 두면 언젠가 이뤄질지도 몰라.",
+        "cn": "生日快乐，博士，我给你缝了一个护身符，里面放了一小块我从“泡影国”带回来的“火竹炭”。把你的生日愿望写下来，放进护身符里，说不定就会实现哦？"
+      },
+      "asset": "char_1048_orchd2/CN_043"
+    },
+    {
+      "id": "char_1048_orchd2_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "While my life can hardly be called fortunate, coming to Rhodes Island and meeting Team A6 certainly was. It's almost as if we were brought together by some invisible force. I always tell them we'll have to part ways someday, but maybe I'm the one who dreads that the most.",
+        "jp": "これまでに経験したいい事なんて数えるくらいしかないけど、ロドスに来てA6のみんなと出会えたのは、そのうちの一つだと思うわ。目には見えないし、触れることもできない、だけど確かに存在する何かが私たちを一つに結び付けてるのよ。私はいつも「いつか離ればなれになるんだから」なんて言ってるけど、一番別れがたいのは私自身なのかもしれないわね。",
+        "kr": "지금까지 경험한 좋은 일은 손에 꼽을 정도밖에 없지만, 로도스 아일랜드에 와서 A6 사람들을 만난 건 그중 하나라고 생각해. 눈에 보이지 않고 만지는 것도 불가능한, 하지만 확실히 존재하는 무언가가 우리를 하나로 묶어주고 있어. 나는 항상 “언젠가 헤어질 거니까” 같은 소리를 하고 있지만, 가장 헤어지기 아쉬워하는 건 나 자신일지도 모르겠네.",
+        "cn": "我的过去没什么好事，来到罗德岛，遇到A6小队算一件。某种看不清摸不着，但确实存在的东西把我们联结在了一起。我总说我们有一天肯定会分离，但最离不开这个小队的人，说不定是我自己。"
+      },
+      "asset": "char_1048_orchd2/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Susie Riddell",
+      "global": "Susie Riddell"
+    },
+    "cn": {
+      "native": "钟可",
+      "global": "Ke Zhong"
+    },
+    "jp": {
+      "native": "大津愛理",
+      "global": "Airi Ohtsu"
+    },
+    "kr": {
+      "native": "여민정",
+      "global": "Yeo Min-jeong"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}
