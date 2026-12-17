@@ -1,0 +1,644 @@
+{
+  "charid": "char_4229_aphris",
+  "nameid": "aphris",
+  "names": {
+    "en": "Aphrissa",
+    "jp": "アフリッサ",
+    "kr": "아프리사",
+    "cn": "谬因"
+  },
+  "voices": [
+    {
+      "id": "char_4229_aphris_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "All of your tasks have been entered into the system, sorted by end date. Here's the optimal handling order it calculated. Let's get started, Doctor. I'll verify everything for you once we're done.",
+        "jp": "今あるタスクは全て期日ごとにインプット済みで、最も効率の良い消化順序もシステムから提示されています。さあ、始めましょう、ドクター。終わりましたらわたしがチェックして差し上げますので。",
+        "kr": "지금 있는 태스크는 전부 기한별로 인풋 완료해 뒀고, 가장 효율적인 처리 순서도 시스템이 제시해 줬답니다. 자, 시작하죠, 박사님. 끝나면 내가 체크해 줄 테니까요.",
+        "cn": "各项事务已按照截止日期录入，系统也给出了处理顺序的最优解。那么开始吧，博士，完成后我会为您核验。"
+      },
+      "asset": "char_4229_aphris/CN_001"
+    },
+    {
+      "id": "char_4229_aphris_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Some people go to Bolívar seeking grand honors, no less worthy than those of its discoverer, while others are prospecting for fabled hoards under the pretense of exploration. What about you? What drives you to set out into that fascinating rainforest?",
+        "jp": "あそこで「ボリバルの発見」に劣らぬ偉業を成そうとする者もいれば、探検にかこつけて、ジャングルに眠る財宝がどれほどか探ってやろう、という人もいます。では、ドクターはどうなんでしょう？君はどんな理由で、あの魅惑的な樹海に足を踏み入れたんですか？",
+        "kr": "그곳에서 '볼리바르의 발견'에 뒤지지 않는 위업을 이루려는 사람도 있는가 하면, 탐험을 핑계로 정글에 잠들어 있는 보물이 얼마나 되는지 조사하려는 사람도 있죠. 그래서, 박사님은 어때요? 당신은 무슨 이유로 그 매혹적인 수해에 발을 들였나요?",
+        "cn": "有人想在那里成就不亚于“发现玻利瓦尔”的伟业，也有人只是打着探险的幌子，勘测丛林中或许存在的丰饶宝藏。那么您呢？您又是出于何种原因踏入那片迷人的树海？"
+      },
+      "asset": "char_4229_aphris/CN_002"
+    },
+    {
+      "id": "char_4229_aphris_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Bolívar is a blessed land, the richness of her resources far beyond anything you could imagine. A word to the wise, Doctor: the more remote the market, the more magnificent its character. After all, it's in those sorts of places that one may buy anything that moves… and eat it, too.",
+        "jp": "ボリバルは祝福された土地です。眠っている資源の豊かさは、君の想像を遥かに超えているかもしれません。自信をもって言えますが、辺ぴな場所の市場であればあるほど、色彩は豊かで鮮烈なんです。だってそういう場所では、動くものなら何だって売り物になれますし……食べ物にできますから。",
+        "kr": "볼리바르는 축복받은 땅이에요. 잠들어 있는 자원의 풍부함은 당신의 상상을 아득히 뛰어넘을지도 몰라요. 자신 있게 말하는데, 외진 곳의 시장일수록 색채가 풍부하고 강렬하답니다. 왜냐하면 그런 곳에서는 움직이는 것이라면 뭐든지 팔 수 있고…… 먹을 수도 있으니까요.",
+        "cn": "玻利瓦尔是一片被祝福过的土地，其物产的丰富程度可能远超您的想象。相信我，博士，越是荒僻的市集，它的色彩就越是绚丽。毕竟在那些地方，凡是会动的东西，都能卖……也都能吃。"
+      },
+      "asset": "char_4229_aphris/CN_003"
+    },
+    {
+      "id": "char_4229_aphris_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "This drone is more than a weapon, it is a translator; it transcribes matter and energy into machine-readable data. You know Originium can do the same thing, don't you? Oh, the silent treatment? Haha, a valid response. How could I have forgotten the borders that corral knowledge and technology?",
+        "jp": "このドローンは、ただの武器ではなく、現実の物質とエネルギーを、コンピュータが読めるデータへと書き換える「トランスレーター」でもあります。君も源石のこういう使い方をよく知ってますよね？……ノーコメントですか？ふふ、そうでしたね、また忘れていました。知識と技術には、いつだって独自の「国境」があるんでしたっけ。",
+        "kr": "이 드론은 그냥 무기가 아니라, 현실의 물질과 에너지를 컴퓨터가 읽을 수 있는 데이터로 바꿔주는 '트랜슬레이터'이기도 해요. 당신도 오리지늄의 이런 사용법을 잘 알고 계시죠? ……노코멘트인가요? 후후, 그랬죠, 또 깜빡했네요. 지식과 기술이라는 건 항상 독자적인 '국경'이 있다고 했던가요.",
+        "cn": "这台无人机不只是武器，更是翻译器，能将现实的物质与能量转写为计算机可读的数据。您也了解源石的这种用法，不是吗？沉默？呵，也对。我怎么又忘了，知识和技术一直都有自己的边境呢。"
+      },
+      "asset": "char_4229_aphris/CN_004"
+    },
+    {
+      "id": "char_4229_aphris_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Try deciphering the password for this computer. You might just find a way within it to create a weapon, 'the destroyer of all weapons'—assuming such a thing exists, of course. Do you think it does?",
+        "jp": "このコンピュータのパスワードの突破にチャレンジしてみますか？もしかしたら、そこから「あらゆる武器を滅ぼす武器」の作り方を導き出せるかもしれませんよ――もちろん、そんなものが本当に存在し得るなら、の話ですが。君はどう思いますか？",
+        "kr": "이 컴퓨터의 패스워드 해독을 챌린지해 볼래요? 어쩌면 거기서 '모든 무기를 파괴하는 무기'를 만드는 방법을 찾아낼 수 있을지도 몰라요…… 물론 그런 게 진짜로 존재한다면 말이죠. 당신은 어떻게 생각하나요?",
+        "cn": "尝试破译这台计算机的密码吧，说不定您能从中找到方法，制作出“毁灭一切武器的武器”呢——当然，如果那样的武器真的存在的话。您认为它存在吗？"
+      },
+      "asset": "char_4229_aphris/CN_005"
+    },
+    {
+      "id": "char_4229_aphris_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "Miss.Christine is a rather friendly companion—as fellow Rhodes Island operators, surely we can be considered companions, yes? Oh, you've spotted something about me that reminds you of the lady? Haha, well, mind telling me what you see, Doctor?",
+        "jp": "ミス・クリスティーンはとっても親しみやすいお友達ですね――同じロドスのオペレーターなのですから、お友達で間違いないでしょう？え、わたしに彼女と似た何かを見たんですか？ふふっ、それが何か教えてくださらない？",
+        "kr": "미스 크리스틴은 정말 친해지기 쉬운 친구네요…… 같은 로도스 아일랜드의 오퍼레이터니까, 친구가 맞겠죠? 어라, 나한테서 미스 크리스틴과 비슷한 뭔가를 봤다고요? 후훗, 그게 뭔지 가르쳐 주지 않을래요?",
+        "cn": "Miss.Christine是位亲善的伙伴——同为罗德岛的干员，怎么不是伙伴？哦，您在我身上看到了与那位女士相似的东西？呵呵，能告诉我您看到了什么吗，博士？"
+      },
+      "asset": "char_4229_aphris/CN_006"
+    },
+    {
+      "id": "char_4229_aphris_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "That medal on the table... Hmm, I've seen her before. The girl had a stout shield and a pure heart, and also… Ah, I'm sorry, you certainly know more than me. And yet, the jungle remembers each and every shining soul. You will see her again one day.",
+        "jp": "机にある勲章……そうですね、あの子には会ったことがあります。頼もしい盾と純粋な心の持ち主でした。それ以外のことは……ごめんなさい、わたしもドクターより知っているわけではないです。けれど、ジャングルは煌めく魂の一つひとつを記憶しています。いつかまた彼女に会える日が来ますよ。",
+        "kr": "책상에 있는 훈장…… 그래요, 그 아이와는 만난 적이 있어요. 든든한 방패와 순수한 마음을 가지고 있었죠. 그 외에는…… 죄송해요. 나도 박사님보다 잘 아는 건 아니에요. 그래도, 정글은 빛나는 혼 하나하나를 기억하고 있어요. 언젠가 또 만날 수 있는 날이 올 거예요.",
+        "cn": "桌上这枚勋章……嗯，我见过她。那孩子有一面坚实的盾和一颗纯净的心，除此之外……抱歉，我知道的并不比您多。但，丛林会记住每一缕闪光的灵魂，终有一天您会再见到她。"
+      },
+      "asset": "char_4229_aphris/CN_007"
+    },
+    {
+      "id": "char_4229_aphris_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "You are the quietest scholar I have ever met. Yes, you're right, silver tongues are for politicians. The only thing that matters to us researchers is our eyes, used to see the essence of all things. Do you believe that such pure, perfect, objective observation exists, Doctor?",
+        "jp": "君はわたしが出会った学者さんの中で、一番に寡黙な方ですね。確かに、よく回る口は政治家のためにあるものです。研究者にとって重要なのは、いつだって万物の本質を見抜く「目」だけですから。ドクター、君から見て、純粋で、理想的で、一切の偏りがない「観測」なんて、本当に存在しますか？",
+        "kr": "당신은 내가 만난 학자 중에 가장 과묵한 분이에요. 확실히, 잘 굴러가는 혀는 정치가를 위한 거죠. 연구자에게 중요한 건 언제나 만물의 본질을 꿰뚫어 보는 '눈'뿐이니까요. 박사님, 당신이 보기에 순수하고 이상적이며 어떠한 편견도 없는 '관측'이라는 건 진짜로 존재하나요?",
+        "cn": "您是我见过的最沉默的学者。的确，能说会道的嘴巴属于政客，对研究者来说，重要的始终都只是那双能看清万物本质的眼睛。在您看来，纯粹、理想、毫无偏差的观测当真存在吗，博士？"
+      },
+      "asset": "char_4229_aphris/CN_008"
+    },
+    {
+      "id": "char_4229_aphris_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "The very first day my father brought me to Tecoma, the town Hounds bit my little beckbeast to death. True, this sort of thing happens every day in Bolívar, but it carved itself into the mind of a young girl. A vivid, devastating memory of misfortune.",
+        "jp": "父と共にテコマに到着した最初の日、町の猟犬がわたしが故郷から連れてきた小さな循獣を噛み殺したんです。そう、ボリバルではそんなことは日常茶飯事です。だけど一人の子供にとって、生々しく絶望的な、幼少期の不幸の思い出になるのには十分です。",
+        "kr": "아버지와 함께 테코마에 도착한 첫날, 마을의 사냥개가 내가 고향에서 데려온 작은 백비스트를 물어 죽였어요. 맞아요, 볼리바르에서 그런 일은 일상다반사죠. 하지만 한 아이에게는, 생생하고 절망적인, 유년기의 불행한 추억이 되기에 충분하답니다.",
+        "cn": "随父亲抵达特科马的第一天，镇上的猎犬就咬死了我从故乡带来的小循兽。没错，在玻利瓦尔这种事每时每刻都在发生。但对一个孩子来讲，这足以成为童年时一桩真切又绝望的不幸了吧。"
+      },
+      "asset": "char_4229_aphris/CN_009"
+    },
+    {
+      "id": "char_4229_aphris_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Sleeping? Hah… Not the slightest hint of wariness. I won't betray this trust by peeking at your files.",
+        "jp": "眠ってしまったの？ふふ……本当に無防備ですね。その信頼に免じて、プロファイルの中身を覗くのはやめておきましょうか。",
+        "kr": "잠들었나요? 후후…… 정말 무방비하네요. 그 신뢰를 봐서, 프로필 내용을 훔쳐보는 건 그만둘까요.",
+        "cn": "睡着了？呼……真是毫无防备呢。出于这份信任，就不偷看您的档案咯。"
+      },
+      "asset": "char_4229_aphris/CN_010"
+    },
+    {
+      "id": "char_4229_aphris_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "No need to look at me like that, Doctor. I'm just an ordinary Originium scientist. Still don't believe me? Haha, haven't the operators in HR already vetted me and my files?",
+        "jp": "そんな目で見ないでくださいよ、ドクター。わたしはただの平凡な源石技術研究員ですよ。まだ疑ってるんですか？あはは、人事部の皆さんがすでにわたしの履歴書を手厳しく審査したはずでしょう？",
+        "kr": "그런 눈으로 보지 마요, 박사님. 난 그냥 평범한 오리지늄 기술 연구원이라니까요. 아직도 의심하는 건가요? 아하하, 이미 인사부 여러분이 내 이력서를 엄격하게 심사했을 텐데요?",
+        "cn": "不必用这样的眼神看我，博士，我只是一名普通的源石科技研究员。您仍在怀疑？呵呵，人事部的干员们不是已经审核过我的资料了吗？"
+      },
+      "asset": "char_4229_aphris/CN_011"
+    },
+    {
+      "id": "char_4229_aphris_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Pause. Those weapons… Hah, as I thought, there's no level those arms dealers won't stoop to.",
+        "jp": "ストップ。画面に映ったこの武器……へ～、死の商人たちは相変わらず節操がありませんね。",
+        "kr": "스톱. 화면에 나온 이 무기…… 헤에~ 죽음의 상인들은 여전히 절조가 없네요.",
+        "cn": "暂停。画面中的武器……呵，这群军火大亨还真是一如既往地毫无底线。"
+      },
+      "asset": "char_4229_aphris/CN_012"
+    },
+    {
+      "id": "char_4229_aphris_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "How should I repay you for this commendation? Some top-secret information or… some unshakable loyalty?",
+        "jp": "この表彰に、わたしは何でお応えすべきですか？極秘の情報……それとも、君への並外れた「忠誠心」、でしょうか？",
+        "kr": "이 표창에 내가 뭐로 보답해야 할까요? 극비 정보…… 아니면, 당신을 향한 남다른 '충성심'이려나요?",
+        "cn": "我该用什么来回应这份嘉奖？绝密的信息，还是……非凡的忠心？"
+      },
+      "asset": "char_4229_aphris/CN_013"
+    },
+    {
+      "id": "char_4229_aphris_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "Another promotion? Haha, no need to strain yourself giving me these pretty metal baubles. Medals have no use, Doctor.",
+        "jp": "また昇進ですか？ふふ、わざわざ理由をつけてこの綺麗な金属の塊たちを下さらなくてもいいのに。勲章なんて、何の役にも立たないんですよ、ドクター。",
+        "kr": "또 승진인가요? 후후, 굳이 이유까지 붙여서 이런 예쁜 금속 덩어리들을 주지 않아도 되는데. 훈장 같은 건 아무짝에도 쓸모없다고요, 박사님.",
+        "cn": "又是晋升？呵呵，不必费劲地给予我这些漂亮的金属块儿。奖章百无一用，博士。"
+      },
+      "asset": "char_4229_aphris/CN_014"
+    },
+    {
+      "id": "char_4229_aphris_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "Combat information synced.",
+        "jp": "作戦情報を共有しました。",
+        "kr": "작전 정보를 공유했어요.",
+        "cn": "已同步作战信息。"
+      },
+      "asset": "char_4229_aphris/CN_017"
+    },
+    {
+      "id": "char_4229_aphris_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "The system has recommended suitable candidates for this operation. Would you like to review them?",
+        "jp": "システムが任務に最適な候補者を挙げてくれてますが、参考にしますか？",
+        "kr": "시스템이 임무에 가장 적합한 후보자를 추천해 줬는데, 참고할래요?",
+        "cn": "系统为您推荐了合适的行动人选，需要参考吗？"
+      },
+      "asset": "char_4229_aphris/CN_018"
+    },
+    {
+      "id": "char_4229_aphris_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "Theoretically viable. Beginning combat verification.",
+        "jp": "理論上は可能です。実戦検証を開始しましょう。",
+        "kr": "이론상으로는 가능해요. 실전 검증을 시작하죠.",
+        "cn": "理论上可行，开始实战验证。"
+      },
+      "asset": "char_4229_aphris/CN_019"
+    },
+    {
+      "id": "char_4229_aphris_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "I shall intervene.",
+        "jp": "わたしが「干渉」します。",
+        "kr": "내가 '간섭'할게요.",
+        "cn": "我会进行干涉。"
+      },
+      "asset": "char_4229_aphris/CN_020"
+    },
+    {
+      "id": "char_4229_aphris_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Data verified.",
+        "jp": "データ、正常。",
+        "kr": "데이터, 정상.",
+        "cn": "数据无误。"
+      },
+      "asset": "char_4229_aphris/CN_021"
+    },
+    {
+      "id": "char_4229_aphris_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "Channel verified.",
+        "jp": "チャンネル、正常。",
+        "kr": "채널, 정상.",
+        "cn": "频道无误。"
+      },
+      "asset": "char_4229_aphris/CN_022"
+    },
+    {
+      "id": "char_4229_aphris_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "Coordinates verified.",
+        "jp": "座標、正常。",
+        "kr": "좌표, 정상.",
+        "cn": "坐标无误。"
+      },
+      "asset": "char_4229_aphris/CN_023"
+    },
+    {
+      "id": "char_4229_aphris_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "Command verified.",
+        "jp": "コマンド、完璧。",
+        "kr": "커맨드, 완벽.",
+        "cn": "指令无误。"
+      },
+      "asset": "char_4229_aphris/CN_024"
+    },
+    {
+      "id": "char_4229_aphris_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Are you the unique specimen I'm looking for?",
+        "jp": "君が「特別なサンプル」になってくれるの？",
+        "kr": "당신이 '특별한 샘플'이 되어 줄래요?",
+        "cn": "你会是那个特殊的样本吗？"
+      },
+      "asset": "char_4229_aphris/CN_025"
+    },
+    {
+      "id": "char_4229_aphris_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Route mapping complete, target locked.",
+        "jp": "ルート選定完了。ターゲットをロックしました。",
+        "kr": "루트 선정 완료. 타겟을 락했습니다.",
+        "cn": "路径规划完毕，目标已锁定。"
+      },
+      "asset": "char_4229_aphris/CN_026"
+    },
+    {
+      "id": "char_4229_aphris_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "I regret to inform you that your data will be deleted.",
+        "jp": "残念ながら――君のデータは削除されます。",
+        "kr": "유감이지만…… 당신의 데이터는 삭제됩니다.",
+        "cn": "很遗憾地通知——你的数据将被删除。"
+      },
+      "asset": "char_4229_aphris/CN_027"
+    },
+    {
+      "id": "char_4229_aphris_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "Forgive me. You will be listed in this paper's acknowledgments, if possible.",
+        "jp": "ごめんなさい。なるべく論文の謝辞に名前を載せてあげるね。",
+        "kr": "미안해요. 되도록 논문 사사에 이름을 올려줄게요.",
+        "cn": "抱歉。若有可能，你会出现在论文致谢中。"
+      },
+      "asset": "char_4229_aphris/CN_028"
+    },
+    {
+      "id": "char_4229_aphris_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "The 'victory' those generals desperately yearn for… I'd really like to know, Doctor, if you have the same expression on your face that they would?",
+        "jp": "将軍たちが夢にまで見た「勝利」……ドクター、今の君の表情は彼らと同じなのでしょうか？気になりますね。",
+        "kr": "장군들이 꿈에 그리던 '승리'…… 박사님, 지금 당신의 표정은 그들과 같을까요? 궁금하네요.",
+        "cn": "将军们梦寐以求的“胜利”……博士，我真想知道，您现在的表情会不会和他们一样？"
+      },
+      "asset": "char_4229_aphris/CN_029"
+    },
+    {
+      "id": "char_4229_aphris_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "The Doctor of Rhodes Island… Haha, a brilliant scientist, and a dangerous artist of war.",
+        "jp": "ロドスのドクター……ふふ、卓越した研究者であり、同時に危険な「戦争の芸術家」、でもありますね。",
+        "kr": "로도스 아일랜드의 박사님…… 후후. 탁월한 연구자이면서, 동시에 위험한 '전쟁의 예술가'이기도 하네요.",
+        "cn": "罗德岛的博士……呵呵，一位卓越的研究员，同时也是一名危险的战争艺术家。"
+      },
+      "asset": "char_4229_aphris/CN_030"
+    },
+    {
+      "id": "char_4229_aphris_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "Still room for improvement.",
+        "jp": "まだ改善の余地がありますね。",
+        "kr": "아직 개선의 여지가 있네요.",
+        "cn": "还有改进的空间。"
+      },
+      "asset": "char_4229_aphris/CN_031"
+    },
+    {
+      "id": "char_4229_aphris_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "There's no avoiding loss. Don't blame yourself for this.",
+        "jp": "消耗は避けられません。自責の念を抱く必要はありませんよ。",
+        "kr": "소모는 피할 수 없어요. 자책할 필요 없답니다.",
+        "cn": "损耗无可避免，您不必为此自责。"
+      },
+      "asset": "char_4229_aphris/CN_032"
+    },
+    {
+      "id": "char_4229_aphris_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "A very efficient production line.",
+        "jp": "効率の良い作業ラインですね。",
+        "kr": "효율 좋은 작업 라인이네요.",
+        "cn": "很高效的作业线。"
+      },
+      "asset": "char_4229_aphris/CN_033"
+    },
+    {
+      "id": "char_4229_aphris_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Well, well, well. I'll write this off as a naughty child's prank, Doctor.",
+        "jp": "今の、悪い子の悪戯だと思っておきますね、ドクター。",
+        "kr": "방금 건 나쁜 아이의 장난이라고 생각해 둘게요, 박사님.",
+        "cn": "我会把这当作坏孩子的恶作剧，博士。"
+      },
+      "asset": "char_4229_aphris/CN_034"
+    },
+    {
+      "id": "char_4229_aphris_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "You know, our every interaction is automatically recorded by the system, Doctor.",
+        "jp": "わたしたちの接触は全部、システムに自動記録されていますからね、ドクター。",
+        "kr": "우리의 접촉은 전부 시스템에 자동 기록되고 있으니까요, 박사님.",
+        "cn": "我们的每一次互动都会被系统自动记下哦，博士。"
+      },
+      "asset": "char_4229_aphris/CN_036"
+    },
+    {
+      "id": "char_4229_aphris_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4229_aphris/CN_037"
+    },
+    {
+      "id": "char_4229_aphris_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "The scientists in Tecoma would also gather on holidays, chatting about whose kid got into which sports team, which bar got a new bartender, trifles like that. You see, the daily lives of 'geniuses' are not all data and formulae. So let's go out and chat with the others today, Doctor.",
+        "jp": "テコマでは、祝日になると研究員たちも集まって、誰かの子供がサッカーチームに入ったとか、どこのバーに新しいバーテンダーが来たとか、些細な話をしたものです。つまり、「天才」たちの日常も数式やデータばかりではありません。ですからドクター、今日はみんなとたくさんお話ししてきてくださいね。",
+        "kr": "테코마에서는 명절이 되면 연구원들도 모여서, 누구네 아이가 축구팀에 들어갔다느니, 어느 바에 새로운 바텐더가 왔다느니 하는 사소한 이야기를 나누곤 했죠. 즉, '천재'들의 일상도 수식이나 데이터만 있는 게 아니라는 거예요. 그러니까 박사님, 오늘은 모두와 이야기를 많이 나누고 와요.",
+        "cn": "在特科马，研究员们也会在节日里聚在一起，聊聊谁家孩子进了球队、哪家酒吧来了新的调酒师之类的小事。您看，“天才”们的日常也不全是公式和数据。所以，今天就多去和大伙聊聊吧，博士。"
+      },
+      "asset": "char_4229_aphris/CN_038"
+    },
+    {
+      "id": "char_4229_aphris_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Inspiration requires exposure to new spaces. You won't find it while cooped up in the same old lab—What I mean is, we should head out for a walk, Doctor.",
+        "jp": "インスピレーションには新しい余白が必要です。ラボに引きこもっていては見つかりませんよ――つまり、外へ散歩に出かけましょう、ドクター。",
+        "kr": "인스피레이션에는 새로운 여백이 필요해요. 랩에 틀어박혀 있어서는 찾을 수 없답니다…… 그러니까, 밖에 산책하러 나가요, 박사님.",
+        "cn": "灵感需要新的空间，一直待在实验室里可找不着它——我是说，我们该出去走走了，博士。"
+      },
+      "asset": "char_4229_aphris/CN_042"
+    },
+    {
+      "id": "char_4229_aphris_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "No need to be suspicious, that e-mail really is for you, Doctor. It's completely safe, free of viruses, and it won't steal any data from your terminal—Well, I simply wanted to wish you a happy birthday. You see? We really can be more candid with each other, can't we?",
+        "jp": "疑わなくても、そのメールは君宛てですよ、ドクター。ふふ、無害です。ウイルスが入っていませんし、端末のデータを盗んだりもしません――はい、ただ君のお誕生日をお祝いするためのものに過ぎません。わたしたち、もっと素直に言葉を交わしてもいいと思うんですが、いかがですか？",
+        "kr": "의심할 필요 없이, 그 메일은 당신한테 보낸 게 맞아요, 박사님. 후후, 무해하답니다. 바이러스도 안 들어있고, 단말기 데이터를 훔치지도 않아요…… 네, 그저 당신의 생일을 축하하기 위한 것일 뿐이에요. 우리, 좀 더 솔직하게 대화를 나눠도 좋다고 생각하는데, 어때요?",
+        "cn": "不用怀疑，那封邮件就是发给您的，博士。它很安全，没有病毒，也不会窃取您终端中的任何数据——嗯，只是想祝您生日快乐。您看，我们之间其实可以更坦诚一些，不是吗？"
+      },
+      "asset": "char_4229_aphris/CN_043"
+    },
+    {
+      "id": "char_4229_aphris_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "You should know that the things you seek are akin to the manifestos of political newcomers promising things like 'the end of all war', dreams nigh-impossible to realize... Might as well build towers on quicksand and till the waves. Huh, a bunch of hopelessly naive charmers—aren't we?",
+        "jp": "ドクターもわかるでしょう。君が追い求めているものは、「すべての戦争を終わらせる」という新米政治家が掲げがちなマニフェストと同じで、実現はほぼ不可能だということを……流砂の上に塔を建てたり、海水の中で作物を育てるようなもの。ふっ、本当に、甘くて魅力的な人たちね。",
+        "kr": "박사님도 알고 있겠죠. 당신이 추구하는 건 “모든 전쟁을 끝내겠다”라는, 신인 정치가나 얘기할 법한 공약과 다를 게 없어서, 거의 실현 불가능하다는 것을요…… 유사 위에 탑을 세우거나, 바닷물 속에서 작물을 기르는 것 같은 거죠. 훗, 정말이지, 순진하고 매력적인 사람들이네요.",
+        "cn": "您应当明白，您所追寻的东西就同那些政治新人口中“结束一切战争”的竞选宣言一样，几乎不可能实现……流沙中垒塔，海水里耕种。呵，真是群天真又迷人的家伙。"
+      },
+      "asset": "char_4229_aphris/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Eden Riegel",
+      "global": "Eden Riegel"
+    },
+    "cn": {
+      "native": "宋媛媛",
+      "global": "Esther"
+    },
+    "jp": {
+      "native": "伊藤美来",
+      "global": "Miku Ito"
+    },
+    "kr": {
+      "native": "권선영",
+      "global": "Kwon Sun-young"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "charid": "char_4234_pedro",
+  "nameid": "pedro",
+  "names": {
+    "en": "Pedro",
+    "jp": "ペドロ",
+    "kr": "페드로",
+    "cn": "佩德洛"
+  },
+  "voices": [
+    {
+      "id": "char_4234_pedro_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Please let me know if there is anything you need me to handle. I will do it, so long as it's something I can do. Anything I'd prefer not to do? If I'm being honest, please just try not to ask me to kill innocent people. Yes, that's all I have to say.",
+        "jp": "僕にしてほしいことがあったら、何でも言ってね。できることならやるよ。したくないことはあるかって？強いて言うなら、悪くない人を殺すようなことはさせないでほしいな。うん、他は特にないよ。",
+        "kr": "내가 해줬으면 하는 게 있으면 뭐든 말해. 할 수 있는 거라면 할게. 하기 싫은 일이 있냐고? 굳이 말하자면, 나쁘지 않은 사람을 죽이는 일 같은 건 안 시켰으면 좋겠네. 응. 다른 건 딱히 없어.",
+        "cn": "有什么需要我做的事都请吩咐我，只要是我能做到的。有没有不情愿做的事？非要说的话请尽量不要让我去杀害无辜的人。嗯，我没有其他补充。"
+      },
+      "asset": "char_4234_pedro/CN_001"
+    },
+    {
+      "id": "char_4234_pedro_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "At the group I used to work for, the people in charge always had us call them 'Commander,' 'Officer,' 'Captain,' or 'Sir.' If you would like, I can do the same. That is not necessary here? I see.",
+        "jp": "以前僕がいた組織で命令を出してた人たちは、絶対に「指揮官」とか「長官」、「隊長」、それに「貴殿」みたいな呼び方をしろって決めてた。もし君が望むなら同じようにするけど。そういうルールはないの？そっか、分かった。",
+        "kr": "예전에 내가 있던 조직에서 명령을 내리던 사람들은, 무조건 '지휘관'이나 '장관', '대장', 그리고 '귀하' 같은 호칭으로 부르라고 했었어. 만약 네가 원한다면 똑같이 할 테지만. 그런 규칙은 없어? 그렇구나. 알았어.",
+        "cn": "之前我所在的组织里那些发号施令的人，都会要求必须在称呼他们时使用“指挥官”“长官”“队长”“您”之类的词。如果你希望的话我也会照做。没有这类规定吗？我明白了。"
+      },
+      "asset": "char_4234_pedro/CN_002"
+    },
+    {
+      "id": "char_4234_pedro_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "This clerical work requires handwriting, so I ask you to please reconsider. My handwriting is… well, I've tried practicing, but this is as good as it gets. You see, there's no guarantee that putting in the time can make you better than anyone else.",
+        "jp": "これ系の手書きしないといけない書類仕事さ、もう一度考え直してくれたら嬉しいな。僕の字って……練習してみたこともあるんだけど、結果はこんなんだし。ほらね、時間さえかければ必ず他の人より上手くできるようになるってわけじゃないんだよ。",
+        "kr": "이렇게 손으로 직접 써야 하는 서류 작업 말인데, 다시 한번 생각해 주면 좋겠어. 내 글씨는…… 연습해 본 적도 있긴 한데, 결과가 이 모양이거든. 이거 봐, 시간을 들인다고 반드시 다른 사람보다 잘하게 되는 건 아니라고.",
+        "cn": "这些需要我手写的文书工作，还是请你再考虑一下，我写的字嘛……我也试过练字，但成果就是现在这样。你看，没有只要愿意花时间就一定能做得比别人好的道理。"
+      },
+      "asset": "char_4234_pedro/CN_003"
+    },
+    {
+      "id": "char_4234_pedro_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "I have no reason to refuse cooperation with the Sarkaz lady in the Medical Department and her research, although I don't see much value in studying my inability to grow. Many children in Bolívar die before they are grown. The only difference for me is that I am still alive.",
+        "jp": "例の医療部のサルカズがやってる研究に協力してもいいよ、断る理由もないし。大人になれないことに研究の価値があるとは思えないけどさ。ボリバルでは大人になる前に死んでった子供がたくさんいるし、僕はただ、まだ生きてるってだけだから。",
+        "kr": "그 의료부의 살카즈가 하고 있는 연구에 협력해도 상관없어. 거절할 이유도 없고. 어른이 못 되는 게 연구 가치가 있다고는 생각하지 않지만 말이야. 볼리바르에는 어른이 되기도 전에 죽은 아이들이 잔뜩 있고, 나는 그냥, 아직 살아있을 뿐이니까.",
+        "cn": "我没有理由拒绝配合医疗部那位萨卡兹的研究，虽然我不觉得无法长大这件事有什么研究价值。在玻利瓦尔没能长大成人就离世的孩子有很多，而我只是还活着而已。"
+      },
+      "asset": "char_4234_pedro/CN_004"
+    },
+    {
+      "id": "char_4234_pedro_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "I've lost count of how many people, in their final moments, asked me to live for them, to see for them a future with no more need of sacrifice. I couldn't say no, but all I have seen is ever more faces asking the same thing of me. One after another, after another.",
+        "jp": "死ぬ間際に、もう誰も犠牲にならなくていい未来を自分の代わりに見届けてくれって頼んでくる人がどれだけいたか、もう覚え切れないよ。断れはしないけど、僕が目にしたのは、同じことを頼んでくる人だけだった。次から次にね。",
+        "kr": "죽기 직전에, 더는 아무도 희생되지 않아도 되는 미래를 자기 대신 지켜봐 달라고 부탁한 사람이 얼마나 있었는지, 이제는 다 기억나지도 않아. 거절하진 않았지만, 내가 본 건 같은 걸 부탁하는 사람들뿐이었어. 한 사람 가면 또 한 사람, 끝도 없이 말이지.",
+        "cn": "我已经记不清，有多少人在最后一刻来临之前，要我替他们去看那个不再需要更多人为之牺牲的未来，我没有办法拒绝。可我能看到的只有下一个对我这么说的人，一个接一个。"
+      },
+      "asset": "char_4234_pedro/CN_005"
+    },
+    {
+      "id": "char_4234_pedro_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "My reason for coming to Rhodes Island? You won't like it. To be honest, I don't get why anyone would give their lives for their pursuits, so all I can do is mimic them, in an effort to understand. In any case, I don't really have any goals to pursue. I just… don't want to die.",
+        "jp": "ロドスに来た理由？聞いても面白くないよ。正直に言うとさ、何かを追い求めて命を捨てる人のことが、僕には全然理解できないんだ。だから、真似したら分かるかなと思って。死にたくないってこと以外、どうせ実現したい夢とかがあるわけでもないし。",
+        "kr": "로도스 아일랜드에 온 이유? 들어봤자 재미없을걸. 솔직히 말하면, 무언가를 추구하며 목숨을 버리는 사람을 난 전혀 이해할 수 없거든. 그래서, 흉내 내다 보면 알 수 있을까 싶어서. 죽고 싶지 않다는 것 말고는, 어차피 이루고 싶은 꿈 같은 게 있는 것도 아니고.",
+        "cn": "来到罗德岛的原因？你不会喜欢听的。说实话，我不能理解任何一个为了某样追求而舍弃生命的人，所以我只能做一些模仿来尝试理解他们。反正除了不想死以外，我也没有什么想要追求的目标。"
+      },
+      "asset": "char_4234_pedro/CN_006"
+    },
+    {
+      "id": "char_4234_pedro_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "I've heard that fairy tale. But you see, I can't fly, nor do I really wish to avoid growing up, and I certainly wouldn't ever 'thin out' any friends who are about to grow up. Hm? That's not quite right? I seem to remember there being a part like that… Have I gotten it wrong after all this time?",
+        "jp": "そのおとぎ話なら聞いたことあるよ。でもほら、僕は空なんて飛べないし、大人になりたくないわけでもない。それに、大人になりそうな仲間を「処分」したりもしないよ。え？話が違う？そういうくだりがあった気がするんだけど。昔すぎて間違えて覚えちゃってたかな……",
+        "kr": "그 동화라면 들어본 적 있어. 근데 봐봐, 난 하늘도 못 날고, 어른이 되기 싫은 것도 아니야. 게다가, 어른이 될 것 같은 동료를 '처분'하지도 않고. 어? 이야기가 다르다고? 그런 대목이 있었던 것 같은데. 너무 옛날이라 잘못 기억하고 있었나……",
+        "cn": "我听过那个童话故事。但你看，我不会飞，也没有不要长大的想法，更不会“处理”掉即将长大的同伴们。嗯？不太对吗？我印象里好像是有这样一段，是隔了太久记错了吗……"
+      },
+      "asset": "char_4234_pedro/CN_007"
+    },
+    {
+      "id": "char_4234_pedro_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Please don't treat me like a child… If given the choice, there's nothing wrong with liking churrasco and soda pop, yes? Rather than call the children picky eaters, we should say adults always feel entitled to declare them as such.",
+        "jp": "僕を子供扱いしないでよ……選んでいいなら、焼肉とソーダばっかりとっても普通でしょ。子供は好き嫌いが多いって言うよりか、みんな子供を相手にすると、自分に好き嫌いを指摘する資格があるって思いがちなのが正しいよね。",
+        "kr": "날 어린애 취급하지 마…… 선택할 수 있다면, 고기구이랑 탄산음료만 고르는 것도 평범하잖아. 어린애가 편식이 심하다기보단, 다들 어린애를 상대할 때면 자기한테 편식을 지적할 자격이 있다고 생각하기 쉽다는 게 맞겠지.",
+        "cn": "请不要把我当小孩子看待……既然有得选，那偏爱烤肉和汽水也很正常吧。与其说小孩子喜欢挑食，不如说大家在面对小孩子时总会觉得自己有资格说对方挑食。"
+      },
+      "asset": "char_4234_pedro/CN_008"
+    },
+    {
+      "id": "char_4234_pedro_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "My life lately feels… a little too peaceful. Too happy, maybe. No, I'm not saying that's a bad thing. It's just… I don't know. If I start to settle into this, would that be a betrayal to the sacrificed? A way of letting them down?",
+        "jp": "最近の暮らしは、ちょっと平和ぼけしてるし、楽しすぎてる気がする。ううん、それが悪いって言ってるわけじゃないんだけど、ただ……僕にもうまく言えない。もし今の状況に満足しちゃったら、それは誰かの期待を無下にしたり、裏切ることになるのかな？",
+        "kr": "요즘 생활은 좀 평화에 취해 있기도 하고, 많이 즐거운 것 같다는 느낌이 들어. 아니, 그게 나쁘다는 건 아닌데, 그냥…… 나도 잘 말 못 하겠네. 만약 지금 상황에 만족해 버린다면, 그건 누군가의 기대를 저버리거나 배신하는 게 되는 걸까?",
+        "cn": "我最近的生活好像有点太安心，也太开心了。不，我不是说这有什么不好的，只是……我也不知道。如果我开始变得安于现状，这会是对一些人的辜负和背叛吗？"
+      },
+      "asset": "char_4234_pedro/CN_009"
+    },
+    {
+      "id": "char_4234_pedro_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "Don't worry. I'm not tired yet. If you need to sleep, please go ahead.",
+        "jp": "気にしないで、僕はまだ眠くないから。疲れてるなら先に休んでいいよ。",
+        "kr": "신경 쓰지 마. 난 아직 안 졸리니까. 피곤하면 먼저 쉬어도 돼.",
+        "cn": "别在意，我还不困，你累的话就先休息吧。"
+      },
+      "asset": "char_4234_pedro/CN_010"
+    },
+    {
+      "id": "char_4234_pedro_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "My code name is Pedro. Today is the day I formally become a Rhodes Island operator. I'll familiarize myself with your company's affairs right away. I hope we work well together, yes.",
+        "jp": "本日より正式にロドスのオペレーターを務めさせていただきます。コードネームはペドロといいます。いち早く業務に慣れるように努力しますので、これからどうぞよろしくお願いします。",
+        "kr": "오늘부터 정식으로 로도스 아일랜드의 오퍼레이터로 일하게 되었습니다. 코드네임은 페드로라고 합니다. 빠르게 업무에 적응하도록 노력할 테니, 앞으로 잘 부탁드립니다.",
+        "cn": "代号是佩德洛，今天起正式成为罗德岛的干员。我会尽快熟悉贵司的业务，希望我们合作愉快，嗯。"
+      },
+      "asset": "char_4234_pedro/CN_011"
+    },
+    {
+      "id": "char_4234_pedro_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Nothing I've done before… could be called real tactics. Not like this.",
+        "jp": "これに比べたら、僕が今まで実行してきたものなんて、戦術とは呼べないね。",
+        "kr": "이거에 비하면, 내가 지금까지 했던 건 전술이라고 부를 수도 없겠네.",
+        "cn": "跟这些比起来，以前我执行过的那些根本不能叫战术呢。"
+      },
+      "asset": "char_4234_pedro/CN_012"
+    },
+    {
+      "id": "char_4234_pedro_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "It seems you are satisfied with my performance. I'm glad.",
+        "jp": "どうやら僕の働きに満足してくれてるみたいだね？すごく嬉しいな。",
+        "kr": "아무래도 내 활약에 만족하고 있는 것 같네? 정말 기뻐.",
+        "cn": "看来你对我的表现还算满意？我很开心。"
+      },
+      "asset": "char_4234_pedro/CN_013"
+    },
+    {
+      "id": "char_4234_pedro_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "Me? Are you sure? Oh, I'm just a little excited. It's strange to me. You know, those generals never saw the value in the children. We were just… expendable.",
+        "jp": "僕が？本当にいいの？えっと、久しぶりにちょっと興奮してるだけ。知ってると思うけど、あの将軍たちが子供を価値のあるものとして扱うわけないからね。",
+        "kr": "내가? 정말 괜찮아? 아, 오랜만에 좀 흥분했을 뿐이야. 너도 알겠지만, 그 장군들이 어린애를 가치 있는 걸로 취급할 리는 없으니까.",
+        "cn": "我吗？真的没问题吗？啊，我只是难得有些兴奋。你也知道，那些将军当然不会把小孩子当成什么有价值的资源。"
+      },
+      "asset": "char_4234_pedro/CN_014"
+    },
+    {
+      "id": "char_4234_pedro_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "I'll give everything to make this operation work.",
+        "jp": "今回の作戦計画の実行に全力を尽くすよ。",
+        "kr": "이번 작전 계획 실행에 전력을 다할게.",
+        "cn": "我会全力配合此次战术执行。"
+      },
+      "asset": "char_4234_pedro/CN_017"
+    },
+    {
+      "id": "char_4234_pedro_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "I've received the tactical forecast. What should I do next?",
+        "jp": "戦況予測と戦術を受け取ったよ。次の指示をちょうだい。",
+        "kr": "전황 예측과 전술은 전달받았어. 다음 지시를 내려줘.",
+        "cn": "我已收到战术预测，请给我下一步的指示。"
+      },
+      "asset": "char_4234_pedro/CN_018"
+    },
+    {
+      "id": "char_4234_pedro_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "We will all come back alive.",
+        "jp": "僕たちはみんな、生きて帰るんだ。",
+        "kr": "우리는 모두 살아서 돌아올 거야.",
+        "cn": "我们都会活着回来的。"
+      },
+      "asset": "char_4234_pedro/CN_019"
+    },
+    {
+      "id": "char_4234_pedro_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "The enemy deployment matches the forecast. Proceeding with the planned operation.",
+        "jp": "敵の配置は予想と同じだね。プラン通り戦術を実行するよ。",
+        "kr": "적 배치는 예상대로네. 계획대로 전술을 실행할게.",
+        "cn": "敌方的部署与预测相符，按原定计划执行我方战术。"
+      },
+      "asset": "char_4234_pedro/CN_020"
+    },
+    {
+      "id": "char_4234_pedro_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "Understood.",
+        "jp": "指示了解。",
+        "kr": "지시 확인.",
+        "cn": "我已了解。"
+      },
+      "asset": "char_4234_pedro/CN_021"
+    },
+    {
+      "id": "char_4234_pedro_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "Executing.",
+        "jp": "実行する。",
+        "kr": "실행할게.",
+        "cn": "我将执行。"
+      },
+      "asset": "char_4234_pedro/CN_022"
+    },
+    {
+      "id": "char_4234_pedro_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "En route.",
+        "jp": "移動開始。",
+        "kr": "이동 개시.",
+        "cn": "我将前往。"
+      },
+      "asset": "char_4234_pedro/CN_023"
+    },
+    {
+      "id": "char_4234_pedro_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "I'm in position. What's next?",
+        "jp": "到着した。次の指示を待ってるよ。",
+        "kr": "도착했어. 다음 지시를 기다릴게.",
+        "cn": "我已经抵达，等候下一个指令。"
+      },
+      "asset": "char_4234_pedro/CN_024"
+    },
+    {
+      "id": "char_4234_pedro_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "Drop your weapon.",
+        "jp": "武器を置いて。",
+        "kr": "무기 내려놔.",
+        "cn": "放下你的武器。"
+      },
+      "asset": "char_4234_pedro/CN_025"
+    },
+    {
+      "id": "char_4234_pedro_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "Stop resisting.",
+        "jp": "抵抗をやめた方がいいよ。",
+        "kr": "저항은 그만두는 게 좋을 거야.",
+        "cn": "停止你的抵抗。"
+      },
+      "asset": "char_4234_pedro/CN_026"
+    },
+    {
+      "id": "char_4234_pedro_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "Laying covering fire.",
+        "jp": "援護射撃をするよ。",
+        "kr": "엄호 사격 할게.",
+        "cn": "执行掩护射击。"
+      },
+      "asset": "char_4234_pedro/CN_027"
+    },
+    {
+      "id": "char_4234_pedro_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "We'll make it back. All of us.",
+        "jp": "僕たちはみんな生き残るんだ。",
+        "kr": "우리는 모두 살아남을 거야.",
+        "cn": "我们都会活下来的。"
+      },
+      "asset": "char_4234_pedro/CN_028"
+    },
+    {
+      "id": "char_4234_pedro_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "You ended this crisis at a minimal cost… Obrigado.",
+        "jp": "一番少ない犠牲で、この災難を終わらせてくれたんだね……ありがとう。",
+        "kr": "가장 적은 희생으로 이 재난을 끝내줬구나…… 고마워.",
+        "cn": "你用最小的代价结束了这场灾难……谢谢你。"
+      },
+      "asset": "char_4234_pedro/CN_029"
+    },
+    {
+      "id": "char_4234_pedro_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "We won. We prevented a number of innocent deaths, didn't we?",
+        "jp": "僕たちの勝ちだ。更に多くの罪のない人が殺されるのを防げた、そうだよね？",
+        "kr": "우리의 승리야. 더 많은 죄 없는 사람들이 죽는 걸 막았어, 그렇지?",
+        "cn": "我们胜利了。我们阻止了更多无辜的人被杀死，对吧。"
+      },
+      "asset": "char_4234_pedro/CN_030"
+    },
+    {
+      "id": "char_4234_pedro_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "You put a stop to any further strikes. I only hope our enemies don't bring more suffering or death elsewhere…",
+        "jp": "これ以上ダメージを受けるのを食い止められたね。敵が他の場所に苦しみと死をばら撒いてないといいな……",
+        "kr": "이 이상 피해를 입는 건 막아냈네. 적들이 다른 곳에 고통과 죽음을 퍼뜨리지 않으면 좋겠는데……",
+        "cn": "你遏止了进一步的打击，但愿我们的敌人不会给别处带去更多痛苦与死亡……"
+      },
+      "asset": "char_4234_pedro/CN_031"
+    },
+    {
+      "id": "char_4234_pedro_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "Don't feel bad. We are all alive. That's what matters most.",
+        "jp": "悲しまないで。僕たちはまだ生きてる。それが何よりも大事なことだよ。",
+        "kr": "슬퍼하지 마. 우리는 아직 살아 있어. 그게 무엇보다 중요한 거야.",
+        "cn": "别难过，我们都还活着，这比什么都要紧。"
+      },
+      "asset": "char_4234_pedro/CN_032"
+    },
+    {
+      "id": "char_4234_pedro_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "I can go anywhere. Your call.",
+        "jp": "どこでもいいよ。君が決めて。",
+        "kr": "어디든 괜찮아. 네가 정해.",
+        "cn": "要我去哪里都行，你说了算。"
+      },
+      "asset": "char_4234_pedro/CN_033"
+    },
+    {
+      "id": "char_4234_pedro_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "Ahh… Please don't. That tickles.",
+        "jp": "ん？やめてって、くすぐったいよ。",
+        "kr": "응? 하지 말라니까, 간지러워.",
+        "cn": "唔嗯？别这样，我怕痒。"
+      },
+      "asset": "char_4234_pedro/CN_034"
+    },
+    {
+      "id": "char_4234_pedro_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "Don't treat me like a kid… *sigh* Never mind.",
+        "jp": "子供扱いしないでってば……はぁ、もう好きにしていいよ。",
+        "kr": "어린애 취급하지 말라니까…… 하아, 마음대로 해.",
+        "cn": "别把我当小孩子……唉，随便你吧。"
+      },
+      "asset": "char_4234_pedro/CN_036"
+    },
+    {
+      "id": "char_4234_pedro_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_4234_pedro/CN_037"
+    },
+    {
+      "id": "char_4234_pedro_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "That's another year. There was a time when I couldn't tell one year from another—couldn't see what made any of them different… But this year, I saw things I want to remember. Truly want to. I hope I won't forget them too soon.",
+        "jp": "また一年過ぎたね。昔は、今年とか去年とか、もっと前の年もだけど、一体何が違うのか、よく分からなかった……でもここ一年は、記憶に残るような新しいものをいくつも目にしてきたから、なんだか嬉しいよ。少しでも長く覚えてられるといいんだけど。",
+        "kr": "또 한 해가 지나갔네. 예전에는 올해나 작년이나, 또 훨씬 전의 해도 대체 뭐가 다른 건지 잘 몰랐어…… 하지만, 이 일 년 동안은 기억에 남을 만한 새로운 것들을 꽤 많이 봤으니까, 왠지 기뻐. 조금이라도 오래 기억할 수 있으면 좋겠는데.",
+        "cn": "又过了一年。以前我会有点分不清今年和去年，还有再之前的每一年，它们之间到底有什么区别……但这一年我确实见到了一些值得被记住的新东西，真好。希望我不会太快忘记它们。"
+      },
+      "asset": "char_4234_pedro/CN_038"
+    },
+    {
+      "id": "char_4234_pedro_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "Olá, you're back. That's all that matters.",
+        "jp": "帰ってきてくれたんだね。それは何よりだよ。",
+        "kr": "돌아왔구나. 그게 무엇보다 다행이야.",
+        "cn": "你回来了，这比什么都好。"
+      },
+      "asset": "char_4234_pedro/CN_042"
+    },
+    {
+      "id": "char_4234_pedro_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "Today is your birthday, yes? You didn't tell me—you're right. I saw everyone giving you gifts last year, so I noted it in my terminal. Anyway, happy birthday. Enjoy the gift.",
+        "jp": "今日は君の誕生日だよね。うん、教えてもらったことはないよ、覚え違いじゃない。去年みんなが君にプレゼントを贈ってるのを見て、端末のカレンダーにメモしておいただけ。とにかく、誕生日おめでとう。プレゼント、受け取って。",
+        "kr": "오늘은 네 생일이지. 응, 나한테 알려준 적은 없어. 잘못 기억한 거 아니야. 작년에 다들 너한테 선물 주는 걸 보고 단말기 캘린더에 메모해 뒀을 뿐이거든. 아무튼, 생일 축하해. 선물, 받아 줘.",
+        "cn": "今天是你的生日吧。嗯，是没有跟我说过，你没记错。只是去年看到大家给你送礼物，我就在终端的日历上备注了一下。总之，生日快乐，礼物收好。"
+      },
+      "asset": "char_4234_pedro/CN_043"
+    },
+    {
+      "id": "char_4234_pedro_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "'…On this meaningful day, I hope you and I can look back on everything that we've gained and once again fulfill—' Hm? What's the matter? It's weird and I can stop? Alright, you caught me. I asked somebody to help me write this. I'm really not good at these things.",
+        "jp": "「……この意義深い日に、僕とドクターも過去の成果を振り返り、再び己の価値を実――」ん、どうしたの？変だからもう暗唱しなくていい？そっか、人に頼んで原稿を用意してもらったのがバレちゃったね。こういうの、本当に疎くてさ。",
+        "kr": "“……이 뜻깊은 날에, 나와 박사도 과거의 성과를 돌아보고, 다시 한번 자신의 가치를 실……” 어, 왜 그래? 이상하니까 이제 안 외워도 된다고? 그렇구나, 다른 사람한테 부탁해서 원고를 준비한 걸 들켜버렸네. 이런 건 진짜 서툴러서 말이지.",
+        "cn": "“……在这充满意义的日子，希望我和博士也能回顾过去的收获，再次实现自我的——”嗯，怎么了？很奇怪，不用背诵了？好吧，被你看出来我找人帮忙准备了稿子，我真的不太懂这个。"
+      },
+      "asset": "char_4234_pedro/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "João Vitor Mafra",
+      "global": "João Vitor Mafra"
+    },
+    "cn": {
+      "native": "杨泽泉",
+      "global": "Zequan Yang"
+    },
+    "jp": {
+      "native": "白石冬弥",
+      "global": "Toya Shiraishi"
+    },
+    "kr": {
+      "native": "강성우",
+      "global": "Kang Seong-woo"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}

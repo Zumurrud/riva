@@ -98,6 +98,20 @@
     "release_date": "2020-01-16"
   },
   {
+    "fullid": "char_1001_amiya2_sale#16",
+    "nameid": "amiya2-sale",
+    "numberid": "1001",
+    "name": {
+      "en": "Amiya SALE",
+      "jp": "アーミヤ SALE",
+      "kr": "아미야 SALE",
+      "cn": "阿米娅 SALE"
+    },
+    "nation": "rhodes",
+    "rating": 5,
+    "release_date": "2020-01-16"
+  },
+  {
     "fullid": "char_1011_lava2",
     "nameid": "lava2",
     "numberid": "1011",
@@ -5418,6 +5432,20 @@
     "release_date": "2026-10-14"
   },
   {
+    "fullid": "char_4229_aphris",
+    "nameid": "aphris",
+    "numberid": "4229",
+    "name": {
+      "en": "Aphrissa",
+      "jp": "アフリッサ",
+      "kr": "아프리사",
+      "cn": "谬因"
+    },
+    "nation": "columbia",
+    "rating": 6,
+    "release_date": null
+  },
+  {
     "fullid": "char_422_aurora",
     "nameid": "aurora",
     "numberid": "422",
@@ -5430,6 +5458,20 @@
     "nation": "kjerag",
     "rating": 5,
     "release_date": "2022-06-30"
+  },
+  {
+    "fullid": "char_4234_pedro",
+    "nameid": "pedro",
+    "numberid": "4234",
+    "name": {
+      "en": "Pedro",
+      "jp": "ペドロ",
+      "kr": "페드로",
+      "cn": "佩德洛"
+    },
+    "nation": "bolivar",
+    "rating": 5,
+    "release_date": null
   },
   {
     "fullid": "char_423_blemsh",

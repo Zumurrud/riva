@@ -1,0 +1,644 @@
+{
+  "charid": "char_1001_amiya2_sale#16",
+  "nameid": "amiya2-sale",
+  "names": {
+    "en": "Amiya SALE",
+    "jp": "アーミヤ SALE",
+    "kr": "아미야 SALE",
+    "cn": "阿米娅 SALE"
+  },
+  "voices": [
+    {
+      "id": "char_1001_amiya2_sale#16_CN_001",
+      "title": {
+        "en": "Appointed as Assistant",
+        "jp": "秘書任命",
+        "kr": "어시스턴트 임명",
+        "cn": "任命助理"
+      },
+      "text": {
+        "en": "Doctor, when you look up at the night sky, can you see those twinkling stars? Right now, I, too, am gazing upon them. The souls that I once saved have gathered and formed a galaxy. Now, they are guiding me on my way. Doctor, I hope I will find you before everything is destroyed.",
+        "jp": "ドクター、あなたが夜空を見上げた時、瞬く星々が見えるでしょうか？私も今、同じものを見ています。かつて私が救った魂たちが銀河となって、進むべき道を示してくれています。ドクター、全てが滅亡に至る前に、あなたを見つけられますように。",
+        "kr": "박사님, 밤하늘을 올려다봤을 때 반짝이는 별들이 보이시나요? 저도 지금 같은 것을 보고 있어요. 예전에 제가 구한 영혼들이 은하가 되어, 나아갈 길을 보여주고 있어요. 박사님, 모든 것이 멸망에 이르기 전에, 당신을 찾을 수 있기를.",
+        "cn": "博士，你仰望夜空时能看到那些闪烁的星星吗？我此刻也正抬头望向它们，那些我曾经救下的灵魂汇聚成了银河，为我指引着方向。博士，希望我能在一切都毁灭之前找到你。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_001"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_002",
+      "title": {
+        "en": "Talk 1",
+        "jp": "会話1",
+        "kr": "대화 1",
+        "cn": "交谈1"
+      },
+      "text": {
+        "en": "Perhaps you don't know who I am right now, but that's okay, Doctor. To me, we have met on hundreds of thousands of worlds. Each and every one of our times together began when you pulled me back from the verge of death. The future that I foresaw has yet to truly come, so we still have time to experience everything together.",
+        "jp": "今のあなたは私のことを何も知らないかもしれません。でも、大丈夫です、ドクター。私、私たちはもう幾千幾万の世界で出会ってきました。その全ての始まりは、あなたが私の手を引いて、死の淵から連れ戻してくれたことでした。私が垣間見た未来はまだ現実になってはいません。私たちにはまだ、一緒に未来を経験する時間があるのです。",
+        "kr": "지금의 박사님은 저에 대해 아무것도 모르실지도 몰라요. 그래도 괜찮아요, 박사님. 저희는 이미 수천수만의 세계에서 만났어요. 그 모든 것의 시작은, 박사님이 제 손을 잡고 죽음의 문턱에서 데려와 주신 거였죠. 제가 살짝 훔쳐봤던 미래는 아직 현실이 되지 않았어요. 저희에겐 아직, 함께 미래를 경험할 시간이 있어요.",
+        "cn": "现在你或许并不知道我是谁，没关系，博士，对我来说，我们已经在千千万万个世界相处过，每次的起点都是你将我从死亡边缘拉回。而我窥见的未来还没有真正发生，我们还有时间去一同经历。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_002"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_003",
+      "title": {
+        "en": "Talk 2",
+        "jp": "会話2",
+        "kr": "대화 2",
+        "cn": "交谈2"
+      },
+      "text": {
+        "en": "Originium has run rampant in its urge to coexist with life, and a countless number of the living have become living stones. Doctor, I've walked more timelines than you could fathom. I've seen the few fortunate survivors who broke free of Originium's torture because of you. I think… you are our last hope. You will lead us in a completely new direction.",
+        "jp": "源石が暴走し、生命と共生を始めています。無数の命が生ける石へと変わってしまいました。ドクター、私は数えきれないほどの世界線を旅して、あなたがいたからこそ源石による苦しみから解き放たれた人々を見てきました。私は、ドクターこそが、私たちの最後の希望なのだと、私たちを新しい道へと導くことができると信じています。",
+        "kr": "오리지늄이 폭주하면서, 생명과 공생하기 시작했어요. 수많은 생명이 살아있는 돌로 변해버렸죠. 박사님, 저는 셀 수 없이 많은 세계선을 여행하며, 박사님 덕분에 오리지늄이 가져온 고통에서 해방된 사람들을 봤어요. 저는 박사님이야말로 저희의 마지막 희망이라고, 저희를 새로운 길로 이끌어주실 수 있는 분이라고 믿어요.",
+        "cn": "源石正失控地与生命共生，无数生灵变成了活着的石头。博士，我已经走过无数条时间线，看到那些幸存的人因你而摆脱源石的折磨，我想，你是我们最后的希望，你能引导我们找到全新的方向。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_003"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_004",
+      "title": {
+        "en": "Talk 3",
+        "jp": "会話3",
+        "kr": "대화 3",
+        "cn": "交谈3"
+      },
+      "text": {
+        "en": "I'm angry that the end of all things can be determined so easily, and I can't bring myself to accept that similar things happen all the time. As these emotions surge within my heart, they turn into the Wrathful Cerulean Flame in my hand. Until the flames of rage are finally quelled, I will press on with the quest to end all of this.",
+        "jp": "あらゆるもの行く末がこうも容易く決められてしまうことに憤りを感じます。そして、同じようなことが絶えず繰り返されている現状を何もせず受け入れたくもありません。こうした感情が胸の中で渦巻き、青き怒りの炎を纏ったこの剣と化しています。この怒りの炎が消えるまで、私は決して破滅を止めることを諦めません。",
+        "kr": "모든 것의 결말이 이토록 쉽게 정해져 버린다는 사실에 분노를 느껴요. 그리고 같은 일이 끊임없이 반복되는 지금 상황을 아무것도 하지 않은 채 받아들이고 싶지도 않아요. 그런 감정들이 가슴속에서 소용돌이치더니, 푸른 분노의 불꽃을 두른 이 검으로 변했어요. 이 분노의 불꽃이 꺼질 때까지, 저는 파멸을 막는 것을 절대로 포기하지 않을 거예요.",
+        "cn": "我愤怒于万物的结局就这样轻易被决定，也不甘于类似的事时时都在发生，这些情绪在我胸口涌动，它们化成我手中这柄缠绕着青色怒火的剑。在怒火熄灭之前，我不会放弃阻止这一切。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_004"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_005",
+      "title": {
+        "en": "Talk after Promotion 1",
+        "jp": "昇進後会話1",
+        "kr": "1차 정예화 후 대화",
+        "cn": "晋升后交谈1"
+      },
+      "text": {
+        "en": "Once, at the very last second before a world was engulfed, I saw in the intense flames lovers embracing each other, a mother beast licking its cub's forehead, and plants blossoming as radiantly as ever. Even if we are fated to destruction, I don't want those beautiful memories to be robbed of the chance to exist before they are even born.",
+        "jp": "かつて、とある星が飲み込まれる最後の瞬間に、炎の中で愛する者と抱き合う人々を、仔の額を舐める獣の親を、花を咲かせる植物を見たことがあります。だから、たとえ結末が破滅だと決まっていたとしても、こうした美しい記憶が、生まれもしないうちにその可能性を消されてほしくないんです。",
+        "kr": "예전에 어떤 별이 삼켜지는 마지막 순간에, 불 속에서 사랑하는 이를 껴안고 있는 사람들을, 새끼의 이마를 핥아주는 어미 짐승을, 꽃을 피우는 식물을 본 적이 있어요. 그러니까, 설령 결말이 파멸이라고 정해져 있다고 해도, 그런 아름다운 기억들이 생겨나기도 전에 그 가능성마저 지워지지 않았으면 해요.",
+        "cn": "我曾在一个星球被吞噬的最后一秒，看到相爱之人在烈焰中相拥，母兽舔舐幼兽的额头，植物绽放花朵。所以，哪怕结局注定是毁灭，我也不希望，那些美好的记忆还没诞生就被扼杀了存在的可能。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_005"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_006",
+      "title": {
+        "en": "Talk after Promotion 2",
+        "jp": "昇進後会話2",
+        "kr": "2차 정예화 후 대화",
+        "cn": "晋升后交谈2"
+      },
+      "text": {
+        "en": "Among the countless timelines I can see, will we reach that most perfect ending? Will it be a Terra in which all find happiness? The moment I started to ponder this, Civilight Eterna ceased to be a crown. Doctor, I hope to find you in this vast universe. And so, it began carrying me forward.",
+        "jp": "私が見てきた無数の世界線の中にあったあの完璧な結末、私たちはそこにたどり着けるのでしょうか？そのテラでは、人々は幸せを得られるのでしょうか？そう考えた時、「文明の存続」はもはや王冠ではなくなりました。ドクター、私はこの宇宙であなたを見つけたいです。だからこれは、私を乗せて進み始めたのです。",
+        "kr": "제가 본 수많은 세계선 중에 있던 완벽한 결말, 저희는 거기까지 도달할 수 있을까요? 그 테라에서는 사람들이 행복을 얻을 수 있을까요? 그렇게 생각했을 때, '문명의 존속'은 더 이상 왕관이 아니게 되었어요. 박사님, 저는 이 우주에서 박사님을 찾아내고 싶어요. 그래서 이건 저를 태우고 나아가기 시작한 거예요.",
+        "cn": "在我所见的千万时间线中，我们能达成最完满的那个结局吗？那会是个令人感到幸福的泰拉吗？当我想到这些，“文明的存续”已不再是顶王冠。博士，我想在宇宙中找到你，于是它开始载着我前行。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_006"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_007",
+      "title": {
+        "en": "Talk after Trust Increase 1",
+        "jp": "信頼上昇後会話1",
+        "kr": "신뢰도 상승 후 대화 1",
+        "cn": "信赖提升后交谈1"
+      },
+      "text": {
+        "en": "Doctor, please tell me. What did those who travel with you gather to laugh about today? Did the rays of the morning sun feel warm when they shone upon your cheeks? How were the cries of the sandbeasts in Rim Billiton? I'm tired, Doctor. Please describe to me all the things that I cannot feel or experience for myself.",
+        "jp": "ドクター、どうか教えてください。今あなたと共にいる人たちはどんな理由で集まり、笑い合っているのですか？顔に降り注ぐ朝日の光は暖かいですか？レム・ビリトンのサンドビーストの鳴き声はどんなものだったでしょう？私は、少し疲れてしまいました。今の私に感じることのできないそれらのことを、話していただけませんか、ドクター。",
+        "kr": "박사님, 가르쳐 주세요. 지금 박사님과 동행하는 사람들은 어떤 이유로 모여서 함께 웃고 있나요? 얼굴에 쏟아지는 아침 햇살은 따뜻한가요? 림 빌리턴의 샌드비스트 울음소리는 어떤 것이었나요? 저는 조금 지쳐버렸어요. 지금의 제가 느낄 수 없는 그런 것들을, 얘기해 주시지 않겠어요, 박사님?",
+        "cn": "博士，请告诉我，与你同行的人今天因为什么聚在一起欢笑？清晨的阳光洒在脸上是温暖的吗？雷姆必拓那些沙地兽的叫声是什么样的？我有些累了，博士，请向我描述那些我现在无法感受的事物吧。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_007"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_008",
+      "title": {
+        "en": "Talk after Trust Increase 2",
+        "jp": "信頼上昇後会話2",
+        "kr": "신뢰도 상승 후 대화 2",
+        "cn": "信赖提升后交谈2"
+      },
+      "text": {
+        "en": "Phew. That was close, Doctor. I just passed by a black hole. My consciousness was almost warped by its gravity. I thought it would swallow time, space, all my senses, and even my memories. Fortunately, it didn't. I still remember I have to find you.",
+        "jp": "ふぅ、危ないところでした。さっきブラックホールのすぐそばを通って、その重圧で意識が歪みそうになりました。時間や空間、それに私のあらゆる感覚や記憶まで、飲み込まれてしまうかと思いましたが、なんとか躱せてよかったです。ドクター、今も、あなたを見つけたいという目的を覚えています。",
+        "kr": "후우, 위험했네요. 조금 전에 블랙홀 바로 옆을 지나왔는데, 그 중압 때문에 의식이 일그러질 뻔했어요. 시간과 공간, 그리고 제 모든 감각과 기억마저 삼켜져 버리나 싶었지만, 어떻게든 피할 수 있어서 다행이에요. 박사님, 저는 지금도 당신을 찾아내겠다는 목적을 기억하고 있어요.",
+        "cn": "呼，博士，好险，刚刚与黑洞擦身而过，我差点被它的重压扭曲了意识。我本以为它会吞噬掉时间、空间、我的一切感官甚至我的记忆，好在没有，现在我仍记得要去寻找你。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_008"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_009",
+      "title": {
+        "en": "Talk after Trust Increase 3",
+        "jp": "信頼上昇後会話3",
+        "kr": "신뢰도 상승 후 대화 3",
+        "cn": "信赖提升后交谈3"
+      },
+      "text": {
+        "en": "Once, a fragment of memory from among the stars surged into my mind. I took your hand and pulled you out of the Sarcophagus, a herd of burdenbeasts ran down a shoal carrying us on their backs, and you told me all those stories in the wilderness… Doctor, I know. You are the person most important to me and the one I trust the most.",
+        "jp": "星系の狭間の記憶の欠片が、脳裏に流れ込んできたことがあります。あなたの手を取って石棺から出たこと、駄獣の群れに乗って浅瀬を駆け抜けたこと、荒野であなたが聞かせてくれた物語の数々……ドクター、分かっています。あなたは私にとって一番大切で、一番信頼できる人です。",
+        "kr": "은하계 틈새에 있던 기억의 조각이 머릿속에 흘러 들어온 적이 있어요. 박사님의 손을 잡고 석관에서 나온 일, 버든비스트 무리를 타고 얕은 여울 위를 달린 일, 황야에서 박사님이 들려준 수많은 얘기…… 박사님, 알고 있어요. 박사님은 제게 가장 소중하고, 가장 믿을 수 있는 사람이에요.",
+        "cn": "曾有星系之间的记忆碎片涌入我的脑海，我拉着你的手走出石棺，一群驮兽载着我们在浅滩上狂奔，你在荒原上为我讲述那些故事……博士，我知道，你是我最重要，也最信任的那个人。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_009"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_010",
+      "title": {
+        "en": "Idle",
+        "jp": "放置",
+        "kr": "방치",
+        "cn": "闲置"
+      },
+      "text": {
+        "en": "In certain places here, I can touch even time itself. I can see… you pulling me out of the rubble and asking me my name. You told me… you were never going to let go of that hand.",
+        "jp": "ここの一部の場所では、私は時間に触れることすらもできるんです。見えます……ドクターが瓦礫の中から私を救い出し、名前を尋ね、「しっかり握って」と、「自分は決して手を放しはしない」と言ってくれたことが……",
+        "kr": "이곳의 일부 장소에서, 저는 시간에 닿는 것까지도 가능해요. 보여요…… 박사님이 잔해 속에서 저를 구해내고, 제 이름을 묻고, “꽉 잡아”라고, “나는 절대로 손을 놓지 않아”라고 말해 주셨던 게……",
+        "cn": "在这里的某些地方，我甚至可以触碰时间，我看到……你将我从废墟中救出来，你问我叫什么名字，你说，拉紧你的手，你不会松开……"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_010"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_011",
+      "title": {
+        "en": "Onboard",
+        "jp": "入職会話",
+        "kr": "오퍼레이터 입사",
+        "cn": "干员报到"
+      },
+      "text": {
+        "en": "Doctor, you don't have to wait for me where you stand. Go forth. I will find you.",
+        "jp": "ドクター、そこに留まっていなくても大丈夫です。前に進み続けてください、私があなたを見つけますから。",
+        "kr": "박사님, 그곳에 머무르지 않으셔도 괜찮아요. 계속 앞으로 나아가세요. 제가 박사님을 찾아낼 테니까요.",
+        "cn": "博士，你不用在原地等我。继续前进吧，我会找到你。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_011"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_012",
+      "title": {
+        "en": "Watching Battle Record",
+        "jp": "経験値上昇",
+        "kr": "작전기록 학습",
+        "cn": "观看作战记录"
+      },
+      "text": {
+        "en": "Pff… I saw how in a certain timeline, you stood on the bank of a stream in Rim Billiton and you said you were going to wash a wild fruit for me, and then a metal crab in the water pinched your finger. You screamed so loud…",
+        "jp": "ふふっ。ある世界線で見たんです。レム・ビリトンの小川のそばで、ドクターが私に野に実っていた果物を洗ってくれようとした時、水の中にいたハガネガニに指を思いっきり挟まれて、痛いと大きな声を上げていたのを……",
+        "kr": "후훗. 어느 세계선에서 봤어요. 림 빌리턴의 작은 개울가에서, 박사님이 제게 야생 과일을 씻어주려고 하시다가, 물속에 있던 메탈 크랩에게 제대로 손가락을 집혀서 아프다고 큰 소리를 내시던 모습을……",
+        "cn": "噗，在某一条时间线里，我看到在雷姆必拓的溪流旁，博士你说要给我洗一个野果，结果被水里的磐蟹狠狠地夹了手指，痛得大叫……"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_012"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_013",
+      "title": {
+        "en": "Promotion 1",
+        "jp": "昇進Ⅰ",
+        "kr": "1차 정예화 (승진)",
+        "cn": "精英化晋升1"
+      },
+      "text": {
+        "en": "The cosmos streams by under my feet. It's just like what you told me before, Doctor. I'm going through the bridge between stars.",
+        "jp": "星々の奔流が足元を通り過ぎていきます。ドクター、以前あなたが話してくれたように、私は今「星々を跨ぐ一本橋」を渡っています。",
+        "kr": "별들의 격류가 발밑을 지나가고 있어요. 박사님, 예전에 얘기해 주셨던 것처럼, 저는 지금 '별들을 잇는 외나무다리'를 건너고 있어요.",
+        "cn": "星河在我的脚下奔流，博士，像你之前和我讲的那样，我正在通过“星星之间的独木桥”。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_013"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_014",
+      "title": {
+        "en": "Promotion 2",
+        "jp": "昇進Ⅱ",
+        "kr": "2차 정예화 (승진)",
+        "cn": "精英化晋升2"
+      },
+      "text": {
+        "en": "It seems we are on the same timeline now—In that moment, Doctor, were you by chance gazing up at the twin moons like me?",
+        "jp": "私たちはもう、同じ世界線にいるようです――ドクター、今この瞬間、あなたもちょうど私と同じように、空に浮かぶ双月を見上げたでしょうか？",
+        "kr": "저희는 이미 같은 세계선에 있는 것 같아요…… 박사님, 지금 이 순간 박사님도 저처럼 하늘에 떠 있는 쌍둥이 달을 올려다보셨을까요?",
+        "cn": "我们似乎已经身处同一条时间线——博士，在刚刚那一瞬间，你是否恰巧和我一样，望向了空中的双月？"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_014"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_017",
+      "title": {
+        "en": "Added to Squad",
+        "jp": "編成",
+        "kr": "팀 배치",
+        "cn": "编入队伍"
+      },
+      "text": {
+        "en": "The storm is caused by the planet's crystallization, and it's catching up to me. Doctor, I need to go faster.",
+        "jp": "星の源石化による嵐が追いついてきます。ドクター、急ぎましょう。",
+        "kr": "행성의 오리지늄화로 인한 폭풍이 쫓아오고 있어요. 박사님, 서두르죠.",
+        "cn": "星球源石化导致的风暴快要追上我了，博士，我需要再快一些。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_017"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_018",
+      "title": {
+        "en": "Appointed as Squad Leader",
+        "jp": "隊長任命",
+        "kr": "팀장 임명",
+        "cn": "任命队长"
+      },
+      "text": {
+        "en": "Don't worry, Doctor. I can do this.",
+        "jp": "心配しないでください、ドクター。ちゃんとできますから。",
+        "kr": "걱정하지 마세요, 박사님. 잘 해낼 수 있으니까요.",
+        "cn": "不用担心，博士，我做得到的。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_018"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_019",
+      "title": {
+        "en": "Depart",
+        "jp": "作戦準備",
+        "kr": "작전 출발",
+        "cn": "行动出发"
+      },
+      "text": {
+        "en": "By crossing this ring system, I just might make it to safer shores.",
+        "jp": "この惑星の環を越えれば、安全な場所へ辿り着けるかもしれません。",
+        "kr": "이 행성의 고리를 넘어가면, 안전한 장소에 도달할 수 있을지도 몰라요.",
+        "cn": "跨过这个行星环，或许我就能到达安全的彼岸。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_019"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_020",
+      "title": {
+        "en": "Begin Operation",
+        "jp": "戦闘開始",
+        "kr": "작전 개시",
+        "cn": "行动开始"
+      },
+      "text": {
+        "en": "Doctor, please continue to guide me forward.",
+        "jp": "ドクター、これからも私に進むべき道を示してください。",
+        "kr": "박사님, 앞으로도 제게 나아갈 길을 알려주세요.",
+        "cn": "博士，请继续为我指明前进的方向吧。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_020"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_021",
+      "title": {
+        "en": "Selecting Operator 1",
+        "jp": "選択時1",
+        "kr": "오퍼레이터 선택 1",
+        "cn": "选中干员1"
+      },
+      "text": {
+        "en": "The stardust brushes past my ears…",
+        "jp": "星々の欠片が、耳元を掠めていきます……",
+        "kr": "별들의 파편이 귓가를 스쳐 지나가요……",
+        "cn": "星辰的碎屑划过我的耳畔……"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_021"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_022",
+      "title": {
+        "en": "Selecting Operator 2",
+        "jp": "選択時2",
+        "kr": "오퍼레이터 선택 2",
+        "cn": "选中干员2"
+      },
+      "text": {
+        "en": "The afterglow of the explosion radiates before my eyes…",
+        "jp": "爆発の残光が、目の前で輝いています……",
+        "kr": "폭발의 잔광이 눈앞에서 빛나고 있어요……",
+        "cn": "爆裂的余晖在我眼前闪烁……"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_022"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_023",
+      "title": {
+        "en": "Deployment 1",
+        "jp": "配置1",
+        "kr": "배치 1",
+        "cn": "部署1"
+      },
+      "text": {
+        "en": "I will stop here for a moment.",
+        "jp": "ここで少し休みましょう。",
+        "kr": "여기서 조금 쉬죠.",
+        "cn": "暂时在这里落脚吧。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_023"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_024",
+      "title": {
+        "en": "Deployment 2",
+        "jp": "配置2",
+        "kr": "배치 2",
+        "cn": "部署2"
+      },
+      "text": {
+        "en": "The gravity gushes toward me like the tide.",
+        "jp": "重力が、波のように押し寄せてきます。",
+        "kr": "중력이 파도처럼 밀려오고 있어요.",
+        "cn": "引力像潮水一样向我涌来。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_024"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_025",
+      "title": {
+        "en": "In Battle 1",
+        "jp": "作戦中1",
+        "kr": "작전 중 1",
+        "cn": "作战中1"
+      },
+      "text": {
+        "en": "I won't let myself sleep in the deepest depths of time…!",
+        "jp": "このまま時の果てに沈むわけにはいきません……！",
+        "kr": "이대로 시간의 끝에 가라앉을 수는 없어요……!",
+        "cn": "我不会就此沉睡在时间的最深处……！"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_025"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_026",
+      "title": {
+        "en": "In Battle 2",
+        "jp": "作戦中2",
+        "kr": "작전 중 2",
+        "cn": "作战中2"
+      },
+      "text": {
+        "en": "No… I mustn't stop here… Not yet…",
+        "jp": "いけません、ここで立ち止まっては……",
+        "kr": "안 돼요, 여기서 멈춰 서면……",
+        "cn": "不行，我还不能在这里停下……"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_026"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_027",
+      "title": {
+        "en": "In Battle 3",
+        "jp": "作戦中3",
+        "kr": "작전 중 3",
+        "cn": "作战中3"
+      },
+      "text": {
+        "en": "The cerulean flames of rage will burn through all the obstacles ahead.",
+        "jp": "青き怒りの炎が、行く手を阻むものを焼き払います。",
+        "kr": "푸른 분노의 불꽃이, 앞길을 막는 것들을 태워버릴 거예요.",
+        "cn": "青色的怒火将焚尽前方的阻碍。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_027"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_028",
+      "title": {
+        "en": "In Battle 4",
+        "jp": "作戦中4",
+        "kr": "작전 중 4",
+        "cn": "作战中4"
+      },
+      "text": {
+        "en": "I will wade my way across this long, endless river.",
+        "jp": "この果てしない河を渡り切ってみせます。",
+        "kr": "이 끝없는 강을 건너가겠어요.",
+        "cn": "我会穿过这漫漫的长河。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_028"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_029",
+      "title": {
+        "en": "4-star Result",
+        "jp": "高難度作戦クリア",
+        "kr": "고난이도 작전 종료",
+        "cn": "完成高难行动"
+      },
+      "text": {
+        "en": "Phew, it looks like nothing will stand in the way of my search for you, Doctor.",
+        "jp": "ふぅ、どうやら、あなたと私の出会いを邪魔するものはなくなりましたね、ドクター。",
+        "kr": "후우. 아무래도, 박사님과 제 만남을 방해하는 게 사라진 것 같네요, 박사님.",
+        "cn": "呼，看来，再没有什么能够阻拦我去找你了，博士。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_029"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_030",
+      "title": {
+        "en": "3-star Result",
+        "jp": "★3で戦闘終了",
+        "kr": "3★ 작전 종료",
+        "cn": "3星结束行动"
+      },
+      "text": {
+        "en": "Doctor, look. All the glittering stars in the sky are celebrating for me.",
+        "jp": "ドクター、見てください。空の彼方で瞬く星々も、祝福してくれているようです。",
+        "kr": "박사님, 보세요. 하늘 너머 반짝이는 별들도 축복해 주고 있는 것 같아요.",
+        "cn": "博士，你看，天边闪烁的星星也在为我庆贺呢。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_030"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_031",
+      "title": {
+        "en": "Sub 3-star Result",
+        "jp": "★2以下戦闘終了",
+        "kr": "비 3★ 작전 종료",
+        "cn": "非3星结束行动"
+      },
+      "text": {
+        "en": "The currents of the storm almost caused me to drift into another galaxy. But luckily, I can still make my way forward.",
+        "jp": "嵐の渦の中で危うく別の星系へ飛ばされそうになりましたが、大丈夫です、まだ前に進めます。",
+        "kr": "폭풍의 소용돌이 속에서 하마터면 다른 은하계로 날아가 버릴 뻔했지만, 괜찮아요. 아직 나아갈 수 있어요.",
+        "cn": "风暴的涡流差点把我卷入另一个星系，还好，我仍然可以继续前进。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_031"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_032",
+      "title": {
+        "en": "Operation Failure",
+        "jp": "作戦失敗",
+        "kr": "작전 실패",
+        "cn": "行动失败"
+      },
+      "text": {
+        "en": "It's okay. I still have some strength left. I will… stand back up, and I will find you.",
+        "jp": "っ……！問題ありません。まだやれます。必ず……もう一度立ち上がって、あなたを見つけますから。",
+        "kr": "읏……! 문제없어요. 아직 할 수 있어요. 반드시…… 다시 한번 일어서서 박사님을 찾아낼 테니까요.",
+        "cn": "没关系，我还有力气，我一定能……再次站起来，我会找到你的。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_032"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_033",
+      "title": {
+        "en": "Assigned to Facility",
+        "jp": "基地配属",
+        "kr": "시설에 배치",
+        "cn": "进驻设施"
+      },
+      "text": {
+        "en": "I'll take a short break at the far side of this planet.",
+        "jp": "この星の裏側で、少しだけ休ませてください。",
+        "kr": "이 행성의 뒤편에서, 잠시 쉬게 해주세요.",
+        "cn": "让我在这个星球的背面，稍微地休息一下吧。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_033"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_034",
+      "title": {
+        "en": "Tap",
+        "jp": "タッチ1",
+        "kr": "터치",
+        "cn": "戳一下"
+      },
+      "text": {
+        "en": "If I wasn't so far from the land, I might just have mistaken that for you poking me from behind.",
+        "jp": "もしここが大地の外でなかったら、ドクターが背中をつついたのかと勘違いしてしまうところでした。",
+        "kr": "만약 이곳이 대지 바깥이 아니었다면, 박사님이 등을 쿡 찔렀나 하고 착각했을 거예요.",
+        "cn": "如果不是在大地之外，说不定我会以为是博士你在背后戳我呢。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_034"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_036",
+      "title": {
+        "en": "Trust Tap",
+        "jp": "信頼タッチ",
+        "kr": "신뢰도 터치",
+        "cn": "信赖触摸"
+      },
+      "text": {
+        "en": "Doctor, I see a nebula. It looks just like the sandbeasts of Rim Billiton.",
+        "jp": "ドクター、あそこに星雲が見えます。レム・ビリトンのサンドビーストにそっくりですね。",
+        "kr": "박사님, 저기 성운이 보여요. 림 빌리턴의 샌드비스트랑 똑 닮았네요.",
+        "cn": "博士，我看到了一团星云，它看起来很像雷姆必拓的沙地兽。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_036"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_037",
+      "title": {
+        "en": "Title",
+        "jp": "タイトルコール",
+        "kr": "타이틀",
+        "cn": "标题"
+      },
+      "text": {
+        "en": "Arknights.",
+        "jp": "アークナイツ。",
+        "kr": "명일방주.",
+        "cn": "明日方舟。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_037"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_038",
+      "title": {
+        "en": "New Year's blessing",
+        "jp": "新年",
+        "kr": "새해",
+        "cn": "新年祝福"
+      },
+      "text": {
+        "en": "I hope these words of blessing will reach you across time and space. Like every year before, Happy New Year, Doctor.",
+        "jp": "この祝福が、これまでと同じく、時間と空間を越えてあなたの元へ届きますように。明けましておめでとうございます、ドクター。",
+        "kr": "이 축복이, 지금까지 그랬듯 시간과 공간을 넘어 당신에게 닿기를. 새해 복 많이 받으세요, 박사님.",
+        "cn": "希望这句祝福能跨越时间和空间传递到你的身边，和以往每一年都一样，新年快乐，博士。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_038"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_042",
+      "title": {
+        "en": "Greeting",
+        "jp": "挨拶",
+        "kr": "인사",
+        "cn": "问候"
+      },
+      "text": {
+        "en": "I will find our home, Doctor.",
+        "jp": "私たちの家を必ず見つけます、ドクター。",
+        "kr": "반드시 우리의 집을 찾을 거예요, 박사님.",
+        "cn": "我会找到我们的家，博士。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_042"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_043",
+      "title": {
+        "en": "Birthday",
+        "jp": "誕生日",
+        "kr": "생일",
+        "cn": "生日"
+      },
+      "text": {
+        "en": "My violin's sounds can't travel through space, but please look up at the sky tonight, Doctor. If you see a nebula that looks just like a violin among the stars, that's my present to you.",
+        "jp": "バイオリンの音色は宇宙を越えることはできません。でもドクター、夜になったら、空を見上げてみてください。もし夜空にバイオリンのような星雲が見えたら、それが私からあなたへの贈り物です。",
+        "kr": "바이올린 소리는 우주를 넘을 수 없어요. 그래도 박사님, 밤이 되면 하늘을 올려다보세요. 만약 밤하늘에 바이올린 같은 성운이 보인다면, 그건 제가 박사님께 드리는 선물이에요.",
+        "cn": "小提琴的乐声没有办法穿越宇宙，不过博士，请在晚上抬头看看天空吧，如果你在夜空中看到了像小提琴一样的星云，那就是我送给你的礼物。"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_043"
+    },
+    {
+      "id": "char_1001_amiya2_sale#16_CN_044",
+      "title": {
+        "en": "Anniversary Celebration",
+        "jp": "周年",
+        "kr": "애니버서리",
+        "cn": "周年庆典"
+      },
+      "text": {
+        "en": "Could you tell me a little more? On this day with such significant meaning, are your companions gathered around you to celebrate? How are the Infected patients? Doctor, at this very moment, what are you doing?",
+        "jp": "もう少しお話をしてくれませんか？特別な意味を持つ今日という日に、あなたと共にいる人たちはみなさん集まってお祝いをしているでしょうか？鉱石病の患者さんたちの容体はどうなりましたか？ドクター、今この時、あなたは何をしていますか？",
+        "kr": "조금만 더 얘기해 주시겠어요? 오늘처럼 특별한 의미를 가지는 날에, 동행하는 분들과 다들 모여서 축하를 나누고 있나요? 광석병 환자분들의 상태는 어떻게 되었나요? 박사님, 지금 이 순간, 무엇을 하고 계신가요?",
+        "cn": "能再和我讲一讲吗？在今天这个有着不寻常意义的日子里，那些与你同行的人有没有聚在一起庆祝？那些矿石病患者的身体怎么样了？博士，此时此刻的你，又在做什么呢？"
+      },
+      "asset": "char_1001_amiya2_sale#16/CN_044"
+    }
+  ],
+  "actors": {
+    "en": {
+      "native": "Emma Ballantine",
+      "global": "Emma Ballantine"
+    },
+    "cn": {
+      "native": "陶典",
+      "global": "Dian Tao"
+    },
+    "jp": {
+      "native": "黒沢ともよ",
+      "global": "Tomoyo Kurosawa"
+    },
+    "kr": {
+      "native": "이지현",
+      "global": "Lee Ji-hyun"
+    }
+  },
+  "availability": [
+    "en",
+    "cn",
+    "jp",
+    "kr"
+  ]
+}
